@@ -1,0 +1,858 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>vCenter Lookup Bridge: vm_snapshot.VmSnapshot クラス</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">vCenter Lookup Bridge
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','検索',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('classvm__snapshot_1_1_vm_snapshot.html','','classvm__snapshot_1_1_vm_snapshot-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">vm_snapshot.VmSnapshot クラス</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="dynheader">
+vm_snapshot.VmSnapshot の継承関係図</div>
+<div class="dyncontent">
+<div class="center"><img src="classvm__snapshot_1_1_vm_snapshot__inherit__graph.png" border="0" usemap="#avm__snapshot_8_vm_snapshot_inherit__map" loading="lazy" alt="Inheritance graph"/></div>
+<map name="avm__snapshot_8_vm_snapshot_inherit__map" id="avm__snapshot_8_vm_snapshot_inherit__map">
+<area shape="rect" title=" " alt="" coords="5,120,237,443"/>
+<area shape="rect" title=" " alt="" coords="98,5,144,72"/>
+<area shape="poly" title=" " alt="" coords="124,86,124,120,119,120,119,86"/>
+</map>
+</div>
+<div class="dynheader">
+vm_snapshot.VmSnapshot 連携図</div>
+<div class="dyncontent">
+<div class="center"><img src="classvm__snapshot_1_1_vm_snapshot__coll__graph.png" border="0" usemap="#avm__snapshot_8_vm_snapshot_coll__map" loading="lazy" alt="Collaboration graph"/></div>
+<map name="avm__snapshot_8_vm_snapshot_coll__map" id="avm__snapshot_8_vm_snapshot_coll__map">
+<area shape="rect" title=" " alt="" coords="5,120,237,443"/>
+<area shape="rect" title=" " alt="" coords="98,5,144,72"/>
+<area shape="poly" title=" " alt="" coords="124,86,124,120,119,120,119,86"/>
+</map>
+</div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+公開メンバ関数</h2></td></tr>
+<tr class="memitem:a7788500d7d8598a75eb23e6ed1a478e6" id="r_a7788500d7d8598a75eb23e6ed1a478e6"><td class="memItemLeft" align="right" valign="top">tuple[list[VmSnapshotResponseSchema], int]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7788500d7d8598a75eb23e6ed1a478e6">get_vm_snapshots_from_all_vcenters</a> (cls, dict service_instances, configs, List[str] <a class="el" href="namespacevm__folders.html">vm_folders</a>, Optional[str] vcenter_name=None, offset=0, max_results=100, str request_id=None)</td></tr>
+<tr class="memitem:a412864e35ea2a99bd4a84814fb5a9de6" id="r_a412864e35ea2a99bd4a84814fb5a9de6"><td class="memItemLeft" align="right" valign="top">list[VmSnapshotResponseSchema]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a412864e35ea2a99bd4a84814fb5a9de6">get_vm_snapshot_by_instance_uuid_from_all_vcenters</a> (cls, str vcenter_name, service_instances, str instance_uuid, str request_id=None)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-attribs" class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+静的公開変数類</h2></td></tr>
+<tr class="memitem:abfc6e04ef4fc18684d6e950335aa252b" id="r_abfc6e04ef4fc18684d6e950335aa252b"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abfc6e04ef4fc18684d6e950335aa252b">VLB_MAX_RETRIEVE_VCENTER_OBJECTS_DEFAULT</a> = 1000</td></tr>
+<tr class="memitem:a0edc8956324e878d15e26fdaf5f417bb" id="r_a0edc8956324e878d15e26fdaf5f417bb"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0edc8956324e878d15e26fdaf5f417bb">VLB_MAX_VCENTER_WEB_SERVICE_WORKER_THREADS_DEFAULT</a> = 4</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+限定公開メンバ関数</h2></td></tr>
+<tr class="memitem:a3348aef63e8e2f7626454490f258690b" id="r_a3348aef63e8e2f7626454490f258690b"><td class="memItemLeft" align="right" valign="top">list[VmSnapshotResponseSchema]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3348aef63e8e2f7626454490f258690b">_get_vm_snapshots_by_vm_folders_from_vcenter</a> (cls, str vcenter_name, dict service_instances, configs, List[str] <a class="el" href="namespacevm__folders.html">vm_folders</a>, offset=0, max_results=100, str request_id=None)</td></tr>
+<tr class="memitem:a8289eb766fa5d33e685e2bc5679a22c5" id="r_a8289eb766fa5d33e685e2bc5679a22c5"><td class="memItemLeft" align="right" valign="top">list[VmSnapshotResponseSchema]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8289eb766fa5d33e685e2bc5679a22c5">_get_vm_snapshot_by_instance_uuid</a> (cls, str vcenter_name, dict service_instances, str instance_uuid, str request_id=None)</td></tr>
+<tr class="memitem:a0a70c115f376f3af020bb43b37f6abad" id="r_a0a70c115f376f3af020bb43b37f6abad"><td class="memItemLeft" align="right" valign="top">list[VmSnapshotResponseSchema]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0a70c115f376f3af020bb43b37f6abad">_generate_vm_snapshot_info</a> (cls, datacenter, Optional[str] <a class="el" href="namespacevm__folder.html">vm_folder</a>, <a class="el" href="namespacevm.html">vm</a>, str vcenter_name)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-static-methods" class="groupheader"><a id="pro-static-methods" name="pro-static-methods"></a>
+静的限定公開メンバ関数</h2></td></tr>
+<tr class="memitem:aa6e0e6d3eb9a612ca97db737337ecd5a" id="r_aa6e0e6d3eb9a612ca97db737337ecd5a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa6e0e6d3eb9a612ca97db737337ecd5a">_get_snapshots_recursively</a> (snapshot_list, int parent_id=-1)</td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">詳解</h2>
+<div class="textblock"><pre class="fragment">スナップショット情報を取得するクラス</pre> 
+<p class="definition"> <a class="el" href="vm__snapshot_8py_source.html">vm_snapshot.py</a> の <a class="el" href="vm__snapshot_8py_source.html#l00011">11</a> 行目に定義があります。</p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">関数詳解</h2>
+<a id="a0a70c115f376f3af020bb43b37f6abad" name="a0a70c115f376f3af020bb43b37f6abad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0a70c115f376f3af020bb43b37f6abad">&#9670;&#160;</a></span>_generate_vm_snapshot_info()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> list[VmSnapshotResponseSchema] vm_snapshot.VmSnapshot._generate_vm_snapshot_info </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>cls</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>datacenter</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Optional[str]</td>          <td class="paramname"><span class="paramname"><em>vm_folder</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>vm</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str
+    </td>          <td class="paramname"><span class="paramname"><em>vcenter_name</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<pre class="fragment">指定した仮想マシンのスナップショット情報を生成</pre> 
+<p class="definition"> <a class="el" href="vm__snapshot_8py_source.html">vm_snapshot.py</a> の <a class="el" href="vm__snapshot_8py_source.html#l00257">257</a> 行目に定義があります。</p>
+<div class="fragment"><div class="line"><span class="lineno">  259</span>    ) -&gt; list[VmSnapshotResponseSchema]:</div>
+<div class="line"><span class="lineno">  260</span>        <span class="stringliteral">&quot;&quot;&quot;指定した仮想マシンのスナップショット情報を生成&quot;&quot;&quot;</span></div>
+<div class="line"><span class="lineno">  261</span> </div>
+<div class="line"><span class="lineno">  262</span>        snapshots = []</div>
+<div class="line"><span class="lineno">  263</span>        vm_snapshots_info = []</div>
+<div class="line"><span class="lineno">  264</span> </div>
+<div class="line"><span class="lineno">  265</span>        <span class="comment"># 仮想マシンのrootスナップショットの有無を確認し、存在する場合は取得</span></div>
+<div class="line"><span class="lineno">  266</span>        <span class="keywordflow">if</span> hasattr(vm, <span class="stringliteral">&quot;snapshot&quot;</span>):</div>
+<div class="line"><span class="lineno">  267</span>            <span class="keywordflow">if</span> hasattr(vm.snapshot, <span class="stringliteral">&quot;rootSnapshotList&quot;</span>):</div>
+<div class="line"><span class="lineno">  268</span>                vm_snapshot_list = vm.snapshot.rootSnapshotList</div>
+<div class="line"><span class="lineno">  269</span>                <span class="comment"># 子スナップショットを再起的に取得</span></div>
+<div class="line"><span class="lineno">  270</span>                vm_snapshots = cls._get_snapshots_recursively(vm_snapshot_list)</div>
+<div class="line"><span class="lineno">  271</span>                <span class="keywordflow">if</span> vm_snapshots:</div>
+<div class="line"><span class="lineno">  272</span>                    <span class="keywordflow">if</span> isinstance(vm_snapshots, list):</div>
+<div class="line"><span class="lineno">  273</span>                        snapshots.extend(vm_snapshots)</div>
+<div class="line"><span class="lineno">  274</span>                    <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">  275</span>                        snapshots.append(vm_snapshots)</div>
+<div class="line"><span class="lineno">  276</span> </div>
+<div class="line"><span class="lineno">  277</span>        <span class="keywordflow">for</span> snapshot <span class="keywordflow">in</span> snapshots:</div>
+<div class="line"><span class="lineno">  278</span>            create_time = snapshot.createTime.astimezone().strftime(<span class="stringliteral">&quot;%Y/%m/%d %H:%M:%S&quot;</span>)</div>
+<div class="line"><span class="lineno">  279</span>            <span class="comment"># スナップショットの名前はURLエンコードされている為、デコードする</span></div>
+<div class="line"><span class="lineno">  280</span>            snapshot_name = urllib.parse.unquote(snapshot.name)</div>
+<div class="line"><span class="lineno">  281</span> </div>
+<div class="line"><span class="lineno">  282</span>            <span class="comment"># 子スナップショットの有無を確認し、has_childを設定</span></div>
+<div class="line"><span class="lineno">  283</span>            <span class="keywordflow">if</span> hasattr(snapshot, <span class="stringliteral">&quot;childSnapshotList&quot;</span>):</div>
+<div class="line"><span class="lineno">  284</span>                <span class="keywordflow">if</span> len(list(snapshot.childSnapshotList)) &gt; 0:</div>
+<div class="line"><span class="lineno">  285</span>                    has_child = <span class="keyword">True</span></div>
+<div class="line"><span class="lineno">  286</span>                <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">  287</span>                    has_child = <span class="keyword">False</span></div>
+<div class="line"><span class="lineno">  288</span>            <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">  289</span>                has_child = <span class="keyword">False</span></div>
+<div class="line"><span class="lineno">  290</span> </div>
+<div class="line"><span class="lineno">  291</span>            snapshot_info = {</div>
+<div class="line"><span class="lineno">  292</span>                <span class="stringliteral">&quot;vcenter&quot;</span>: vcenter_name,</div>
+<div class="line"><span class="lineno">  293</span>                <span class="stringliteral">&quot;datacenter&quot;</span>: datacenter.name,</div>
+<div class="line"><span class="lineno">  294</span>                <span class="stringliteral">&quot;vmInstanceUuid&quot;</span>: vm.summary.config.instanceUuid,</div>
+<div class="line"><span class="lineno">  295</span>                <span class="stringliteral">&quot;vmName&quot;</span>: vm.summary.config.name,</div>
+<div class="line"><span class="lineno">  296</span>                <span class="stringliteral">&quot;vmFolder&quot;</span>: vm_folder,</div>
+<div class="line"><span class="lineno">  297</span>                <span class="stringliteral">&quot;name&quot;</span>: snapshot_name,</div>
+<div class="line"><span class="lineno">  298</span>                <span class="stringliteral">&quot;id&quot;</span>: snapshot.id,</div>
+<div class="line"><span class="lineno">  299</span>                <span class="stringliteral">&quot;parentId&quot;</span>: snapshot.parent_id <span class="keywordflow">if</span> hasattr(snapshot, <span class="stringliteral">&quot;parent_id&quot;</span>) <span class="keywordflow">else</span> -1,</div>
+<div class="line"><span class="lineno">  300</span>                <span class="stringliteral">&quot;description&quot;</span>: snapshot.description,</div>
+<div class="line"><span class="lineno">  301</span>                <span class="stringliteral">&quot;createTime&quot;</span>: create_time,</div>
+<div class="line"><span class="lineno">  302</span>                <span class="stringliteral">&quot;hasChild&quot;</span>: has_child,</div>
+<div class="line"><span class="lineno">  303</span>            }</div>
+<div class="line"><span class="lineno">  304</span>            vm_snapshots_info.append(VmSnapshotResponseSchema(**snapshot_info))</div>
+<div class="line"><span class="lineno">  305</span>        <span class="keywordflow">return</span> vm_snapshots_info</div>
+<div class="line"><span class="lineno">  306</span> </div>
+</div><!-- fragment --><div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classvm__snapshot_1_1_vm_snapshot_a0a70c115f376f3af020bb43b37f6abad_cgraph.png" border="0" usemap="#aclassvm__snapshot_1_1_vm_snapshot_a0a70c115f376f3af020bb43b37f6abad_cgraph" loading="lazy" alt=""/></div>
+<map name="aclassvm__snapshot_1_1_vm_snapshot_a0a70c115f376f3af020bb43b37f6abad_cgraph" id="aclassvm__snapshot_1_1_vm_snapshot_a0a70c115f376f3af020bb43b37f6abad_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,197,46"/>
+<area shape="rect" href="classvm__snapshot_1_1_vm_snapshot.html#aa6e0e6d3eb9a612ca97db737337ecd5a" title=" " alt="" coords="245,5,428,46"/>
+<area shape="poly" title=" " alt="" coords="197,23,229,23,229,28,197,28"/>
+</map>
+</div>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classvm__snapshot_1_1_vm_snapshot_a0a70c115f376f3af020bb43b37f6abad_icgraph.png" border="0" usemap="#aclassvm__snapshot_1_1_vm_snapshot_a0a70c115f376f3af020bb43b37f6abad_icgraph" loading="lazy" alt=""/></div>
+<map name="aclassvm__snapshot_1_1_vm_snapshot_a0a70c115f376f3af020bb43b37f6abad_icgraph" id="aclassvm__snapshot_1_1_vm_snapshot_a0a70c115f376f3af020bb43b37f6abad_icgraph">
+<area shape="rect" title=" " alt="" coords="564,49,755,90"/>
+<area shape="rect" href="classvm__snapshot_1_1_vm_snapshot.html#a8289eb766fa5d33e685e2bc5679a22c5" title=" " alt="" coords="277,13,516,54"/>
+<area shape="poly" title=" " alt="" coords="548,57,516,52,517,47,549,51"/>
+<area shape="rect" href="classvm__snapshot_1_1_vm_snapshot.html#a3348aef63e8e2f7626454490f258690b" title=" " alt="" coords="304,77,488,133"/>
+<area shape="poly" title=" " alt="" coords="549,87,489,95,489,90,548,82"/>
+<area shape="rect" href="classvm__snapshot_1_1_vm_snapshot.html#a412864e35ea2a99bd4a84814fb5a9de6" title=" " alt="" coords="17,5,217,61"/>
+<area shape="poly" title=" " alt="" coords="261,36,218,36,218,30,261,30"/>
+<area shape="rect" href="classvm__snapshot_1_1_vm_snapshot.html#a7788500d7d8598a75eb23e6ed1a478e6" title=" " alt="" coords="5,85,229,126"/>
+<area shape="poly" title=" " alt="" coords="289,108,229,108,229,102,289,102"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="aa6e0e6d3eb9a612ca97db737337ecd5a" name="aa6e0e6d3eb9a612ca97db737337ecd5a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa6e0e6d3eb9a612ca97db737337ecd5a">&#9670;&#160;</a></span>_get_snapshots_recursively()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vm_snapshot.VmSnapshot._get_snapshots_recursively </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>snapshot_list</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int </td>          <td class="paramname"><span class="paramname"><em>parent_id</em></span><span class="paramdefsep"> = </span><span class="paramdefval">-1</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition"> <a class="el" href="vm__snapshot_8py_source.html">vm_snapshot.py</a> の <a class="el" href="vm__snapshot_8py_source.html#l00309">309</a> 行目に定義があります。</p>
+<div class="fragment"><div class="line"><span class="lineno">  309</span>    <span class="keyword">def </span>_get_snapshots_recursively(snapshot_list, parent_id: int = -1):</div>
+<div class="line"><span class="lineno">  310</span>        snapshots = []</div>
+<div class="line"><span class="lineno">  311</span>        <span class="keywordflow">for</span> snapshot <span class="keywordflow">in</span> snapshot_list:</div>
+<div class="line"><span class="lineno">  312</span>            snapshot.__dict__[<span class="stringliteral">&quot;parent_id&quot;</span>] = parent_id</div>
+<div class="line"><span class="lineno">  313</span>            snapshots.append(snapshot)</div>
+<div class="line"><span class="lineno">  314</span> </div>
+<div class="line"><span class="lineno">  315</span>            <span class="comment"># 子スナップショットが存在する場合、取得する</span></div>
+<div class="line"><span class="lineno">  316</span>            <span class="keywordflow">if</span> hasattr(snapshot, <span class="stringliteral">&quot;childSnapshotList&quot;</span>):</div>
+<div class="line"><span class="lineno">  317</span>                snapshots = snapshots + VmSnapshot._get_snapshots_recursively(snapshot.childSnapshotList, snapshot.id)</div>
+<div class="line"><span class="lineno">  318</span>        <span class="keywordflow">return</span> snapshots</div>
+</div><!-- fragment --><div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classvm__snapshot_1_1_vm_snapshot_aa6e0e6d3eb9a612ca97db737337ecd5a_icgraph.png" border="0" usemap="#aclassvm__snapshot_1_1_vm_snapshot_aa6e0e6d3eb9a612ca97db737337ecd5a_icgraph" loading="lazy" alt=""/></div>
+<map name="aclassvm__snapshot_1_1_vm_snapshot_aa6e0e6d3eb9a612ca97db737337ecd5a_icgraph" id="aclassvm__snapshot_1_1_vm_snapshot_aa6e0e6d3eb9a612ca97db737337ecd5a_icgraph">
+<area shape="rect" title=" " alt="" coords="803,49,987,90"/>
+<area shape="rect" href="classvm__snapshot_1_1_vm_snapshot.html#a0a70c115f376f3af020bb43b37f6abad" title=" " alt="" coords="564,49,755,90"/>
+<area shape="poly" title=" " alt="" coords="787,72,756,72,756,66,787,66"/>
+<area shape="rect" href="classvm__snapshot_1_1_vm_snapshot.html#a8289eb766fa5d33e685e2bc5679a22c5" title=" " alt="" coords="277,13,516,54"/>
+<area shape="poly" title=" " alt="" coords="548,57,516,52,517,47,549,51"/>
+<area shape="rect" href="classvm__snapshot_1_1_vm_snapshot.html#a3348aef63e8e2f7626454490f258690b" title=" " alt="" coords="304,77,488,133"/>
+<area shape="poly" title=" " alt="" coords="549,87,489,95,489,90,548,82"/>
+<area shape="rect" href="classvm__snapshot_1_1_vm_snapshot.html#a412864e35ea2a99bd4a84814fb5a9de6" title=" " alt="" coords="17,5,217,61"/>
+<area shape="poly" title=" " alt="" coords="261,36,218,36,218,30,261,30"/>
+<area shape="rect" href="classvm__snapshot_1_1_vm_snapshot.html#a7788500d7d8598a75eb23e6ed1a478e6" title=" " alt="" coords="5,85,229,126"/>
+<area shape="poly" title=" " alt="" coords="289,108,229,108,229,102,289,102"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a8289eb766fa5d33e685e2bc5679a22c5" name="a8289eb766fa5d33e685e2bc5679a22c5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8289eb766fa5d33e685e2bc5679a22c5">&#9670;&#160;</a></span>_get_vm_snapshot_by_instance_uuid()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> list[VmSnapshotResponseSchema] vm_snapshot.VmSnapshot._get_vm_snapshot_by_instance_uuid </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>cls</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str</td>          <td class="paramname"><span class="paramname"><em>vcenter_name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">dict</td>          <td class="paramname"><span class="paramname"><em>service_instances</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str</td>          <td class="paramname"><span class="paramname"><em>instance_uuid</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str </td>          <td class="paramname"><span class="paramname"><em>request_id</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<pre class="fragment">指定したインスタンスUUIDを持つ仮想マシンのスナップショット情報を取得</pre> 
+<p class="definition"> <a class="el" href="vm__snapshot_8py_source.html">vm_snapshot.py</a> の <a class="el" href="vm__snapshot_8py_source.html#l00219">219</a> 行目に定義があります。</p>
+<div class="fragment"><div class="line"><span class="lineno">  225</span>    ) -&gt; list[VmSnapshotResponseSchema]:</div>
+<div class="line"><span class="lineno">  226</span>        <span class="stringliteral">&quot;&quot;&quot;指定したインスタンスUUIDを持つ仮想マシンのスナップショット情報を取得&quot;&quot;&quot;</span></div>
+<div class="line"><span class="lineno">  227</span> </div>
+<div class="line"><span class="lineno">  228</span>        <span class="comment"># 指定されたvCenterのService Instanceを取得</span></div>
+<div class="line"><span class="lineno">  229</span>        <span class="keywordflow">if</span> vcenter_name <span class="keywordflow">not</span> <span class="keywordflow">in</span> service_instances:</div>
+<div class="line"><span class="lineno">  230</span>            <span class="keywordflow">raise</span> HTTPException(</div>
+<div class="line"><span class="lineno">  231</span>                status_code=404, detail=f<span class="stringliteral">&quot;指定したvCenter({vcenter_name})が接続先に登録されていません。&quot;</span></div>
+<div class="line"><span class="lineno">  232</span>            )</div>
+<div class="line"><span class="lineno">  233</span> </div>
+<div class="line"><span class="lineno">  234</span>        content = service_instances[vcenter_name].RetrieveContent()</div>
+<div class="line"><span class="lineno">  235</span>        datacenter = content.rootFolder.childEntity[0]</div>
+<div class="line"><span class="lineno">  236</span>        search_index = content.searchIndex</div>
+<div class="line"><span class="lineno">  237</span> </div>
+<div class="line"><span class="lineno">  238</span>        <span class="comment"># 仮想マシンをインスタンスUUIDを指定して検索</span></div>
+<div class="line"><span class="lineno">  239</span>        vm = search_index.FindByUuid(</div>
+<div class="line"><span class="lineno">  240</span>            uuid=instance_uuid,</div>
+<div class="line"><span class="lineno">  241</span>            vmSearch=<span class="keyword">True</span>,</div>
+<div class="line"><span class="lineno">  242</span>            instanceUuid=<span class="keyword">True</span>,</div>
+<div class="line"><span class="lineno">  243</span>        )</div>
+<div class="line"><span class="lineno">  244</span> </div>
+<div class="line"><span class="lineno">  245</span>        <span class="keywordflow">if</span> isinstance(vm, vim.VirtualMachine):</div>
+<div class="line"><span class="lineno">  246</span>            <span class="keywordflow">return</span> cls._generate_vm_snapshot_info(</div>
+<div class="line"><span class="lineno">  247</span>                datacenter=datacenter,</div>
+<div class="line"><span class="lineno">  248</span>                vm_folder=<span class="keywordtype">None</span>,</div>
+<div class="line"><span class="lineno">  249</span>                vm=vm,</div>
+<div class="line"><span class="lineno">  250</span>                vcenter_name=vcenter_name,</div>
+<div class="line"><span class="lineno">  251</span>            )</div>
+<div class="line"><span class="lineno">  252</span>        <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">  253</span>            <span class="keywordflow">return</span> <span class="keywordtype">None</span></div>
+<div class="line"><span class="lineno">  254</span> </div>
+</div><!-- fragment --><div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classvm__snapshot_1_1_vm_snapshot_a8289eb766fa5d33e685e2bc5679a22c5_cgraph.png" border="0" usemap="#aclassvm__snapshot_1_1_vm_snapshot_a8289eb766fa5d33e685e2bc5679a22c5_cgraph" loading="lazy" alt=""/></div>
+<map name="aclassvm__snapshot_1_1_vm_snapshot_a8289eb766fa5d33e685e2bc5679a22c5_cgraph" id="aclassvm__snapshot_1_1_vm_snapshot_a8289eb766fa5d33e685e2bc5679a22c5_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,245,46"/>
+<area shape="rect" href="classvm__snapshot_1_1_vm_snapshot.html#a0a70c115f376f3af020bb43b37f6abad" title=" " alt="" coords="293,5,484,46"/>
+<area shape="poly" title=" " alt="" coords="245,23,277,23,277,28,245,28"/>
+<area shape="rect" href="classvm__snapshot_1_1_vm_snapshot.html#aa6e0e6d3eb9a612ca97db737337ecd5a" title=" " alt="" coords="532,5,715,46"/>
+<area shape="poly" title=" " alt="" coords="485,23,516,23,516,28,485,28"/>
+</map>
+</div>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classvm__snapshot_1_1_vm_snapshot_a8289eb766fa5d33e685e2bc5679a22c5_icgraph.png" border="0" usemap="#aclassvm__snapshot_1_1_vm_snapshot_a8289eb766fa5d33e685e2bc5679a22c5_icgraph" loading="lazy" alt=""/></div>
+<map name="aclassvm__snapshot_1_1_vm_snapshot_a8289eb766fa5d33e685e2bc5679a22c5_icgraph" id="aclassvm__snapshot_1_1_vm_snapshot_a8289eb766fa5d33e685e2bc5679a22c5_icgraph">
+<area shape="rect" title=" " alt="" coords="254,13,493,54"/>
+<area shape="rect" href="classvm__snapshot_1_1_vm_snapshot.html#a412864e35ea2a99bd4a84814fb5a9de6" title=" " alt="" coords="5,5,206,61"/>
+<area shape="poly" title=" " alt="" coords="238,36,206,36,206,30,238,30"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a3348aef63e8e2f7626454490f258690b" name="a3348aef63e8e2f7626454490f258690b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3348aef63e8e2f7626454490f258690b">&#9670;&#160;</a></span>_get_vm_snapshots_by_vm_folders_from_vcenter()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> list[VmSnapshotResponseSchema] vm_snapshot.VmSnapshot._get_vm_snapshots_by_vm_folders_from_vcenter </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>cls</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str</td>          <td class="paramname"><span class="paramname"><em>vcenter_name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">dict</td>          <td class="paramname"><span class="paramname"><em>service_instances</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>configs</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">List[str]</td>          <td class="paramname"><span class="paramname"><em>vm_folders</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>offset</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>max_results</em></span><span class="paramdefsep"> = </span><span class="paramdefval">100</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str </td>          <td class="paramname"><span class="paramname"><em>request_id</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<pre class="fragment">特定のvCenterから仮想マシンフォルダを指定して、仮想マシンのスナップショット一覧を取得</pre> 
+<p class="definition"> <a class="el" href="vm__snapshot_8py_source.html">vm_snapshot.py</a> の <a class="el" href="vm__snapshot_8py_source.html#l00103">103</a> 行目に定義があります。</p>
+<div class="fragment"><div class="line"><span class="lineno">  112</span>    ) -&gt; list[VmSnapshotResponseSchema]:</div>
+<div class="line"><span class="lineno">  113</span>        <span class="stringliteral">&quot;&quot;&quot;特定のvCenterから仮想マシンフォルダを指定して、仮想マシンのスナップショット一覧を取得&quot;&quot;&quot;</span></div>
+<div class="line"><span class="lineno">  114</span> </div>
+<div class="line"><span class="lineno">  115</span>        results = []</div>
+<div class="line"><span class="lineno">  116</span> </div>
+<div class="line"><span class="lineno">  117</span>        <span class="comment"># 指定されたvCenterのService Instanceを取得</span></div>
+<div class="line"><span class="lineno">  118</span>        <span class="keywordflow">if</span> vcenter_name <span class="keywordflow">not</span> <span class="keywordflow">in</span> service_instances:</div>
+<div class="line"><span class="lineno">  119</span>            <span class="keywordflow">raise</span> HTTPException(</div>
+<div class="line"><span class="lineno">  120</span>                status_code=404, detail=f<span class="stringliteral">&quot;指定したvCenter({vcenter_name})が接続先に登録されていません。&quot;</span></div>
+<div class="line"><span class="lineno">  121</span>            )</div>
+<div class="line"><span class="lineno">  122</span> </div>
+<div class="line"><span class="lineno">  123</span>        content = service_instances[vcenter_name].RetrieveContent()</div>
+<div class="line"><span class="lineno">  124</span>        config = configs[vcenter_name]</div>
+<div class="line"><span class="lineno">  125</span> </div>
+<div class="line"><span class="lineno">  126</span>        datacenter = content.rootFolder.childEntity[0]</div>
+<div class="line"><span class="lineno">  127</span>        base_vm_folder = config[<span class="stringliteral">&quot;base_vm_folder&quot;</span>]</div>
+<div class="line"><span class="lineno">  128</span>        search_index = content.searchIndex</div>
+<div class="line"><span class="lineno">  129</span>        vm_count = 0</div>
+<div class="line"><span class="lineno">  130</span> </div>
+<div class="line"><span class="lineno">  131</span>        <span class="keywordflow">for</span> vm_folder <span class="keywordflow">in</span> vm_folders:</div>
+<div class="line"><span class="lineno">  132</span>            folder = search_index.FindByInventoryPath(f<span class="stringliteral">&quot;/{datacenter.name}/vm/{base_vm_folder}/{vm_folder}/&quot;</span>)</div>
+<div class="line"><span class="lineno">  133</span>            <span class="keywordflow">if</span> folder <span class="keywordflow">is</span> <span class="keywordtype">None</span>:</div>
+<div class="line"><span class="lineno">  134</span>                Logging.info(</div>
+<div class="line"><span class="lineno">  135</span>                    f<span class="stringliteral">&quot;{request_id} vCenter({vcenter_name})に仮想マシンフォルダ({vm_folder})は見つかりませんでした。&quot;</span></div>
+<div class="line"><span class="lineno">  136</span>                )</div>
+<div class="line"><span class="lineno">  137</span>                <span class="keywordflow">continue</span></div>
+<div class="line"><span class="lineno">  138</span> </div>
+<div class="line"><span class="lineno">  139</span>            <span class="keywordflow">if</span> vm_count &gt;= offset + max_results:</div>
+<div class="line"><span class="lineno">  140</span>                <span class="keywordflow">break</span></div>
+<div class="line"><span class="lineno">  141</span> </div>
+<div class="line"><span class="lineno">  142</span>            <span class="keywordflow">for</span> vm <span class="keywordflow">in</span> folder.childEntity:</div>
+<div class="line"><span class="lineno">  143</span>                <span class="keywordflow">if</span> vm_count &lt; offset:</div>
+<div class="line"><span class="lineno">  144</span>                    vm_count += 1</div>
+<div class="line"><span class="lineno">  145</span>                    <span class="keywordflow">continue</span></div>
+<div class="line"><span class="lineno">  146</span>                <span class="keywordflow">if</span> vm_count &gt;= offset + max_results:</div>
+<div class="line"><span class="lineno">  147</span>                    <span class="keywordflow">break</span></div>
+<div class="line"><span class="lineno">  148</span> </div>
+<div class="line"><span class="lineno">  149</span>                <span class="keywordflow">if</span> isinstance(vm, vim.VirtualMachine):</div>
+<div class="line"><span class="lineno">  150</span>                    snapshot_info = cls._generate_vm_snapshot_info(</div>
+<div class="line"><span class="lineno">  151</span>                        datacenter=datacenter,</div>
+<div class="line"><span class="lineno">  152</span>                        vm_folder=vm_folder,</div>
+<div class="line"><span class="lineno">  153</span>                        vm=vm,</div>
+<div class="line"><span class="lineno">  154</span>                        vcenter_name=vcenter_name,</div>
+<div class="line"><span class="lineno">  155</span>                    )</div>
+<div class="line"><span class="lineno">  156</span>                    results.extend(snapshot_info)</div>
+<div class="line"><span class="lineno">  157</span>                    vm_count += 1</div>
+<div class="line"><span class="lineno">  158</span>        <span class="keywordflow">return</span> results</div>
+<div class="line"><span class="lineno">  159</span> </div>
+</div><!-- fragment --><div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classvm__snapshot_1_1_vm_snapshot_a3348aef63e8e2f7626454490f258690b_cgraph.png" border="0" usemap="#aclassvm__snapshot_1_1_vm_snapshot_a3348aef63e8e2f7626454490f258690b_cgraph" loading="lazy" alt=""/></div>
+<map name="aclassvm__snapshot_1_1_vm_snapshot_a3348aef63e8e2f7626454490f258690b_cgraph" id="aclassvm__snapshot_1_1_vm_snapshot_a3348aef63e8e2f7626454490f258690b_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,190,61"/>
+<area shape="rect" href="classvm__snapshot_1_1_vm_snapshot.html#a0a70c115f376f3af020bb43b37f6abad" title=" " alt="" coords="238,13,429,54"/>
+<area shape="poly" title=" " alt="" coords="190,30,222,30,222,36,190,36"/>
+<area shape="rect" href="classvm__snapshot_1_1_vm_snapshot.html#aa6e0e6d3eb9a612ca97db737337ecd5a" title=" " alt="" coords="477,13,660,54"/>
+<area shape="poly" title=" " alt="" coords="430,30,461,30,461,36,430,36"/>
+</map>
+</div>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classvm__snapshot_1_1_vm_snapshot_a3348aef63e8e2f7626454490f258690b_icgraph.png" border="0" usemap="#aclassvm__snapshot_1_1_vm_snapshot_a3348aef63e8e2f7626454490f258690b_icgraph" loading="lazy" alt=""/></div>
+<map name="aclassvm__snapshot_1_1_vm_snapshot_a3348aef63e8e2f7626454490f258690b_icgraph" id="aclassvm__snapshot_1_1_vm_snapshot_a3348aef63e8e2f7626454490f258690b_icgraph">
+<area shape="rect" title=" " alt="" coords="277,5,461,61"/>
+<area shape="rect" href="classvm__snapshot_1_1_vm_snapshot.html#a7788500d7d8598a75eb23e6ed1a478e6" title=" " alt="" coords="5,13,229,54"/>
+<area shape="poly" title=" " alt="" coords="261,36,229,36,229,30,261,30"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a412864e35ea2a99bd4a84814fb5a9de6" name="a412864e35ea2a99bd4a84814fb5a9de6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a412864e35ea2a99bd4a84814fb5a9de6">&#9670;&#160;</a></span>get_vm_snapshot_by_instance_uuid_from_all_vcenters()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> list[VmSnapshotResponseSchema] vm_snapshot.VmSnapshot.get_vm_snapshot_by_instance_uuid_from_all_vcenters </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>cls</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str</td>          <td class="paramname"><span class="paramname"><em>vcenter_name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>service_instances</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str</td>          <td class="paramname"><span class="paramname"><em>instance_uuid</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str </td>          <td class="paramname"><span class="paramname"><em>request_id</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">全vCenterから指定したインスタンスUUIDを持つ仮想マシンのスナップショット情報を取得</pre> 
+<p class="definition"> <a class="el" href="vm__snapshot_8py_source.html">vm_snapshot.py</a> の <a class="el" href="vm__snapshot_8py_source.html#l00162">162</a> 行目に定義があります。</p>
+<div class="fragment"><div class="line"><span class="lineno">  168</span>    ) -&gt; list[VmSnapshotResponseSchema]:</div>
+<div class="line"><span class="lineno">  169</span>        <span class="stringliteral">&quot;&quot;&quot;全vCenterから指定したインスタンスUUIDを持つ仮想マシンのスナップショット情報を取得&quot;&quot;&quot;</span></div>
+<div class="line"><span class="lineno">  170</span> </div>
+<div class="line"><span class="lineno">  171</span>        all_snapshots = []</div>
+<div class="line"><span class="lineno">  172</span>        max_vcenter_web_service_worker_threads = int(</div>
+<div class="line"><span class="lineno">  173</span>            os.getenv(</div>
+<div class="line"><span class="lineno">  174</span>                <span class="stringliteral">&quot;VLB_MAX_VCENTER_WEB_SERVICE_WORKER_THREADS&quot;</span>,</div>
+<div class="line"><span class="lineno">  175</span>                cls.VLB_MAX_VCENTER_WEB_SERVICE_WORKER_THREADS_DEFAULT,</div>
+<div class="line"><span class="lineno">  176</span>            )</div>
+<div class="line"><span class="lineno">  177</span>        )</div>
+<div class="line"><span class="lineno">  178</span> </div>
+<div class="line"><span class="lineno">  179</span>        <span class="keywordflow">if</span> vcenter_name:</div>
+<div class="line"><span class="lineno">  180</span>            <span class="comment"># vCenterを指定した場合、指定したvCenterから仮想マシン一覧を取得</span></div>
+<div class="line"><span class="lineno">  181</span>            <span class="keywordflow">try</span>:</div>
+<div class="line"><span class="lineno">  182</span>                snapshots = cls._get_vm_snapshot_by_instance_uuid(</div>
+<div class="line"><span class="lineno">  183</span>                    vcenter_name=vcenter_name,</div>
+<div class="line"><span class="lineno">  184</span>                    service_instances=service_instances,</div>
+<div class="line"><span class="lineno">  185</span>                    instance_uuid=instance_uuid,</div>
+<div class="line"><span class="lineno">  186</span>                    request_id=request_id,</div>
+<div class="line"><span class="lineno">  187</span>                )</div>
+<div class="line"><span class="lineno">  188</span>                <span class="keywordflow">if</span> snapshots <span class="keywordflow">is</span> <span class="keywordflow">not</span> <span class="keywordtype">None</span>:</div>
+<div class="line"><span class="lineno">  189</span>                    all_snapshots.extend(snapshots)</div>
+<div class="line"><span class="lineno">  190</span>            <span class="keywordflow">except</span> Exception <span class="keyword">as</span> e:</div>
+<div class="line"><span class="lineno">  191</span>                Logging.error(f<span class="stringliteral">&quot;{request_id} vCenter({vcenter_name})からのスナップショット情報取得に失敗: {e}&quot;</span>)</div>
+<div class="line"><span class="lineno">  192</span>                <span class="keywordflow">raise</span> e</div>
+<div class="line"><span class="lineno">  193</span>        <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">  194</span>            <span class="comment"># vCenterを指定しない場合、すべてのvCenterから仮想マシン一覧を取得</span></div>
+<div class="line"><span class="lineno">  195</span>            futures = {}</div>
+<div class="line"><span class="lineno">  196</span>            <span class="keyword">with</span> ThreadPoolExecutor(max_workers=max_vcenter_web_service_worker_threads) <span class="keyword">as</span> executor:</div>
+<div class="line"><span class="lineno">  197</span>                <span class="keywordflow">try</span>:</div>
+<div class="line"><span class="lineno">  198</span>                    <span class="comment"># 各vCenterから仮想マシン一覧を取得するスレッドを作成</span></div>
+<div class="line"><span class="lineno">  199</span>                    <span class="keywordflow">for</span> vcenter_name <span class="keywordflow">in</span> service_instances.keys():</div>
+<div class="line"><span class="lineno">  200</span>                        futures[vcenter_name] = executor.submit(</div>
+<div class="line"><span class="lineno">  201</span>                            cls._get_vm_snapshot_by_instance_uuid,</div>
+<div class="line"><span class="lineno">  202</span>                            vcenter_name,</div>
+<div class="line"><span class="lineno">  203</span>                            service_instances,</div>
+<div class="line"><span class="lineno">  204</span>                            instance_uuid,</div>
+<div class="line"><span class="lineno">  205</span>                            request_id,</div>
+<div class="line"><span class="lineno">  206</span>                        )</div>
+<div class="line"><span class="lineno">  207</span> </div>
+<div class="line"><span class="lineno">  208</span>                    <span class="comment"># 各スレッドの実行結果を回収</span></div>
+<div class="line"><span class="lineno">  209</span>                    <span class="keywordflow">for</span> vcenter_name <span class="keywordflow">in</span> service_instances.keys():</div>
+<div class="line"><span class="lineno">  210</span>                        snapshots = futures[vcenter_name].result()</div>
+<div class="line"><span class="lineno">  211</span>                        <span class="keywordflow">if</span> snapshots <span class="keywordflow">is</span> <span class="keywordflow">not</span> <span class="keywordtype">None</span>:</div>
+<div class="line"><span class="lineno">  212</span>                            all_snapshots.extend(snapshots)</div>
+<div class="line"><span class="lineno">  213</span>                <span class="keywordflow">except</span> Exception <span class="keyword">as</span> e:</div>
+<div class="line"><span class="lineno">  214</span>                    Logging.error(f<span class="stringliteral">&quot;{request_id} vCenter({vcenter_name})からのスナップショット情報取得に失敗: {e}&quot;</span>)</div>
+<div class="line"><span class="lineno">  215</span>        <span class="keywordflow">return</span> all_snapshots</div>
+<div class="line"><span class="lineno">  216</span> </div>
+</div><!-- fragment --><div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classvm__snapshot_1_1_vm_snapshot_a412864e35ea2a99bd4a84814fb5a9de6_cgraph.png" border="0" usemap="#aclassvm__snapshot_1_1_vm_snapshot_a412864e35ea2a99bd4a84814fb5a9de6_cgraph" loading="lazy" alt=""/></div>
+<map name="aclassvm__snapshot_1_1_vm_snapshot_a412864e35ea2a99bd4a84814fb5a9de6_cgraph" id="aclassvm__snapshot_1_1_vm_snapshot_a412864e35ea2a99bd4a84814fb5a9de6_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,206,61"/>
+<area shape="rect" href="classvm__snapshot_1_1_vm_snapshot.html#a8289eb766fa5d33e685e2bc5679a22c5" title=" " alt="" coords="254,13,493,54"/>
+<area shape="poly" title=" " alt="" coords="206,30,238,30,238,36,206,36"/>
+<area shape="rect" href="classvm__snapshot_1_1_vm_snapshot.html#a0a70c115f376f3af020bb43b37f6abad" title=" " alt="" coords="541,13,732,54"/>
+<area shape="poly" title=" " alt="" coords="494,30,525,30,525,36,494,36"/>
+<area shape="rect" href="classvm__snapshot_1_1_vm_snapshot.html#aa6e0e6d3eb9a612ca97db737337ecd5a" title=" " alt="" coords="780,13,964,54"/>
+<area shape="poly" title=" " alt="" coords="733,30,764,30,764,36,733,36"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a7788500d7d8598a75eb23e6ed1a478e6" name="a7788500d7d8598a75eb23e6ed1a478e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7788500d7d8598a75eb23e6ed1a478e6">&#9670;&#160;</a></span>get_vm_snapshots_from_all_vcenters()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> tuple[list[VmSnapshotResponseSchema], int] vm_snapshot.VmSnapshot.get_vm_snapshots_from_all_vcenters </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>cls</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">dict</td>          <td class="paramname"><span class="paramname"><em>service_instances</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>configs</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">List[str]</td>          <td class="paramname"><span class="paramname"><em>vm_folders</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Optional[str] </td>          <td class="paramname"><span class="paramname"><em>vcenter_name</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>offset</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>max_results</em></span><span class="paramdefsep"> = </span><span class="paramdefval">100</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str </td>          <td class="paramname"><span class="paramname"><em>request_id</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">全vCenterからスナップショット一覧を取得</pre> 
+<p class="definition"> <a class="el" href="vm__snapshot_8py_source.html">vm_snapshot.py</a> の <a class="el" href="vm__snapshot_8py_source.html#l00020">20</a> 行目に定義があります。</p>
+<div class="fragment"><div class="line"><span class="lineno">   29</span>    ) -&gt; tuple[list[VmSnapshotResponseSchema], int]:</div>
+<div class="line"><span class="lineno">   30</span>        <span class="stringliteral">&quot;&quot;&quot;全vCenterからスナップショット一覧を取得&quot;&quot;&quot;</span></div>
+<div class="line"><span class="lineno">   31</span> </div>
+<div class="line"><span class="lineno">   32</span>        all_snapshots = []</div>
+<div class="line"><span class="lineno">   33</span>        total_snapshot_count = 0</div>
+<div class="line"><span class="lineno">   34</span>        offset_vcenter = 0</div>
+<div class="line"><span class="lineno">   35</span>        max_retrieve_vcenter_objects = int(</div>
+<div class="line"><span class="lineno">   36</span>            os.getenv(</div>
+<div class="line"><span class="lineno">   37</span>                <span class="stringliteral">&quot;VLB_MAX_RETRIEVE_VCENTER_OBJECTS&quot;</span>,</div>
+<div class="line"><span class="lineno">   38</span>                cls.VLB_MAX_RETRIEVE_VCENTER_OBJECTS_DEFAULT,</div>
+<div class="line"><span class="lineno">   39</span>            )</div>
+<div class="line"><span class="lineno">   40</span>        )</div>
+<div class="line"><span class="lineno">   41</span>        max_vcenter_web_service_worker_threads = int(</div>
+<div class="line"><span class="lineno">   42</span>            os.getenv(</div>
+<div class="line"><span class="lineno">   43</span>                <span class="stringliteral">&quot;VLB_MAX_VCENTER_WEB_SERVICE_WORKER_THREADS&quot;</span>,</div>
+<div class="line"><span class="lineno">   44</span>                cls.VLB_MAX_VCENTER_WEB_SERVICE_WORKER_THREADS_DEFAULT,</div>
+<div class="line"><span class="lineno">   45</span>            )</div>
+<div class="line"><span class="lineno">   46</span>        )</div>
+<div class="line"><span class="lineno">   47</span> </div>
+<div class="line"><span class="lineno">   48</span>        <span class="keywordflow">if</span> vcenter_name:</div>
+<div class="line"><span class="lineno">   49</span>            <span class="comment"># vCenterを指定した場合、指定したvCenterから仮想マシン一覧を取得し、各仮想マシンの持つスナップショット情報を取得</span></div>
+<div class="line"><span class="lineno">   50</span>            <span class="keywordflow">try</span>:</div>
+<div class="line"><span class="lineno">   51</span>                snapshots = cls._get_vm_snapshots_by_vm_folders_from_vcenter(</div>
+<div class="line"><span class="lineno">   52</span>                    vcenter_name=vcenter_name,</div>
+<div class="line"><span class="lineno">   53</span>                    service_instances=service_instances,</div>
+<div class="line"><span class="lineno">   54</span>                    configs=configs,</div>
+<div class="line"><span class="lineno">   55</span>                    vm_folders=vm_folders,</div>
+<div class="line"><span class="lineno">   56</span>                    offset=offset,</div>
+<div class="line"><span class="lineno">   57</span>                    max_results=max_results,</div>
+<div class="line"><span class="lineno">   58</span>                )</div>
+<div class="line"><span class="lineno">   59</span>                Logging.info(f<span class="stringliteral">&quot;{request_id} vCenter({vcenter_name})からのスナップショット情報取得に成功&quot;</span>)</div>
+<div class="line"><span class="lineno">   60</span>                all_snapshots.extend(snapshots)</div>
+<div class="line"><span class="lineno">   61</span>                total_snapshot_count = len(all_snapshots)</div>
+<div class="line"><span class="lineno">   62</span>            <span class="keywordflow">except</span> Exception <span class="keyword">as</span> e:</div>
+<div class="line"><span class="lineno">   63</span>                Logging.warning(f<span class="stringliteral">&quot;{request_id} vCenter({vcenter_name})からのスナップショット情報取得に失敗: {e}&quot;</span>)</div>
+<div class="line"><span class="lineno">   64</span>                <span class="keywordflow">raise</span> e</div>
+<div class="line"><span class="lineno">   65</span>        <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">   66</span>            <span class="comment"># vCenterを指定しない場合、すべてのvCenterから仮想マシン一覧を取得し、各仮想マシンの持つスナップショット情報を取得</span></div>
+<div class="line"><span class="lineno">   67</span>            futures = {}</div>
+<div class="line"><span class="lineno">   68</span>            <span class="keyword">with</span> ThreadPoolExecutor(max_workers=max_vcenter_web_service_worker_threads) <span class="keyword">as</span> executor:</div>
+<div class="line"><span class="lineno">   69</span>                <span class="keywordflow">try</span>:</div>
+<div class="line"><span class="lineno">   70</span>                    <span class="comment"># 各vCenterから仮想マシン一覧を取得するスレッドを作成</span></div>
+<div class="line"><span class="lineno">   71</span>                    <span class="keywordflow">for</span> vcenter_name <span class="keywordflow">in</span> configs.keys():</div>
+<div class="line"><span class="lineno">   72</span>                        futures[vcenter_name] = executor.submit(</div>
+<div class="line"><span class="lineno">   73</span>                            cls._get_vm_snapshots_by_vm_folders_from_vcenter,</div>
+<div class="line"><span class="lineno">   74</span>                            vcenter_name,</div>
+<div class="line"><span class="lineno">   75</span>                            service_instances,</div>
+<div class="line"><span class="lineno">   76</span>                            configs,</div>
+<div class="line"><span class="lineno">   77</span>                            vm_folders,</div>
+<div class="line"><span class="lineno">   78</span>                            offset_vcenter,</div>
+<div class="line"><span class="lineno">   79</span>                            max_retrieve_vcenter_objects,</div>
+<div class="line"><span class="lineno">   80</span>                        )</div>
+<div class="line"><span class="lineno">   81</span> </div>
+<div class="line"><span class="lineno">   82</span>                    <span class="comment"># 各スレッドの実行結果を回収</span></div>
+<div class="line"><span class="lineno">   83</span>                    <span class="keywordflow">for</span> vcenter_name <span class="keywordflow">in</span> configs.keys():</div>
+<div class="line"><span class="lineno">   84</span>                        snapshots = futures[vcenter_name].result()</div>
+<div class="line"><span class="lineno">   85</span>                        Logging.info(f<span class="stringliteral">&quot;{request_id} vCenter({vcenter_name})からのスナップショット情報取得に成功&quot;</span>)</div>
+<div class="line"><span class="lineno">   86</span>                        all_snapshots.extend(snapshots)</div>
+<div class="line"><span class="lineno">   87</span> </div>
+<div class="line"><span class="lineno">   88</span>                    <span class="comment"># 全スナップショット数を取得</span></div>
+<div class="line"><span class="lineno">   89</span>                    total_snapshot_count = len(all_snapshots)</div>
+<div class="line"><span class="lineno">   90</span> </div>
+<div class="line"><span class="lineno">   91</span>                    <span class="comment"># オフセットと最大件数の調整</span></div>
+<div class="line"><span class="lineno">   92</span>                    all_snapshots = all_snapshots[offset:]</div>
+<div class="line"><span class="lineno">   93</span>                    <span class="keywordflow">if</span> len(all_snapshots) &gt; max_results:</div>
+<div class="line"><span class="lineno">   94</span>                        all_snapshots = all_snapshots[:max_results]</div>
+<div class="line"><span class="lineno">   95</span> </div>
+<div class="line"><span class="lineno">   96</span>                <span class="keywordflow">except</span> Exception <span class="keyword">as</span> e:</div>
+<div class="line"><span class="lineno">   97</span>                    Logging.warning(f<span class="stringliteral">&quot;{request_id} vCenter({vcenter_name})からのVM取得に失敗: {e}&quot;</span>)</div>
+<div class="line"><span class="lineno">   98</span> </div>
+<div class="line"><span class="lineno">   99</span>        <span class="keywordflow">return</span> all_snapshots, total_snapshot_count</div>
+<div class="line"><span class="lineno">  100</span> </div>
+</div><!-- fragment --><div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classvm__snapshot_1_1_vm_snapshot_a7788500d7d8598a75eb23e6ed1a478e6_cgraph.png" border="0" usemap="#aclassvm__snapshot_1_1_vm_snapshot_a7788500d7d8598a75eb23e6ed1a478e6_cgraph" loading="lazy" alt=""/></div>
+<map name="aclassvm__snapshot_1_1_vm_snapshot_a7788500d7d8598a75eb23e6ed1a478e6_cgraph" id="aclassvm__snapshot_1_1_vm_snapshot_a7788500d7d8598a75eb23e6ed1a478e6_cgraph">
+<area shape="rect" title=" " alt="" coords="5,13,229,54"/>
+<area shape="rect" href="classvm__snapshot_1_1_vm_snapshot.html#a3348aef63e8e2f7626454490f258690b" title=" " alt="" coords="277,5,461,61"/>
+<area shape="poly" title=" " alt="" coords="229,30,261,30,261,36,229,36"/>
+<area shape="rect" href="classvm__snapshot_1_1_vm_snapshot.html#a0a70c115f376f3af020bb43b37f6abad" title=" " alt="" coords="509,13,700,54"/>
+<area shape="poly" title=" " alt="" coords="462,30,494,30,494,36,462,36"/>
+<area shape="rect" href="classvm__snapshot_1_1_vm_snapshot.html#aa6e0e6d3eb9a612ca97db737337ecd5a" title=" " alt="" coords="748,13,932,54"/>
+<area shape="poly" title=" " alt="" coords="701,30,732,30,732,36,701,36"/>
+</map>
+</div>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">メンバ詳解</h2>
+<a id="abfc6e04ef4fc18684d6e950335aa252b" name="abfc6e04ef4fc18684d6e950335aa252b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abfc6e04ef4fc18684d6e950335aa252b">&#9670;&#160;</a></span>VLB_MAX_RETRIEVE_VCENTER_OBJECTS_DEFAULT</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int vm_snapshot.VmSnapshot.VLB_MAX_RETRIEVE_VCENTER_OBJECTS_DEFAULT = 1000</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition"> <a class="el" href="vm__snapshot_8py_source.html">vm_snapshot.py</a> の <a class="el" href="vm__snapshot_8py_source.html#l00015">15</a> 行目に定義があります。</p>
+
+</div>
+</div>
+<a id="a0edc8956324e878d15e26fdaf5f417bb" name="a0edc8956324e878d15e26fdaf5f417bb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0edc8956324e878d15e26fdaf5f417bb">&#9670;&#160;</a></span>VLB_MAX_VCENTER_WEB_SERVICE_WORKER_THREADS_DEFAULT</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int vm_snapshot.VmSnapshot.VLB_MAX_VCENTER_WEB_SERVICE_WORKER_THREADS_DEFAULT = 4</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition"> <a class="el" href="vm__snapshot_8py_source.html">vm_snapshot.py</a> の <a class="el" href="vm__snapshot_8py_source.html#l00016">16</a> 行目に定義があります。</p>
+
+</div>
+</div>
+<hr/>このクラス詳解は次のファイルから抽出されました:<ul>
+<li>vcenter-lookup-bridge/app/vcenter_lookup_bridge/vmware/<a class="el" href="vm__snapshot_8py_source.html">vm_snapshot.py</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespacevm__snapshot.html">vm_snapshot</a></li><li class="navelem"><a href="classvm__snapshot_1_1_vm_snapshot.html">VmSnapshot</a></li>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

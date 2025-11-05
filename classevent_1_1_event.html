@@ -1,0 +1,692 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>vCenter Lookup Bridge: event.Event クラス</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">vCenter Lookup Bridge
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','検索',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('classevent_1_1_event.html','','classevent_1_1_event-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">event.Event クラス</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="dynheader">
+event.Event の継承関係図</div>
+<div class="dyncontent">
+<div class="center"><img src="classevent_1_1_event__inherit__graph.png" border="0" usemap="#aevent_8_event_inherit__map" loading="lazy" alt="Inheritance graph"/></div>
+<map name="aevent_8_event_inherit__map" id="aevent_8_event_inherit__map">
+<area shape="rect" title=" " alt="" coords="5,120,237,342"/>
+<area shape="rect" title=" " alt="" coords="98,5,144,72"/>
+<area shape="poly" title=" " alt="" coords="124,87,124,120,119,120,119,87"/>
+</map>
+</div>
+<div class="dynheader">
+event.Event 連携図</div>
+<div class="dyncontent">
+<div class="center"><img src="classevent_1_1_event__coll__graph.png" border="0" usemap="#aevent_8_event_coll__map" loading="lazy" alt="Collaboration graph"/></div>
+<map name="aevent_8_event_coll__map" id="aevent_8_event_coll__map">
+<area shape="rect" title=" " alt="" coords="5,120,237,342"/>
+<area shape="rect" title=" " alt="" coords="98,5,144,72"/>
+<area shape="poly" title=" " alt="" coords="124,87,124,120,119,120,119,87"/>
+</map>
+</div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+公開メンバ関数</h2></td></tr>
+<tr class="memitem:a7629e3d501a74d18eb1f6fb702654f34" id="r_a7629e3d501a74d18eb1f6fb702654f34"><td class="memItemLeft" align="right" valign="top">tuple[list[EventResponseSchema], int]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7629e3d501a74d18eb1f6fb702654f34">get_events_from_all_vcenters</a> (cls, dict service_instances, configs, Optional[str] vcenter_name=None, str begin_time=None, str end_time=None, int days_ago_begin=None, int days_ago_end=None, int hours_ago_begin=None, int hours_ago_end=None, List[str] event_types=None, List[str] event_sources=None, List[str] user_names=None, List[str] ip_addresses=None, offset=0, max_results=100, str request_id=None)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-attribs" class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+静的公開変数類</h2></td></tr>
+<tr class="memitem:aef6a0d609ebfa0571594427a2bf87d27" id="r_aef6a0d609ebfa0571594427a2bf87d27"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aef6a0d609ebfa0571594427a2bf87d27">VLB_MAX_RETRIEVE_VCENTER_OBJECTS_DEFAULT</a> = 1000</td></tr>
+<tr class="memitem:a0317870efdad1932f3af60b76720dcc5" id="r_a0317870efdad1932f3af60b76720dcc5"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0317870efdad1932f3af60b76720dcc5">VLB_MAX_VCENTER_WEB_SERVICE_WORKER_THREADS_DEFAULT</a> = 10</td></tr>
+<tr class="memitem:a50508c9ee4828d2c4dbd3e35fbed1d9d" id="r_a50508c9ee4828d2c4dbd3e35fbed1d9d"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a50508c9ee4828d2c4dbd3e35fbed1d9d">VLB_MAX_RETRIEVE_EVENTS_PER_VCENTER_DEFAULT</a> = 1000</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+限定公開メンバ関数</h2></td></tr>
+<tr class="memitem:af5b7418c177b21fcdca586c57a60bef9" id="r_af5b7418c177b21fcdca586c57a60bef9"><td class="memItemLeft" align="right" valign="top">list[EventResponseSchema]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af5b7418c177b21fcdca586c57a60bef9">_get_events_from_vcenter</a> (cls, str vcenter_name, dict service_instances, str begin_time=None, str end_time=None, int days_ago_begin=None, int days_ago_end=None, int hours_ago_begin=None, int hours_ago_end=None, List[str] event_types=None, List[str] event_sources=None, List[str] user_names=None, List[str] ip_addresses=None, str request_id=None)</td></tr>
+<tr class="memitem:a654e339bfee8fe14a9f9079663a3923d" id="r_a654e339bfee8fe14a9f9079663a3923d"><td class="memItemLeft" align="right" valign="top">EventResponseSchema&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a654e339bfee8fe14a9f9079663a3923d">_generate_event_info</a> (cls, datacenter, vim.Event <a class="el" href="namespaceevent.html">event</a>, str vcenter_name)</td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">詳解</h2>
+<div class="textblock"><pre class="fragment">イベント情報を取得するクラス</pre> 
+<p class="definition"> <a class="el" href="event_8py_source.html">event.py</a> の <a class="el" href="event_8py_source.html#l00012">12</a> 行目に定義があります。</p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">関数詳解</h2>
+<a id="a654e339bfee8fe14a9f9079663a3923d" name="a654e339bfee8fe14a9f9079663a3923d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a654e339bfee8fe14a9f9079663a3923d">&#9670;&#160;</a></span>_generate_event_info()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> EventResponseSchema event.Event._generate_event_info </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>cls</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>datacenter</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">vim.Event</td>          <td class="paramname"><span class="paramname"><em>event</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str</td>          <td class="paramname"><span class="paramname"><em>vcenter_name</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<pre class="fragment">イベント情報を生成</pre> 
+<p class="definition"> <a class="el" href="event_8py_source.html">event.py</a> の <a class="el" href="event_8py_source.html#l00221">221</a> 行目に定義があります。</p>
+<div class="fragment"><div class="line"><span class="lineno">  221</span>    <span class="keyword">def </span>_generate_event_info(cls, datacenter, event: vim.Event, vcenter_name: str) -&gt; EventResponseSchema:</div>
+<div class="line"><span class="lineno">  222</span>        <span class="stringliteral">&quot;&quot;&quot;イベント情報を生成&quot;&quot;&quot;</span></div>
+<div class="line"><span class="lineno">  223</span> </div>
+<div class="line"><span class="lineno">  224</span>        <span class="keywordflow">if</span> hasattr(event, <span class="stringliteral">&quot;entity&quot;</span>) <span class="keywordflow">and</span> event.entity <span class="keywordflow">is</span> <span class="keywordflow">not</span> <span class="keywordtype">None</span>:</div>
+<div class="line"><span class="lineno">  225</span>            event_source = event.entity.name</div>
+<div class="line"><span class="lineno">  226</span>        <span class="keywordflow">elif</span> hasattr(event, <span class="stringliteral">&quot;host&quot;</span>) <span class="keywordflow">and</span> event.host <span class="keywordflow">is</span> <span class="keywordflow">not</span> <span class="keywordtype">None</span>:</div>
+<div class="line"><span class="lineno">  227</span>            event_source = event.host.name</div>
+<div class="line"><span class="lineno">  228</span>        <span class="keywordflow">elif</span> hasattr(event, <span class="stringliteral">&quot;vm&quot;</span>) <span class="keywordflow">and</span> event.vm <span class="keywordflow">is</span> <span class="keywordflow">not</span> <span class="keywordtype">None</span>:</div>
+<div class="line"><span class="lineno">  229</span>            event_source = event.vm.name</div>
+<div class="line"><span class="lineno">  230</span>        <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">  231</span>            event_source = <span class="keywordtype">None</span></div>
+<div class="line"><span class="lineno">  232</span> </div>
+<div class="line"><span class="lineno">  233</span>        <span class="keywordflow">if</span> hasattr(event, <span class="stringliteral">&quot;ipAddress&quot;</span>) <span class="keywordflow">and</span> event.ipAddress:</div>
+<div class="line"><span class="lineno">  234</span>            ip_address = event.ipAddress</div>
+<div class="line"><span class="lineno">  235</span>        <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">  236</span>            ip_address = <span class="keywordtype">None</span></div>
+<div class="line"><span class="lineno">  237</span> </div>
+<div class="line"><span class="lineno">  238</span>        event_info = {</div>
+<div class="line"><span class="lineno">  239</span>            <span class="stringliteral">&quot;vcenter&quot;</span>: vcenter_name,</div>
+<div class="line"><span class="lineno">  240</span>            <span class="stringliteral">&quot;datacenter&quot;</span>: datacenter.name,</div>
+<div class="line"><span class="lineno">  241</span>            <span class="stringliteral">&quot;eventType&quot;</span>: type(event).__name__.replace(<span class="stringliteral">&quot;vim.event.&quot;</span>, <span class="stringliteral">&quot;&quot;</span>),</div>
+<div class="line"><span class="lineno">  242</span>            <span class="stringliteral">&quot;message&quot;</span>: event.fullFormattedMessage,</div>
+<div class="line"><span class="lineno">  243</span>            <span class="stringliteral">&quot;createdTime&quot;</span>: event.createdTime.isoformat(),</div>
+<div class="line"><span class="lineno">  244</span>            <span class="stringliteral">&quot;eventSource&quot;</span>: event_source,</div>
+<div class="line"><span class="lineno">  245</span>            <span class="stringliteral">&quot;ipAddress&quot;</span>: ip_address,</div>
+<div class="line"><span class="lineno">  246</span>            <span class="stringliteral">&quot;userName&quot;</span>: event.userName,</div>
+<div class="line"><span class="lineno">  247</span>        }</div>
+<div class="line"><span class="lineno">  248</span>        <span class="keywordflow">return</span> EventResponseSchema(**event_info)</div>
+</div><!-- fragment --><div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classevent_1_1_event_a654e339bfee8fe14a9f9079663a3923d_icgraph.png" border="0" usemap="#aclassevent_1_1_event_a654e339bfee8fe14a9f9079663a3923d_icgraph" loading="lazy" alt=""/></div>
+<map name="aclassevent_1_1_event_a654e339bfee8fe14a9f9079663a3923d_icgraph" id="aclassevent_1_1_event_a654e339bfee8fe14a9f9079663a3923d_icgraph">
+<area shape="rect" title=" " alt="" coords="427,5,579,46"/>
+<area shape="rect" href="classevent_1_1_event.html#af5b7418c177b21fcdca586c57a60bef9" title=" " alt="" coords="213,5,379,46"/>
+<area shape="poly" title=" " alt="" coords="412,28,379,28,379,23,412,23"/>
+<area shape="rect" href="classevent_1_1_event.html#a7629e3d501a74d18eb1f6fb702654f34" title=" " alt="" coords="5,5,165,46"/>
+<area shape="poly" title=" " alt="" coords="197,28,165,28,165,23,197,23"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="af5b7418c177b21fcdca586c57a60bef9" name="af5b7418c177b21fcdca586c57a60bef9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af5b7418c177b21fcdca586c57a60bef9">&#9670;&#160;</a></span>_get_events_from_vcenter()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> list[EventResponseSchema] event.Event._get_events_from_vcenter </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>cls</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str</td>          <td class="paramname"><span class="paramname"><em>vcenter_name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">dict</td>          <td class="paramname"><span class="paramname"><em>service_instances</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str </td>          <td class="paramname"><span class="paramname"><em>begin_time</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str </td>          <td class="paramname"><span class="paramname"><em>end_time</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int </td>          <td class="paramname"><span class="paramname"><em>days_ago_begin</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int </td>          <td class="paramname"><span class="paramname"><em>days_ago_end</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int </td>          <td class="paramname"><span class="paramname"><em>hours_ago_begin</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int </td>          <td class="paramname"><span class="paramname"><em>hours_ago_end</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">List[str] </td>          <td class="paramname"><span class="paramname"><em>event_types</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">List[str] </td>          <td class="paramname"><span class="paramname"><em>event_sources</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">List[str] </td>          <td class="paramname"><span class="paramname"><em>user_names</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">List[str] </td>          <td class="paramname"><span class="paramname"><em>ip_addresses</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str </td>          <td class="paramname"><span class="paramname"><em>request_id</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<pre class="fragment">特定のvCenterからイベント一覧を取得</pre> 
+<p class="definition"> <a class="el" href="event_8py_source.html">event.py</a> の <a class="el" href="event_8py_source.html#l00124">124</a> 行目に定義があります。</p>
+<div class="fragment"><div class="line"><span class="lineno">  139</span>    ) -&gt; list[EventResponseSchema]:</div>
+<div class="line"><span class="lineno">  140</span>        <span class="stringliteral">&quot;&quot;&quot;特定のvCenterからイベント一覧を取得&quot;&quot;&quot;</span></div>
+<div class="line"><span class="lineno">  141</span> </div>
+<div class="line"><span class="lineno">  142</span>        results = []</div>
+<div class="line"><span class="lineno">  143</span>        max_retrieve_events = int(</div>
+<div class="line"><span class="lineno">  144</span>            os.getenv(</div>
+<div class="line"><span class="lineno">  145</span>                <span class="stringliteral">&quot;VLB_MAX_RETRIEVE_EVENTS_PER_VCENTER&quot;</span>,</div>
+<div class="line"><span class="lineno">  146</span>                cls.VLB_MAX_RETRIEVE_EVENTS_PER_VCENTER_DEFAULT,</div>
+<div class="line"><span class="lineno">  147</span>            )</div>
+<div class="line"><span class="lineno">  148</span>        )</div>
+<div class="line"><span class="lineno">  149</span> </div>
+<div class="line"><span class="lineno">  150</span>        <span class="comment"># 指定されたvCenterのService Instanceを取得</span></div>
+<div class="line"><span class="lineno">  151</span>        <span class="keywordflow">if</span> vcenter_name <span class="keywordflow">not</span> <span class="keywordflow">in</span> service_instances:</div>
+<div class="line"><span class="lineno">  152</span>            <span class="keywordflow">raise</span> HTTPException(status_code=404, detail=f<span class="stringliteral">&quot;vCenter({vcenter_name}) not found&quot;</span>)</div>
+<div class="line"><span class="lineno">  153</span> </div>
+<div class="line"><span class="lineno">  154</span>        content = service_instances[vcenter_name].RetrieveContent()</div>
+<div class="line"><span class="lineno">  155</span>        datacenter = content.rootFolder.childEntity[0]</div>
+<div class="line"><span class="lineno">  156</span> </div>
+<div class="line"><span class="lineno">  157</span>        event_mgr = content.eventManager</div>
+<div class="line"><span class="lineno">  158</span>        filter_spec = vim.event.EventFilterSpec()</div>
+<div class="line"><span class="lineno">  159</span>        time_filter = vim.event.EventFilterSpec.ByTime()</div>
+<div class="line"><span class="lineno">  160</span> </div>
+<div class="line"><span class="lineno">  161</span>        <span class="comment"># 時間帯の指定がない場合、7日前からのイベントを取得</span></div>
+<div class="line"><span class="lineno">  162</span>        <span class="keywordflow">if</span> hours_ago_begin:</div>
+<div class="line"><span class="lineno">  163</span>            time_filter.beginTime = (datetime.datetime.now() - datetime.timedelta(hours=hours_ago_begin)).astimezone(</div>
+<div class="line"><span class="lineno">  164</span>                datetime.timezone.utc</div>
+<div class="line"><span class="lineno">  165</span>            )</div>
+<div class="line"><span class="lineno">  166</span>        <span class="keywordflow">elif</span> days_ago_begin:</div>
+<div class="line"><span class="lineno">  167</span>            time_filter.beginTime = (datetime.datetime.now() - datetime.timedelta(days=days_ago_begin)).astimezone(</div>
+<div class="line"><span class="lineno">  168</span>                datetime.timezone.utc</div>
+<div class="line"><span class="lineno">  169</span>            )</div>
+<div class="line"><span class="lineno">  170</span>        <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">  171</span>            <span class="keywordflow">if</span> begin_time:</div>
+<div class="line"><span class="lineno">  172</span>                time_filter.beginTime = datetime.datetime.fromisoformat(begin_time)</div>
+<div class="line"><span class="lineno">  173</span>            <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">  174</span>                time_filter.beginTime = datetime.datetime.now() - datetime.timedelta(days=7)</div>
+<div class="line"><span class="lineno">  175</span> </div>
+<div class="line"><span class="lineno">  176</span>        <span class="comment"># 時間帯の指定がない場合、現在までのイベントを取得</span></div>
+<div class="line"><span class="lineno">  177</span>        <span class="keywordflow">if</span> hours_ago_end:</div>
+<div class="line"><span class="lineno">  178</span>            time_filter.endTime = (datetime.datetime.now() - datetime.timedelta(hours=hours_ago_end)).astimezone(</div>
+<div class="line"><span class="lineno">  179</span>                datetime.timezone.utc</div>
+<div class="line"><span class="lineno">  180</span>            )</div>
+<div class="line"><span class="lineno">  181</span>        <span class="keywordflow">elif</span> days_ago_end:</div>
+<div class="line"><span class="lineno">  182</span>            time_filter.endTime = (datetime.datetime.now() - datetime.timedelta(days=days_ago_end)).astimezone(</div>
+<div class="line"><span class="lineno">  183</span>                datetime.timezone.utc</div>
+<div class="line"><span class="lineno">  184</span>            )</div>
+<div class="line"><span class="lineno">  185</span>        <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">  186</span>            <span class="keywordflow">if</span> end_time:</div>
+<div class="line"><span class="lineno">  187</span>                time_filter.endTime = datetime.datetime.fromisoformat(end_time)</div>
+<div class="line"><span class="lineno">  188</span>            <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">  189</span>                time_filter.endTime = datetime.datetime.now()</div>
+<div class="line"><span class="lineno">  190</span> </div>
+<div class="line"><span class="lineno">  191</span>        filter_spec.time = time_filter</div>
+<div class="line"><span class="lineno">  192</span> </div>
+<div class="line"><span class="lineno">  193</span>        <span class="comment"># イベントタイプの指定をした場合、該当イベントのみ取得するフィルタを設定</span></div>
+<div class="line"><span class="lineno">  194</span>        <span class="keywordflow">if</span> event_types:</div>
+<div class="line"><span class="lineno">  195</span>            filter_spec.eventTypeId = event_types</div>
+<div class="line"><span class="lineno">  196</span> </div>
+<div class="line"><span class="lineno">  197</span>        <span class="comment"># ユーザ名を指定した場合、ユーザフィルタを指定</span></div>
+<div class="line"><span class="lineno">  198</span>        <span class="keywordflow">if</span> user_names:</div>
+<div class="line"><span class="lineno">  199</span>            user_filter = vim.event.EventFilterSpec.ByUsername()</div>
+<div class="line"><span class="lineno">  200</span>            user_filter.userList = user_names</div>
+<div class="line"><span class="lineno">  201</span>            filter_spec.userName = user_filter</div>
+<div class="line"><span class="lineno">  202</span>        collector = event_mgr.CreateCollectorForEvents(filter=filter_spec)</div>
+<div class="line"><span class="lineno">  203</span>        events = collector.ReadNextEvents(max_retrieve_events)</div>
+<div class="line"><span class="lineno">  204</span> </div>
+<div class="line"><span class="lineno">  205</span>        <span class="keywordflow">for</span> event <span class="keywordflow">in</span> events:</div>
+<div class="line"><span class="lineno">  206</span>            <span class="keywordflow">if</span> isinstance(event, vim.Event):</div>
+<div class="line"><span class="lineno">  207</span>                event_info = cls._generate_event_info(datacenter, event, vcenter_name)</div>
+<div class="line"><span class="lineno">  208</span>                <span class="comment"># IPアドレスの条件を指定した場合、マッチしないイベントをスキップ</span></div>
+<div class="line"><span class="lineno">  209</span>                <span class="keywordflow">if</span> ip_addresses:</div>
+<div class="line"><span class="lineno">  210</span>                    <span class="keywordflow">if</span> event_info.ipAddress <span class="keywordflow">not</span> <span class="keywordflow">in</span> ip_addresses:</div>
+<div class="line"><span class="lineno">  211</span>                        <span class="keywordflow">continue</span></div>
+<div class="line"><span class="lineno">  212</span>                <span class="comment"># イベントソースの条件を指定した場合、マッチしないイベントをスキップ</span></div>
+<div class="line"><span class="lineno">  213</span>                <span class="keywordflow">if</span> event_sources:</div>
+<div class="line"><span class="lineno">  214</span>                    <span class="keywordflow">if</span> event_info.eventSource <span class="keywordflow">not</span> <span class="keywordflow">in</span> event_sources:</div>
+<div class="line"><span class="lineno">  215</span>                        <span class="keywordflow">continue</span></div>
+<div class="line"><span class="lineno">  216</span>                results.append(event_info)</div>
+<div class="line"><span class="lineno">  217</span>        <span class="keywordflow">return</span> results</div>
+<div class="line"><span class="lineno">  218</span> </div>
+</div><!-- fragment --><div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classevent_1_1_event_af5b7418c177b21fcdca586c57a60bef9_cgraph.png" border="0" usemap="#aclassevent_1_1_event_af5b7418c177b21fcdca586c57a60bef9_cgraph" loading="lazy" alt=""/></div>
+<map name="aclassevent_1_1_event_af5b7418c177b21fcdca586c57a60bef9_cgraph" id="aclassevent_1_1_event_af5b7418c177b21fcdca586c57a60bef9_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,172,46"/>
+<area shape="rect" href="classevent_1_1_event.html#a654e339bfee8fe14a9f9079663a3923d" title=" " alt="" coords="220,5,372,46"/>
+<area shape="poly" title=" " alt="" coords="172,23,204,23,204,28,172,28"/>
+</map>
+</div>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classevent_1_1_event_af5b7418c177b21fcdca586c57a60bef9_icgraph.png" border="0" usemap="#aclassevent_1_1_event_af5b7418c177b21fcdca586c57a60bef9_icgraph" loading="lazy" alt=""/></div>
+<map name="aclassevent_1_1_event_af5b7418c177b21fcdca586c57a60bef9_icgraph" id="aclassevent_1_1_event_af5b7418c177b21fcdca586c57a60bef9_icgraph">
+<area shape="rect" title=" " alt="" coords="213,5,379,46"/>
+<area shape="rect" href="classevent_1_1_event.html#a7629e3d501a74d18eb1f6fb702654f34" title=" " alt="" coords="5,5,165,46"/>
+<area shape="poly" title=" " alt="" coords="197,28,165,28,165,23,197,23"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a7629e3d501a74d18eb1f6fb702654f34" name="a7629e3d501a74d18eb1f6fb702654f34"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7629e3d501a74d18eb1f6fb702654f34">&#9670;&#160;</a></span>get_events_from_all_vcenters()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> tuple[list[EventResponseSchema], int] event.Event.get_events_from_all_vcenters </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>cls</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">dict</td>          <td class="paramname"><span class="paramname"><em>service_instances</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>configs</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Optional[str] </td>          <td class="paramname"><span class="paramname"><em>vcenter_name</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str </td>          <td class="paramname"><span class="paramname"><em>begin_time</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str </td>          <td class="paramname"><span class="paramname"><em>end_time</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int </td>          <td class="paramname"><span class="paramname"><em>days_ago_begin</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int </td>          <td class="paramname"><span class="paramname"><em>days_ago_end</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int </td>          <td class="paramname"><span class="paramname"><em>hours_ago_begin</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int </td>          <td class="paramname"><span class="paramname"><em>hours_ago_end</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">List[str] </td>          <td class="paramname"><span class="paramname"><em>event_types</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">List[str] </td>          <td class="paramname"><span class="paramname"><em>event_sources</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">List[str] </td>          <td class="paramname"><span class="paramname"><em>user_names</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">List[str] </td>          <td class="paramname"><span class="paramname"><em>ip_addresses</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>offset</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>max_results</em></span><span class="paramdefsep"> = </span><span class="paramdefval">100</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str </td>          <td class="paramname"><span class="paramname"><em>request_id</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">全vCenterからイベント一覧を取得</pre> 
+<p class="definition"> <a class="el" href="event_8py_source.html">event.py</a> の <a class="el" href="event_8py_source.html#l00022">22</a> 行目に定義があります。</p>
+<div class="fragment"><div class="line"><span class="lineno">   40</span>    ) -&gt; tuple[list[EventResponseSchema], int]:</div>
+<div class="line"><span class="lineno">   41</span>        <span class="stringliteral">&quot;&quot;&quot;全vCenterからイベント一覧を取得&quot;&quot;&quot;</span></div>
+<div class="line"><span class="lineno">   42</span> </div>
+<div class="line"><span class="lineno">   43</span>        all_events = []</div>
+<div class="line"><span class="lineno">   44</span>        total_event_count = 0</div>
+<div class="line"><span class="lineno">   45</span>        max_vcenter_web_service_worker_threads = int(</div>
+<div class="line"><span class="lineno">   46</span>            os.getenv(</div>
+<div class="line"><span class="lineno">   47</span>                <span class="stringliteral">&quot;VLB_MAX_VCENTER_WEB_SERVICE_WORKER_THREADS&quot;</span>,</div>
+<div class="line"><span class="lineno">   48</span>                cls.VLB_MAX_VCENTER_WEB_SERVICE_WORKER_THREADS_DEFAULT,</div>
+<div class="line"><span class="lineno">   49</span>            )</div>
+<div class="line"><span class="lineno">   50</span>        )</div>
+<div class="line"><span class="lineno">   51</span> </div>
+<div class="line"><span class="lineno">   52</span>        <span class="keywordflow">if</span> vcenter_name:</div>
+<div class="line"><span class="lineno">   53</span>            <span class="comment"># vCenterを指定した場合、指定したvCenterからイベント一覧を取得</span></div>
+<div class="line"><span class="lineno">   54</span>            <span class="keywordflow">try</span>:</div>
+<div class="line"><span class="lineno">   55</span>                events = cls._get_events_from_vcenter(</div>
+<div class="line"><span class="lineno">   56</span>                    vcenter_name=vcenter_name,</div>
+<div class="line"><span class="lineno">   57</span>                    service_instances=service_instances,</div>
+<div class="line"><span class="lineno">   58</span>                    begin_time=begin_time,</div>
+<div class="line"><span class="lineno">   59</span>                    end_time=end_time,</div>
+<div class="line"><span class="lineno">   60</span>                    days_ago_begin=days_ago_begin,</div>
+<div class="line"><span class="lineno">   61</span>                    days_ago_end=days_ago_end,</div>
+<div class="line"><span class="lineno">   62</span>                    hours_ago_begin=hours_ago_begin,</div>
+<div class="line"><span class="lineno">   63</span>                    hours_ago_end=hours_ago_end,</div>
+<div class="line"><span class="lineno">   64</span>                    event_types=event_types,</div>
+<div class="line"><span class="lineno">   65</span>                    event_sources=event_sources,</div>
+<div class="line"><span class="lineno">   66</span>                    user_names=user_names,</div>
+<div class="line"><span class="lineno">   67</span>                    ip_addresses=ip_addresses,</div>
+<div class="line"><span class="lineno">   68</span>                    request_id=request_id,</div>
+<div class="line"><span class="lineno">   69</span>                )</div>
+<div class="line"><span class="lineno">   70</span>                Logging.info(f<span class="stringliteral">&quot;{request_id} vCenter({vcenter_name})からのイベント情報取得に成功&quot;</span>)</div>
+<div class="line"><span class="lineno">   71</span>                all_events.extend(events)</div>
+<div class="line"><span class="lineno">   72</span>                total_event_count = len(all_events)</div>
+<div class="line"><span class="lineno">   73</span>            <span class="keywordflow">except</span> ValueError <span class="keyword">as</span> e:</div>
+<div class="line"><span class="lineno">   74</span>                <span class="keywordflow">raise</span> HTTPException(status_code=422, detail=f<span class="stringliteral">&quot;日付/時刻パラメータの書式が不正です。&quot;</span>)</div>
+<div class="line"><span class="lineno">   75</span>            <span class="keywordflow">except</span> Exception <span class="keyword">as</span> e:</div>
+<div class="line"><span class="lineno">   76</span>                Logging.error(f<span class="stringliteral">&quot;{request_id} vCenter({vcenter_name})からのイベント情報取得に失敗: {e}&quot;</span>)</div>
+<div class="line"><span class="lineno">   77</span>        <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">   78</span>            <span class="comment"># vCenterを指定しない場合、すべてのvCenterからイベント一覧を取得</span></div>
+<div class="line"><span class="lineno">   79</span>            futures = {}</div>
+<div class="line"><span class="lineno">   80</span>            <span class="keyword">with</span> ThreadPoolExecutor(max_workers=max_vcenter_web_service_worker_threads) <span class="keyword">as</span> executor:</div>
+<div class="line"><span class="lineno">   81</span>                <span class="keywordflow">try</span>:</div>
+<div class="line"><span class="lineno">   82</span>                    <span class="comment"># 各vCenterからイベント一覧を取得するスレッドを作成</span></div>
+<div class="line"><span class="lineno">   83</span>                    <span class="keywordflow">for</span> vcenter_name <span class="keywordflow">in</span> configs.keys():</div>
+<div class="line"><span class="lineno">   84</span>                        futures[vcenter_name] = executor.submit(</div>
+<div class="line"><span class="lineno">   85</span>                            cls._get_events_from_vcenter,</div>
+<div class="line"><span class="lineno">   86</span>                            vcenter_name,</div>
+<div class="line"><span class="lineno">   87</span>                            service_instances,</div>
+<div class="line"><span class="lineno">   88</span>                            begin_time,</div>
+<div class="line"><span class="lineno">   89</span>                            end_time,</div>
+<div class="line"><span class="lineno">   90</span>                            days_ago_begin,</div>
+<div class="line"><span class="lineno">   91</span>                            days_ago_end,</div>
+<div class="line"><span class="lineno">   92</span>                            hours_ago_begin,</div>
+<div class="line"><span class="lineno">   93</span>                            hours_ago_end,</div>
+<div class="line"><span class="lineno">   94</span>                            event_types,</div>
+<div class="line"><span class="lineno">   95</span>                            event_sources,</div>
+<div class="line"><span class="lineno">   96</span>                            user_names,</div>
+<div class="line"><span class="lineno">   97</span>                            ip_addresses,</div>
+<div class="line"><span class="lineno">   98</span>                            request_id,</div>
+<div class="line"><span class="lineno">   99</span>                        )</div>
+<div class="line"><span class="lineno">  100</span> </div>
+<div class="line"><span class="lineno">  101</span>                    <span class="comment"># 各スレッドの実行結果を回収</span></div>
+<div class="line"><span class="lineno">  102</span>                    <span class="keywordflow">for</span> vcenter_name <span class="keywordflow">in</span> configs.keys():</div>
+<div class="line"><span class="lineno">  103</span>                        events = futures[vcenter_name].result()</div>
+<div class="line"><span class="lineno">  104</span>                        Logging.info(f<span class="stringliteral">&quot;{request_id} vCenter({vcenter_name})からのイベント情報取得に成功&quot;</span>)</div>
+<div class="line"><span class="lineno">  105</span>                        all_events.extend(events)</div>
+<div class="line"><span class="lineno">  106</span> </div>
+<div class="line"><span class="lineno">  107</span>                    <span class="comment"># 全イベント数を取得</span></div>
+<div class="line"><span class="lineno">  108</span>                    total_event_count = len(all_events)</div>
+<div class="line"><span class="lineno">  109</span> </div>
+<div class="line"><span class="lineno">  110</span>                    <span class="comment"># オフセットと最大件数の調整</span></div>
+<div class="line"><span class="lineno">  111</span>                    all_events = all_events[offset:]</div>
+<div class="line"><span class="lineno">  112</span>                    <span class="keywordflow">if</span> len(all_events) &gt; max_results:</div>
+<div class="line"><span class="lineno">  113</span>                        all_events = all_events[:max_results]</div>
+<div class="line"><span class="lineno">  114</span> </div>
+<div class="line"><span class="lineno">  115</span>                <span class="keywordflow">except</span> ValueError <span class="keyword">as</span> e:</div>
+<div class="line"><span class="lineno">  116</span>                    <span class="keywordflow">raise</span> HTTPException(status_code=422, detail=f<span class="stringliteral">&quot;日付/時刻パラメータの書式が不正です。&quot;</span>)</div>
+<div class="line"><span class="lineno">  117</span>                <span class="keywordflow">except</span> Exception <span class="keyword">as</span> e:</div>
+<div class="line"><span class="lineno">  118</span>                    Logging.error(f<span class="stringliteral">&quot;{request_id} vCenter({vcenter_name})からのイベント情報取得に失敗: {e}&quot;</span>)</div>
+<div class="line"><span class="lineno">  119</span> </div>
+<div class="line"><span class="lineno">  120</span>        <span class="keywordflow">return</span> all_events, total_event_count</div>
+<div class="line"><span class="lineno">  121</span> </div>
+</div><!-- fragment --><div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classevent_1_1_event_a7629e3d501a74d18eb1f6fb702654f34_cgraph.png" border="0" usemap="#aclassevent_1_1_event_a7629e3d501a74d18eb1f6fb702654f34_cgraph" loading="lazy" alt=""/></div>
+<map name="aclassevent_1_1_event_a7629e3d501a74d18eb1f6fb702654f34_cgraph" id="aclassevent_1_1_event_a7629e3d501a74d18eb1f6fb702654f34_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,165,46"/>
+<area shape="rect" href="classevent_1_1_event.html#af5b7418c177b21fcdca586c57a60bef9" title=" " alt="" coords="213,5,379,46"/>
+<area shape="poly" title=" " alt="" coords="165,23,197,23,197,28,165,28"/>
+<area shape="rect" href="classevent_1_1_event.html#a654e339bfee8fe14a9f9079663a3923d" title=" " alt="" coords="427,5,579,46"/>
+<area shape="poly" title=" " alt="" coords="379,23,411,23,411,28,379,28"/>
+</map>
+</div>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">メンバ詳解</h2>
+<a id="a50508c9ee4828d2c4dbd3e35fbed1d9d" name="a50508c9ee4828d2c4dbd3e35fbed1d9d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a50508c9ee4828d2c4dbd3e35fbed1d9d">&#9670;&#160;</a></span>VLB_MAX_RETRIEVE_EVENTS_PER_VCENTER_DEFAULT</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int event.Event.VLB_MAX_RETRIEVE_EVENTS_PER_VCENTER_DEFAULT = 1000</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition"> <a class="el" href="event_8py_source.html">event.py</a> の <a class="el" href="event_8py_source.html#l00018">18</a> 行目に定義があります。</p>
+
+</div>
+</div>
+<a id="aef6a0d609ebfa0571594427a2bf87d27" name="aef6a0d609ebfa0571594427a2bf87d27"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aef6a0d609ebfa0571594427a2bf87d27">&#9670;&#160;</a></span>VLB_MAX_RETRIEVE_VCENTER_OBJECTS_DEFAULT</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int event.Event.VLB_MAX_RETRIEVE_VCENTER_OBJECTS_DEFAULT = 1000</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition"> <a class="el" href="event_8py_source.html">event.py</a> の <a class="el" href="event_8py_source.html#l00016">16</a> 行目に定義があります。</p>
+
+</div>
+</div>
+<a id="a0317870efdad1932f3af60b76720dcc5" name="a0317870efdad1932f3af60b76720dcc5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0317870efdad1932f3af60b76720dcc5">&#9670;&#160;</a></span>VLB_MAX_VCENTER_WEB_SERVICE_WORKER_THREADS_DEFAULT</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int event.Event.VLB_MAX_VCENTER_WEB_SERVICE_WORKER_THREADS_DEFAULT = 10</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition"> <a class="el" href="event_8py_source.html">event.py</a> の <a class="el" href="event_8py_source.html#l00017">17</a> 行目に定義があります。</p>
+
+</div>
+</div>
+<hr/>このクラス詳解は次のファイルから抽出されました:<ul>
+<li>vcenter-lookup-bridge/app/vcenter_lookup_bridge/vmware/<a class="el" href="event_8py_source.html">event.py</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespaceevent.html">event</a></li><li class="navelem"><a href="classevent_1_1_event.html">Event</a></li>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

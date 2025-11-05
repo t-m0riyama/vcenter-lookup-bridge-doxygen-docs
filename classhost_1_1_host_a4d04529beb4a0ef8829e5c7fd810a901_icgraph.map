@@ -1,0 +1,15 @@
+<map id="host.Host._generate_host_info" name="host.Host._generate_host_info">
+<area shape="rect" id="Node000001" title=" " alt="" coords="463,104,602,145"/>
+<area shape="rect" id="Node000002" href="$classhost_1_1_host.html#adbb96640fabfd623550b5cd40beaf0cb" title=" " alt="" coords="256,5,396,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="483,98,414,61,385,49,387,44,416,57,486,94"/>
+<area shape="rect" id="Node000004" href="$classhost_1_1_host.html#a7fa34e73e544347d5574888d2e7e603e" title=" " alt="" coords="253,71,399,111"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="447,113,399,105,400,100,448,108"/>
+<area shape="rect" id="Node000006" href="$classhost__helper_1_1_host_helper.html#ac6eb31f34c7c9759a826bac9cf9c6208" title=" " alt="" coords="237,136,415,177"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="448,140,416,145,415,140,447,135"/>
+<area shape="rect" id="Node000007" href="$classhost__helper_1_1_host_helper.html#a6e15b14580499c0c3cb54f42c8de668a" title=" " alt="" coords="237,201,415,242"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="485,155,416,191,387,203,385,198,414,186,482,150"/>
+<area shape="rect" id="Node000003" href="$classhost_1_1_host.html#a2d8c97ededda6bdaa0b91ae7924d5b71" title=" " alt="" coords="5,5,189,46"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="241,28,189,28,189,23,241,23"/>
+<area shape="rect" id="Node000005" href="$classhost_1_1_host.html#aeb98cbf87011c611e4865543cc915979" title=" " alt="" coords="27,71,167,111"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="237,94,167,94,167,88,237,88"/>
+</map>

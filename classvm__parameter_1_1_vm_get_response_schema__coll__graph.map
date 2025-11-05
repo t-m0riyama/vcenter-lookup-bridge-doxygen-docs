@@ -1,0 +1,9 @@
+<map id="vm_parameter.VmGetResponseSchema" name="vm_parameter.VmGetResponseSchema">
+<area shape="rect" id="Node000001" title=" " alt="" coords="38,453,235,534"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,229,94,295"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="70,308,124,452,119,454,65,310"/>
+<area shape="rect" id="Node000003" href="$classvm__parameter_1_1_vm_detail_response_schema.html" title=" " alt="" coords="118,120,328,405"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="167,419,154,454,149,452,162,417"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="185,5,261,72"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="226,87,226,120,220,120,220,87"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="cluster.Cluster.get_clusters_from_all_vcenters" name="cluster.Cluster.get_clusters_from_all_vcenters">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,190,46"/>
+<area shape="rect" id="Node000002" href="$classcluster_1_1_cluster.html#a94d66b01efcfee336c92dfc10e7de26f" title=" " alt="" coords="238,5,395,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="190,23,222,23,222,28,190,28"/>
+<area shape="rect" id="Node000003" href="$classcluster_1_1_cluster.html#a32aa2c3163699d43290c4e91423fbcd5" title=" " alt="" coords="443,5,608,46"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="395,23,427,23,427,28,395,28"/>
+</map>

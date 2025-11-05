@@ -1,0 +1,11 @@
+<map id="vcenter_parameter.VCenterListResponseSchema" name="vcenter_parameter.VCenterListResponseSchema">
+<area shape="rect" id="Node000001" title=" " alt="" coords="49,310,218,391"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,158,94,224"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="76,236,115,309,110,312,71,238"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="118,158,150,224"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="136,239,136,310,131,310,131,239"/>
+<area shape="rect" id="Node000004" href="$classvcenter__parameter_1_1_v_center_response_schema.html" title=" " alt="" coords="174,120,344,262"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="196,275,167,312,163,308,192,272"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="221,5,297,72"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="262,87,262,120,256,120,256,87"/>
+</map>

@@ -1,0 +1,764 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>vCenter Lookup Bridge: logging.Logging クラス</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">vCenter Lookup Bridge
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','検索',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('classlogging_1_1_logging.html','','classlogging_1_1_logging-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">logging.Logging クラス</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="dynheader">
+logging.Logging の継承関係図</div>
+<div class="dyncontent">
+<div class="center"><img src="classlogging_1_1_logging__inherit__graph.png" border="0" usemap="#alogging_8_logging_inherit__map" loading="lazy" alt="Inheritance graph"/></div>
+<map name="alogging_8_logging_inherit__map" id="alogging_8_logging_inherit__map">
+<area shape="rect" title=" " alt="" coords="5,120,236,404"/>
+<area shape="rect" title=" " alt="" coords="98,5,144,72"/>
+<area shape="poly" title=" " alt="" coords="124,87,124,120,118,120,118,87"/>
+</map>
+</div>
+<div class="dynheader">
+logging.Logging 連携図</div>
+<div class="dyncontent">
+<div class="center"><img src="classlogging_1_1_logging__coll__graph.png" border="0" usemap="#alogging_8_logging_coll__map" loading="lazy" alt="Collaboration graph"/></div>
+<map name="alogging_8_logging_coll__map" id="alogging_8_logging_coll__map">
+<area shape="rect" title=" " alt="" coords="5,120,236,404"/>
+<area shape="rect" title=" " alt="" coords="98,5,144,72"/>
+<area shape="poly" title=" " alt="" coords="124,87,124,120,118,120,118,87"/>
+</map>
+</div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+公開メンバ関数</h2></td></tr>
+<tr class="memitem:ae852cd5f70b3d68d2478fa7c7db60372" id="r_ae852cd5f70b3d68d2478fa7c7db60372"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae852cd5f70b3d68d2478fa7c7db60372">init</a> (cls, log_dir, log_file)</td></tr>
+<tr class="memitem:a6edb97d3bd4c429fa46ccc0c9433b2f3" id="r_a6edb97d3bd4c429fa46ccc0c9433b2f3"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6edb97d3bd4c429fa46ccc0c9433b2f3">get_logger</a> (cls)</td></tr>
+<tr class="memitem:a1450647b2a61c2d17679018b81196b01" id="r_a1450647b2a61c2d17679018b81196b01"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1450647b2a61c2d17679018b81196b01">func_logger</a> (cls, func)</td></tr>
+<tr class="memitem:acdccb36abc0bae4a724336fa5ee0e266" id="r_acdccb36abc0bae4a724336fa5ee0e266"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acdccb36abc0bae4a724336fa5ee0e266">info</a> (cls, message)</td></tr>
+<tr class="memitem:aaccdccdc1146d394bfe06b302cc2cb85" id="r_aaccdccdc1146d394bfe06b302cc2cb85"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaccdccdc1146d394bfe06b302cc2cb85">warning</a> (cls, message)</td></tr>
+<tr class="memitem:af6f42ad8a6ba9b0f398c112833fd05a6" id="r_af6f42ad8a6ba9b0f398c112833fd05a6"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af6f42ad8a6ba9b0f398c112833fd05a6">error</a> (cls, message)</td></tr>
+<tr class="memitem:a8559f3a9b2c5edbdb9398288f1b072e9" id="r_a8559f3a9b2c5edbdb9398288f1b072e9"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8559f3a9b2c5edbdb9398288f1b072e9">debug</a> (cls, message)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静的公開メンバ関数</h2></td></tr>
+<tr class="memitem:a1eb1b4fffbc2f8bcac303764c2b2fb8c" id="r_a1eb1b4fffbc2f8bcac303764c2b2fb8c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1eb1b4fffbc2f8bcac303764c2b2fb8c">get_loglevel_from_string</a> (log_level_string)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-attribs" class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+静的公開変数類</h2></td></tr>
+<tr class="memitem:a301f4e7a919c82badb425801d853c775" id="r_a301f4e7a919c82badb425801d853c775"><td class="memItemLeft" align="right" valign="top">str&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a301f4e7a919c82badb425801d853c775">LOGGER_NAME</a> = &quot;uvicorn.app&quot;</td></tr>
+<tr class="memitem:a3e78725fb67e5df5f0fb8293e19b0718" id="r_a3e78725fb67e5df5f0fb8293e19b0718"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3e78725fb67e5df5f0fb8293e19b0718">FUNC_LOGGER_ARGS_LENGTH_MAX_DEFAULT</a> = 20</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+限定公開メンバ関数</h2></td></tr>
+<tr class="memitem:a62fe04b76aa579a4d823ca09de284eaf" id="r_a62fe04b76aa579a4d823ca09de284eaf"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a62fe04b76aa579a4d823ca09de284eaf">_args_to_str</a> (cls, args)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-static-methods" class="groupheader"><a id="pro-static-methods" name="pro-static-methods"></a>
+静的限定公開メンバ関数</h2></td></tr>
+<tr class="memitem:a35d6c93b75463044be7ed3e03a709441" id="r_a35d6c93b75463044be7ed3e03a709441"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a35d6c93b75463044be7ed3e03a709441">_truncate_string</a> (target_string, max_length, trunceted_mark=&quot; ~&quot;)</td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">詳解</h2>
+<div class="textblock"><pre class="fragment">ロギングクラス</pre> 
+<p class="definition"> <a class="el" href="logging_8py_source.html">logging.py</a> の <a class="el" href="logging_8py_source.html#l00009">9</a> 行目に定義があります。</p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">関数詳解</h2>
+<a id="a62fe04b76aa579a4d823ca09de284eaf" name="a62fe04b76aa579a4d823ca09de284eaf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a62fe04b76aa579a4d823ca09de284eaf">&#9670;&#160;</a></span>_args_to_str()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">logging.Logging._args_to_str </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>cls</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>args</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition"> <a class="el" href="logging_8py_source.html">logging.py</a> の <a class="el" href="logging_8py_source.html#l00065">65</a> 行目に定義があります。</p>
+<div class="fragment"><div class="line"><span class="lineno">   65</span>    <span class="keyword">def </span>_args_to_str(cls, args):</div>
+<div class="line"><span class="lineno">   66</span>        args_dict = {}</div>
+<div class="line"><span class="lineno">   67</span>        non_dict_index = 0</div>
+<div class="line"><span class="lineno">   68</span>        <span class="keywordflow">for</span> arg <span class="keywordflow">in</span> args:</div>
+<div class="line"><span class="lineno">   69</span>            <span class="keywordflow">if</span> hasattr(arg, <span class="stringliteral">&quot;__dict__&quot;</span>):</div>
+<div class="line"><span class="lineno">   70</span>                <span class="keywordflow">for</span> key, value <span class="keywordflow">in</span> (vars(arg)).items():</div>
+<div class="line"><span class="lineno">   71</span>                    <span class="comment"># フィールド名に__を含む場合は、スキップ</span></div>
+<div class="line"><span class="lineno">   72</span>                    <span class="keywordflow">if</span> key.startswith(<span class="stringliteral">&quot;__&quot;</span>):</div>
+<div class="line"><span class="lineno">   73</span>                        <span class="keywordflow">continue</span></div>
+<div class="line"><span class="lineno">   74</span>                    <span class="comment"># フィールド名がパスワードと思われるキーの場合は、直を*****に置き換える</span></div>
+<div class="line"><span class="lineno">   75</span>                    <span class="keywordflow">if</span> key.upper() <span class="keywordflow">in</span> [<span class="stringliteral">&quot;pass&quot;</span>]:</div>
+<div class="line"><span class="lineno">   76</span>                        value = <span class="stringliteral">&quot;*****&quot;</span></div>
+<div class="line"><span class="lineno">   77</span>                    <span class="comment"># フィールドが呼び出し可能な場合は、スキップ</span></div>
+<div class="line"><span class="lineno">   78</span>                    <span class="keywordflow">if</span> callable(value):</div>
+<div class="line"><span class="lineno">   79</span>                        <span class="keywordflow">continue</span></div>
+<div class="line"><span class="lineno">   80</span>                    <span class="comment"># フィールドがメソッドの場合は、スキップ</span></div>
+<div class="line"><span class="lineno">   81</span>                    <span class="keywordflow">if</span> type(value) <span class="keywordflow">in</span> [staticmethod, classmethod]:</div>
+<div class="line"><span class="lineno">   82</span>                        <span class="keywordflow">continue</span></div>
+<div class="line"><span class="lineno">   83</span>                    args_dict[key] = cls._truncate_string(</div>
+<div class="line"><span class="lineno">   84</span>                        target_string=str(value),</div>
+<div class="line"><span class="lineno">   85</span>                        max_length=int(</div>
+<div class="line"><span class="lineno">   86</span>                            os.getenv(<span class="stringliteral">&quot;VLB_FUNC_LOGGER_ARGS_LENGTH_MAX&quot;</span>, cls.FUNC_LOGGER_ARGS_LENGTH_MAX_DEFAULT)</div>
+<div class="line"><span class="lineno">   87</span>                        ),</div>
+<div class="line"><span class="lineno">   88</span>                    )</div>
+<div class="line"><span class="lineno">   89</span>            <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">   90</span>                <span class="comment"># フィールドが呼び出し可能な場合は、スキップ</span></div>
+<div class="line"><span class="lineno">   91</span>                <span class="keywordflow">if</span> callable(arg):</div>
+<div class="line"><span class="lineno">   92</span>                    <span class="keywordflow">continue</span></div>
+<div class="line"><span class="lineno">   93</span>                <span class="comment"># フィールドがメソッドの場合は、スキップ</span></div>
+<div class="line"><span class="lineno">   94</span>                <span class="keywordflow">if</span> type(arg) <span class="keywordflow">in</span> [staticmethod, classmethod]:</div>
+<div class="line"><span class="lineno">   95</span>                    <span class="keywordflow">continue</span></div>
+<div class="line"><span class="lineno">   96</span>                args_dict[str(non_dict_index)] = cls._truncate_string(</div>
+<div class="line"><span class="lineno">   97</span>                    target_string=str(arg),</div>
+<div class="line"><span class="lineno">   98</span>                    max_length=int(</div>
+<div class="line"><span class="lineno">   99</span>                        os.getenv(<span class="stringliteral">&quot;VLB_FUNC_LOGGER_ARGS_LENGTH_MAX&quot;</span>, cls.FUNC_LOGGER_ARGS_LENGTH_MAX_DEFAULT)</div>
+<div class="line"><span class="lineno">  100</span>                    ),</div>
+<div class="line"><span class="lineno">  101</span>                )</div>
+<div class="line"><span class="lineno">  102</span>                non_dict_index += 1</div>
+<div class="line"><span class="lineno">  103</span>        <span class="keywordflow">return</span> args_dict</div>
+<div class="line"><span class="lineno">  104</span> </div>
+</div><!-- fragment --><div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classlogging_1_1_logging_a62fe04b76aa579a4d823ca09de284eaf_cgraph.png" border="0" usemap="#aclasslogging_1_1_logging_a62fe04b76aa579a4d823ca09de284eaf_cgraph" loading="lazy" alt=""/></div>
+<map name="aclasslogging_1_1_logging_a62fe04b76aa579a4d823ca09de284eaf_cgraph" id="aclasslogging_1_1_logging_a62fe04b76aa579a4d823ca09de284eaf_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,153,46"/>
+<area shape="rect" href="classlogging_1_1_logging.html#a35d6c93b75463044be7ed3e03a709441" title=" " alt="" coords="201,5,370,46"/>
+<area shape="poly" title=" " alt="" coords="153,23,185,23,185,28,153,28"/>
+</map>
+</div>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classlogging_1_1_logging_a62fe04b76aa579a4d823ca09de284eaf_icgraph.png" border="0" usemap="#aclasslogging_1_1_logging_a62fe04b76aa579a4d823ca09de284eaf_icgraph" loading="lazy" alt=""/></div>
+<map name="aclasslogging_1_1_logging_a62fe04b76aa579a4d823ca09de284eaf_icgraph" id="aclasslogging_1_1_logging_a62fe04b76aa579a4d823ca09de284eaf_icgraph">
+<area shape="rect" title=" " alt="" coords="194,5,341,46"/>
+<area shape="rect" href="classlogging_1_1_logging.html#a1450647b2a61c2d17679018b81196b01" title=" " alt="" coords="5,5,146,46"/>
+<area shape="poly" title=" " alt="" coords="178,28,146,28,146,23,178,23"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a35d6c93b75463044be7ed3e03a709441" name="a35d6c93b75463044be7ed3e03a709441"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a35d6c93b75463044be7ed3e03a709441">&#9670;&#160;</a></span>_truncate_string()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">logging.Logging._truncate_string </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>target_string</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>max_length</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>trunceted_mark</em></span><span class="paramdefsep"> = </span><span class="paramdefval">&quot;&#160;~&quot;</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition"> <a class="el" href="logging_8py_source.html">logging.py</a> の <a class="el" href="logging_8py_source.html#l00106">106</a> 行目に定義があります。</p>
+<div class="fragment"><div class="line"><span class="lineno">  106</span>    <span class="keyword">def </span>_truncate_string(target_string, max_length, trunceted_mark=&quot; ~&quot;):</div>
+<div class="line"><span class="lineno">  107</span>        <span class="keywordflow">if</span> len(target_string) &gt; max_length:</div>
+<div class="line"><span class="lineno">  108</span>            <span class="keywordflow">return</span> target_string[0:max_length] + trunceted_mark</div>
+<div class="line"><span class="lineno">  109</span>        <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">  110</span>            <span class="keywordflow">return</span> target_string</div>
+<div class="line"><span class="lineno">  111</span> </div>
+</div><!-- fragment --><div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classlogging_1_1_logging_a35d6c93b75463044be7ed3e03a709441_icgraph.png" border="0" usemap="#aclasslogging_1_1_logging_a35d6c93b75463044be7ed3e03a709441_icgraph" loading="lazy" alt=""/></div>
+<map name="aclasslogging_1_1_logging_a35d6c93b75463044be7ed3e03a709441_icgraph" id="aclasslogging_1_1_logging_a35d6c93b75463044be7ed3e03a709441_icgraph">
+<area shape="rect" title=" " alt="" coords="389,5,558,46"/>
+<area shape="rect" href="classlogging_1_1_logging.html#a62fe04b76aa579a4d823ca09de284eaf" title=" " alt="" coords="194,5,341,46"/>
+<area shape="poly" title=" " alt="" coords="374,28,341,28,341,23,374,23"/>
+<area shape="rect" href="classlogging_1_1_logging.html#a1450647b2a61c2d17679018b81196b01" title=" " alt="" coords="5,5,146,46"/>
+<area shape="poly" title=" " alt="" coords="178,28,146,28,146,23,178,23"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a8559f3a9b2c5edbdb9398288f1b072e9" name="a8559f3a9b2c5edbdb9398288f1b072e9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8559f3a9b2c5edbdb9398288f1b072e9">&#9670;&#160;</a></span>debug()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">logging.Logging.debug </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>cls</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>message</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition"> <a class="el" href="logging_8py_source.html">logging.py</a> の <a class="el" href="logging_8py_source.html#l00139">139</a> 行目に定義があります。</p>
+<div class="fragment"><div class="line"><span class="lineno">  139</span>    <span class="keyword">def </span>debug(cls, message):</div>
+<div class="line"><span class="lineno">  140</span>        cls.get_logger().debug(message)</div>
+</div><!-- fragment --><div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classlogging_1_1_logging_a8559f3a9b2c5edbdb9398288f1b072e9_cgraph.png" border="0" usemap="#aclasslogging_1_1_logging_a8559f3a9b2c5edbdb9398288f1b072e9_cgraph" loading="lazy" alt=""/></div>
+<map name="aclasslogging_1_1_logging_a8559f3a9b2c5edbdb9398288f1b072e9_cgraph" id="aclasslogging_1_1_logging_a8559f3a9b2c5edbdb9398288f1b072e9_cgraph">
+<area shape="rect" title=" " alt="" coords="5,29,156,55"/>
+<area shape="poly" title=" " alt="" coords="49,30,42,21,46,11,59,5,81,3,103,5,115,12,113,16,102,10,80,8,61,10,50,15,48,20,53,27"/>
+<area shape="rect" href="classlogging_1_1_logging.html#a6edb97d3bd4c429fa46ccc0c9433b2f3" title=" " alt="" coords="204,22,337,62"/>
+<area shape="poly" title=" " alt="" coords="156,40,188,40,188,45,156,45"/>
+</map>
+</div>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classlogging_1_1_logging_a8559f3a9b2c5edbdb9398288f1b072e9_icgraph.png" border="0" usemap="#aclasslogging_1_1_logging_a8559f3a9b2c5edbdb9398288f1b072e9_icgraph" loading="lazy" alt=""/></div>
+<map name="aclasslogging_1_1_logging_a8559f3a9b2c5edbdb9398288f1b072e9_icgraph" id="aclasslogging_1_1_logging_a8559f3a9b2c5edbdb9398288f1b072e9_icgraph">
+<area shape="rect" title=" " alt="" coords="5,29,156,55"/>
+<area shape="poly" title=" " alt="" coords="106,16,97,10,80,8,65,10,57,15,55,20,59,28,55,30,50,21,53,11,63,5,81,3,99,5,109,12"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="af6f42ad8a6ba9b0f398c112833fd05a6" name="af6f42ad8a6ba9b0f398c112833fd05a6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af6f42ad8a6ba9b0f398c112833fd05a6">&#9670;&#160;</a></span>error()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">logging.Logging.error </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>cls</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>message</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition"> <a class="el" href="logging_8py_source.html">logging.py</a> の <a class="el" href="logging_8py_source.html#l00135">135</a> 行目に定義があります。</p>
+<div class="fragment"><div class="line"><span class="lineno">  135</span>    <span class="keyword">def </span>error(cls, message):</div>
+<div class="line"><span class="lineno">  136</span>        cls.get_logger().error(message)</div>
+<div class="line"><span class="lineno">  137</span> </div>
+</div><!-- fragment --><div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classlogging_1_1_logging_af6f42ad8a6ba9b0f398c112833fd05a6_cgraph.png" border="0" usemap="#aclasslogging_1_1_logging_af6f42ad8a6ba9b0f398c112833fd05a6_cgraph" loading="lazy" alt=""/></div>
+<map name="aclasslogging_1_1_logging_af6f42ad8a6ba9b0f398c112833fd05a6_cgraph" id="aclasslogging_1_1_logging_af6f42ad8a6ba9b0f398c112833fd05a6_cgraph">
+<area shape="rect" title=" " alt="" coords="5,29,147,55"/>
+<area shape="poly" title=" " alt="" coords="45,30,39,21,42,11,55,5,76,3,98,5,110,12,108,16,97,10,76,8,57,10,46,15,44,20,49,27"/>
+<area shape="rect" href="classlogging_1_1_logging.html#a6edb97d3bd4c429fa46ccc0c9433b2f3" title=" " alt="" coords="195,22,328,62"/>
+<area shape="poly" title=" " alt="" coords="147,40,179,40,179,45,147,45"/>
+</map>
+</div>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classlogging_1_1_logging_af6f42ad8a6ba9b0f398c112833fd05a6_icgraph.png" border="0" usemap="#aclasslogging_1_1_logging_af6f42ad8a6ba9b0f398c112833fd05a6_icgraph" loading="lazy" alt=""/></div>
+<map name="aclasslogging_1_1_logging_af6f42ad8a6ba9b0f398c112833fd05a6_icgraph" id="aclasslogging_1_1_logging_af6f42ad8a6ba9b0f398c112833fd05a6_icgraph">
+<area shape="rect" title=" " alt="" coords="5,29,147,55"/>
+<area shape="poly" title=" " alt="" coords="100,16,91,10,76,8,62,10,54,14,52,20,56,28,51,30,47,21,50,11,60,5,76,3,93,5,103,12"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a1450647b2a61c2d17679018b81196b01" name="a1450647b2a61c2d17679018b81196b01"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1450647b2a61c2d17679018b81196b01">&#9670;&#160;</a></span>func_logger()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">logging.Logging.func_logger </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>cls</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>func</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition"> <a class="el" href="logging_8py_source.html">logging.py</a> の <a class="el" href="logging_8py_source.html#l00038">38</a> 行目に定義があります。</p>
+<div class="fragment"><div class="line"><span class="lineno">   38</span>    <span class="keyword">def </span>func_logger(cls, func):</div>
+<div class="line"><span class="lineno">   39</span>        <span class="preprocessor">@functools.wraps(func)</span></div>
+<div class="line"><span class="lineno">   40</span>        <span class="keyword">def </span>wrapper(*args, **kwargs):</div>
+<div class="line"><span class="lineno">   41</span>            <span class="keywordflow">if</span> bool(setuptools.distutils.util.strtobool(os.getenv(<span class="stringliteral">&quot;VLB_FUNC_LOGGER_ENABLED&quot;</span>, <span class="stringliteral">&quot;False&quot;</span>))):</div>
+<div class="line"><span class="lineno">   42</span>                func_name_str = func.__name__</div>
+<div class="line"><span class="lineno">   43</span>                <span class="comment"># class/moduleのメソッドである場合は、クラス/モジュール名も出力する</span></div>
+<div class="line"><span class="lineno">   44</span>                <span class="keywordflow">if</span> hasattr(func, <span class="stringliteral">&quot;__module__&quot;</span>):</div>
+<div class="line"><span class="lineno">   45</span>                    func_name_str = f<span class="stringliteral">&quot;{func.__module__}.{func.__name__}&quot;</span></div>
+<div class="line"><span class="lineno">   46</span> </div>
+<div class="line"><span class="lineno">   47</span>                <span class="comment"># VLB_FUNC_LOGGER_ARGS_OUTPUTが&#39;True&#39;の場合は、引数を出力する</span></div>
+<div class="line"><span class="lineno">   48</span>                <span class="keywordflow">if</span> bool(setuptools.distutils.util.strtobool(os.getenv(<span class="stringliteral">&quot;VLB_FUNC_LOGGER_ARGS_OUTPUT&quot;</span>, <span class="stringliteral">&quot;False&quot;</span>))):</div>
+<div class="line"><span class="lineno">   49</span>                    args_dict = cls._args_to_str(args)</div>
+<div class="line"><span class="lineno">   50</span>                    cls.info(</div>
+<div class="line"><span class="lineno">   51</span>                        f<span class="stringliteral">&quot;FUNC_CALLED / {func_name_str}: start (args_id={id(args)}, args = \n{pprint.pformat(args_dict)})&quot;</span></div>
+<div class="line"><span class="lineno">   52</span>                    )</div>
+<div class="line"><span class="lineno">   53</span>                <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">   54</span>                    cls.info(f<span class="stringliteral">&quot;FUNC_CALLED / {func_name_str}: start (args_id={id(args)})&quot;</span>)</div>
+<div class="line"><span class="lineno">   55</span> </div>
+<div class="line"><span class="lineno">   56</span>                v = func(*args, **kwargs)</div>
+<div class="line"><span class="lineno">   57</span>                cls.info(f<span class="stringliteral">&quot;FUNC_CALLED / {func_name_str}: end (args_id={id(args)})&quot;</span>)</div>
+<div class="line"><span class="lineno">   58</span>                <span class="keywordflow">return</span> v</div>
+<div class="line"><span class="lineno">   59</span>            <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">   60</span>                <span class="keywordflow">return</span> func(*args, **kwargs)</div>
+<div class="line"><span class="lineno">   61</span> </div>
+<div class="line"><span class="lineno">   62</span>        <span class="keywordflow">return</span> wrapper</div>
+<div class="line"><span class="lineno">   63</span> </div>
+</div><!-- fragment --><div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classlogging_1_1_logging_a1450647b2a61c2d17679018b81196b01_cgraph.png" border="0" usemap="#aclasslogging_1_1_logging_a1450647b2a61c2d17679018b81196b01_cgraph" loading="lazy" alt=""/></div>
+<map name="aclasslogging_1_1_logging_a1450647b2a61c2d17679018b81196b01_cgraph" id="aclasslogging_1_1_logging_a1450647b2a61c2d17679018b81196b01_cgraph">
+<area shape="rect" title=" " alt="" coords="5,47,146,87"/>
+<area shape="rect" href="classlogging_1_1_logging.html#a62fe04b76aa579a4d823ca09de284eaf" title=" " alt="" coords="194,5,341,46"/>
+<area shape="poly" title=" " alt="" coords="146,49,178,42,179,47,147,54"/>
+<area shape="rect" href="classlogging_1_1_logging.html#acdccb36abc0bae4a724336fa5ee0e266" title=" " alt="" coords="199,94,336,120"/>
+<area shape="poly" title=" " alt="" coords="147,79,188,88,187,93,146,84"/>
+<area shape="rect" href="classlogging_1_1_logging.html#a35d6c93b75463044be7ed3e03a709441" title=" " alt="" coords="389,5,558,46"/>
+<area shape="poly" title=" " alt="" coords="342,23,373,23,373,28,342,28"/>
+<area shape="poly" title=" " alt="" coords="235,95,229,86,233,76,246,70,267,68,291,70,303,77,300,82,289,75,267,73,247,75,236,80,234,85,240,92"/>
+<area shape="rect" href="classlogging_1_1_logging.html#a6edb97d3bd4c429fa46ccc0c9433b2f3" title=" " alt="" coords="407,87,540,127"/>
+<area shape="poly" title=" " alt="" coords="336,104,391,104,391,110,336,110"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a6edb97d3bd4c429fa46ccc0c9433b2f3" name="a6edb97d3bd4c429fa46ccc0c9433b2f3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6edb97d3bd4c429fa46ccc0c9433b2f3">&#9670;&#160;</a></span>get_logger()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">logging.Logging.get_logger </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>cls</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition"> <a class="el" href="logging_8py_source.html">logging.py</a> の <a class="el" href="logging_8py_source.html#l00033">33</a> 行目に定義があります。</p>
+<div class="fragment"><div class="line"><span class="lineno">   33</span>    <span class="keyword">def </span>get_logger(cls):</div>
+<div class="line"><span class="lineno">   34</span>        logger = logging.getLogger(cls.LOGGER_NAME)</div>
+<div class="line"><span class="lineno">   35</span>        <span class="keywordflow">return</span> logger</div>
+<div class="line"><span class="lineno">   36</span> </div>
+</div><!-- fragment --><div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classlogging_1_1_logging_a6edb97d3bd4c429fa46ccc0c9433b2f3_icgraph.png" border="0" usemap="#aclasslogging_1_1_logging_a6edb97d3bd4c429fa46ccc0c9433b2f3_icgraph" loading="lazy" alt=""/></div>
+<map name="aclasslogging_1_1_logging_a6edb97d3bd4c429fa46ccc0c9433b2f3_icgraph" id="aclasslogging_1_1_logging_a6edb97d3bd4c429fa46ccc0c9433b2f3_icgraph">
+<area shape="rect" title=" " alt="" coords="402,168,535,209"/>
+<area shape="rect" href="classlogging_1_1_logging.html#a8559f3a9b2c5edbdb9398288f1b072e9" title=" " alt="" coords="199,29,349,55"/>
+<area shape="poly" title=" " alt="" coords="442,157,404,111,379,88,353,68,331,58,333,53,355,64,383,84,407,107,447,154"/>
+<area shape="rect" href="classlogging_1_1_logging.html#af6f42ad8a6ba9b0f398c112833fd05a6" title=" " alt="" coords="203,103,344,128"/>
+<area shape="poly" title=" " alt="" coords="408,164,353,142,322,131,323,126,355,137,410,159"/>
+<area shape="rect" href="classlogging_1_1_logging.html#acdccb36abc0bae4a724336fa5ee0e266" title=" " alt="" coords="206,176,342,202"/>
+<area shape="poly" title=" " alt="" coords="387,192,342,192,342,186,387,186"/>
+<area shape="rect" href="classlogging_1_1_logging.html#ae852cd5f70b3d68d2478fa7c7db60372" title=" " alt="" coords="208,225,340,251"/>
+<area shape="poly" title=" " alt="" coords="388,212,328,227,326,222,387,207"/>
+<area shape="rect" href="classlogging_1_1_logging.html#aaccdccdc1146d394bfe06b302cc2cb85" title=" " alt="" coords="194,299,354,324"/>
+<area shape="poly" title=" " alt="" coords="425,220,355,266,299,300,296,296,353,261,422,216"/>
+<area shape="poly" title=" " alt="" coords="307,17,296,10,274,8,253,10,242,15,240,20,246,27,241,30,235,21,239,11,252,5,274,3,298,5,310,12"/>
+<area shape="poly" title=" " alt="" coords="307,90,296,84,274,81,253,83,242,88,240,93,246,101,241,104,235,94,239,84,252,78,274,76,298,79,310,86"/>
+<area shape="poly" title=" " alt="" coords="307,164,296,157,274,155,253,157,242,161,240,167,246,174,241,177,235,167,239,158,252,151,274,149,298,152,310,159"/>
+<area shape="rect" href="classlogging_1_1_logging.html#a1450647b2a61c2d17679018b81196b01" title=" " alt="" coords="5,168,146,209"/>
+<area shape="poly" title=" " alt="" coords="190,192,146,192,146,186,190,186"/>
+<area shape="poly" title=" " alt="" coords="307,286,296,280,274,277,253,279,242,284,240,289,246,297,241,300,235,290,239,280,252,274,274,272,298,275,310,282"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a1eb1b4fffbc2f8bcac303764c2b2fb8c" name="a1eb1b4fffbc2f8bcac303764c2b2fb8c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1eb1b4fffbc2f8bcac303764c2b2fb8c">&#9670;&#160;</a></span>get_loglevel_from_string()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">logging.Logging.get_loglevel_from_string </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>log_level_string</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition"> <a class="el" href="logging_8py_source.html">logging.py</a> の <a class="el" href="logging_8py_source.html#l00113">113</a> 行目に定義があります。</p>
+<div class="fragment"><div class="line"><span class="lineno">  113</span>    <span class="keyword">def </span>get_loglevel_from_string(log_level_string):</div>
+<div class="line"><span class="lineno">  114</span>        match log_level_string.upper():</div>
+<div class="line"><span class="lineno">  115</span>            case <span class="stringliteral">&quot;DEBUG&quot;</span>:</div>
+<div class="line"><span class="lineno">  116</span>                <span class="keywordflow">return</span> logging.DEBUG</div>
+<div class="line"><span class="lineno">  117</span>            case <span class="stringliteral">&quot;INFO&quot;</span>:</div>
+<div class="line"><span class="lineno">  118</span>                <span class="keywordflow">return</span> logging.INFO</div>
+<div class="line"><span class="lineno">  119</span>            case <span class="stringliteral">&quot;WARNING&quot;</span>:</div>
+<div class="line"><span class="lineno">  120</span>                <span class="keywordflow">return</span> logging.WARNING</div>
+<div class="line"><span class="lineno">  121</span>            case <span class="stringliteral">&quot;ERROR&quot;</span>:</div>
+<div class="line"><span class="lineno">  122</span>                <span class="keywordflow">return</span> logging.ERROR</div>
+<div class="line"><span class="lineno">  123</span>            case <span class="stringliteral">&quot;CRITICAL&quot;</span>:</div>
+<div class="line"><span class="lineno">  124</span>                <span class="keywordflow">return</span> logging.CRITICAL</div>
+<div class="line"><span class="lineno">  125</span> </div>
+</div><!-- fragment --><div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classlogging_1_1_logging_a1eb1b4fffbc2f8bcac303764c2b2fb8c_icgraph.png" border="0" usemap="#aclasslogging_1_1_logging_a1eb1b4fffbc2f8bcac303764c2b2fb8c_icgraph" loading="lazy" alt=""/></div>
+<map name="aclasslogging_1_1_logging_a1eb1b4fffbc2f8bcac303764c2b2fb8c_icgraph" id="aclasslogging_1_1_logging_a1eb1b4fffbc2f8bcac303764c2b2fb8c_icgraph">
+<area shape="rect" title=" " alt="" coords="186,5,330,46"/>
+<area shape="rect" href="classlogging_1_1_logging.html#ae852cd5f70b3d68d2478fa7c7db60372" title=" " alt="" coords="5,13,138,38"/>
+<area shape="poly" title=" " alt="" coords="170,28,138,28,138,23,170,23"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="acdccb36abc0bae4a724336fa5ee0e266" name="acdccb36abc0bae4a724336fa5ee0e266"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acdccb36abc0bae4a724336fa5ee0e266">&#9670;&#160;</a></span>info()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">logging.Logging.info </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>cls</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>message</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition"> <a class="el" href="logging_8py_source.html">logging.py</a> の <a class="el" href="logging_8py_source.html#l00127">127</a> 行目に定義があります。</p>
+<div class="fragment"><div class="line"><span class="lineno">  127</span>    <span class="keyword">def </span>info(cls, message):</div>
+<div class="line"><span class="lineno">  128</span>        cls.get_logger().info(message)</div>
+<div class="line"><span class="lineno">  129</span> </div>
+</div><!-- fragment --><div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classlogging_1_1_logging_acdccb36abc0bae4a724336fa5ee0e266_cgraph.png" border="0" usemap="#aclasslogging_1_1_logging_acdccb36abc0bae4a724336fa5ee0e266_cgraph" loading="lazy" alt=""/></div>
+<map name="aclasslogging_1_1_logging_acdccb36abc0bae4a724336fa5ee0e266_cgraph" id="aclasslogging_1_1_logging_acdccb36abc0bae4a724336fa5ee0e266_cgraph">
+<area shape="rect" title=" " alt="" coords="5,29,142,55"/>
+<area shape="poly" title=" " alt="" coords="43,30,37,21,40,11,53,5,74,3,96,5,107,12,105,16,94,10,73,8,54,10,44,15,42,20,47,27"/>
+<area shape="rect" href="classlogging_1_1_logging.html#a6edb97d3bd4c429fa46ccc0c9433b2f3" title=" " alt="" coords="190,22,323,62"/>
+<area shape="poly" title=" " alt="" coords="142,40,174,40,174,45,142,45"/>
+</map>
+</div>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classlogging_1_1_logging_acdccb36abc0bae4a724336fa5ee0e266_icgraph.png" border="0" usemap="#aclasslogging_1_1_logging_acdccb36abc0bae4a724336fa5ee0e266_icgraph" loading="lazy" alt=""/></div>
+<map name="aclasslogging_1_1_logging_acdccb36abc0bae4a724336fa5ee0e266_icgraph" id="aclasslogging_1_1_logging_acdccb36abc0bae4a724336fa5ee0e266_icgraph">
+<area shape="rect" title=" " alt="" coords="194,29,330,55"/>
+<area shape="poly" title=" " alt="" coords="294,16,283,10,262,8,242,10,232,15,230,20,235,27,230,30,224,21,228,11,241,5,262,3,284,5,296,12"/>
+<area shape="rect" href="classlogging_1_1_logging.html#a1450647b2a61c2d17679018b81196b01" title=" " alt="" coords="5,22,146,62"/>
+<area shape="poly" title=" " alt="" coords="178,45,146,45,146,40,178,40"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ae852cd5f70b3d68d2478fa7c7db60372" name="ae852cd5f70b3d68d2478fa7c7db60372"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae852cd5f70b3d68d2478fa7c7db60372">&#9670;&#160;</a></span>init()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">logging.Logging.init </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>cls</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>log_dir</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>log_file</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition"> <a class="el" href="logging_8py_source.html">logging.py</a> の <a class="el" href="logging_8py_source.html#l00017">17</a> 行目に定義があります。</p>
+<div class="fragment"><div class="line"><span class="lineno">   17</span>    <span class="keyword">def </span>init(cls, log_dir, log_file):</div>
+<div class="line"><span class="lineno">   18</span>        log_level = cls.get_loglevel_from_string(os.getenv(<span class="stringliteral">&quot;VLB_LOG_LEVEL&quot;</span>, <span class="stringliteral">&quot;INFO&quot;</span>))</div>
+<div class="line"><span class="lineno">   19</span>        log_path = <span class="stringliteral">&quot;{}/{}&quot;</span>.format(log_dir, log_file)</div>
+<div class="line"><span class="lineno">   20</span> </div>
+<div class="line"><span class="lineno">   21</span>        <span class="comment"># ログファイルの変更を検出するハンドラの作成</span></div>
+<div class="line"><span class="lineno">   22</span>        handler = logging.handlers.WatchedFileHandler(filename=log_path)</div>
+<div class="line"><span class="lineno">   23</span>        formatter = logging.Formatter(</div>
+<div class="line"><span class="lineno">   24</span>            <span class="stringliteral">&#39;&quot;%(asctime)s.%(msecs)d&quot;\t%(levelname)s\t%(message)s&#39;</span>, datefmt=<span class="stringliteral">&quot;%Y/%m/%d %H:%M:%S&quot;</span></div>
+<div class="line"><span class="lineno">   25</span>        )</div>
+<div class="line"><span class="lineno">   26</span>        handler.setFormatter(formatter)</div>
+<div class="line"><span class="lineno">   27</span>        cls.get_logger().addHandler(handler)</div>
+<div class="line"><span class="lineno">   28</span> </div>
+<div class="line"><span class="lineno">   29</span>        <span class="comment"># アプリケーション共通のログレベルを設定</span></div>
+<div class="line"><span class="lineno">   30</span>        cls.get_logger().setLevel(log_level)</div>
+<div class="line"><span class="lineno">   31</span> </div>
+</div><!-- fragment --><div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classlogging_1_1_logging_ae852cd5f70b3d68d2478fa7c7db60372_cgraph.png" border="0" usemap="#aclasslogging_1_1_logging_ae852cd5f70b3d68d2478fa7c7db60372_cgraph" loading="lazy" alt=""/></div>
+<map name="aclasslogging_1_1_logging_ae852cd5f70b3d68d2478fa7c7db60372_cgraph" id="aclasslogging_1_1_logging_ae852cd5f70b3d68d2478fa7c7db60372_cgraph">
+<area shape="rect" title=" " alt="" coords="5,46,138,72"/>
+<area shape="rect" href="classlogging_1_1_logging.html#a6edb97d3bd4c429fa46ccc0c9433b2f3" title=" " alt="" coords="191,5,324,46"/>
+<area shape="poly" title=" " alt="" coords="138,45,176,38,177,43,139,50"/>
+<area shape="rect" href="classlogging_1_1_logging.html#a1eb1b4fffbc2f8bcac303764c2b2fb8c" title=" " alt="" coords="186,71,330,111"/>
+<area shape="poly" title=" " alt="" coords="139,68,171,73,170,79,138,73"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="aaccdccdc1146d394bfe06b302cc2cb85" name="aaccdccdc1146d394bfe06b302cc2cb85"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaccdccdc1146d394bfe06b302cc2cb85">&#9670;&#160;</a></span>warning()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">logging.Logging.warning </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>cls</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>message</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition"> <a class="el" href="logging_8py_source.html">logging.py</a> の <a class="el" href="logging_8py_source.html#l00131">131</a> 行目に定義があります。</p>
+<div class="fragment"><div class="line"><span class="lineno">  131</span>    <span class="keyword">def </span>warning(cls, message):</div>
+<div class="line"><span class="lineno">  132</span>        cls.get_logger().warning(message)</div>
+<div class="line"><span class="lineno">  133</span> </div>
+</div><!-- fragment --><div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classlogging_1_1_logging_aaccdccdc1146d394bfe06b302cc2cb85_cgraph.png" border="0" usemap="#aclasslogging_1_1_logging_aaccdccdc1146d394bfe06b302cc2cb85_cgraph" loading="lazy" alt=""/></div>
+<map name="aclasslogging_1_1_logging_aaccdccdc1146d394bfe06b302cc2cb85_cgraph" id="aclasslogging_1_1_logging_aaccdccdc1146d394bfe06b302cc2cb85_cgraph">
+<area shape="rect" title=" " alt="" coords="5,29,166,55"/>
+<area shape="poly" title=" " alt="" coords="53,30,46,21,50,11,64,5,86,3,110,5,122,12,119,17,108,10,85,8,65,10,54,15,52,20,57,27"/>
+<area shape="rect" href="classlogging_1_1_logging.html#a6edb97d3bd4c429fa46ccc0c9433b2f3" title=" " alt="" coords="214,22,347,62"/>
+<area shape="poly" title=" " alt="" coords="166,40,198,40,198,45,166,45"/>
+</map>
+</div>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classlogging_1_1_logging_aaccdccdc1146d394bfe06b302cc2cb85_icgraph.png" border="0" usemap="#aclasslogging_1_1_logging_aaccdccdc1146d394bfe06b302cc2cb85_icgraph" loading="lazy" alt=""/></div>
+<map name="aclasslogging_1_1_logging_aaccdccdc1146d394bfe06b302cc2cb85_icgraph" id="aclasslogging_1_1_logging_aaccdccdc1146d394bfe06b302cc2cb85_icgraph">
+<area shape="rect" title=" " alt="" coords="5,29,166,55"/>
+<area shape="poly" title=" " alt="" coords="113,16,103,10,85,8,69,10,60,15,58,20,63,28,58,30,53,21,56,11,67,5,86,3,105,5,115,12"/>
+</map>
+</div>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">メンバ詳解</h2>
+<a id="a3e78725fb67e5df5f0fb8293e19b0718" name="a3e78725fb67e5df5f0fb8293e19b0718"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3e78725fb67e5df5f0fb8293e19b0718">&#9670;&#160;</a></span>FUNC_LOGGER_ARGS_LENGTH_MAX_DEFAULT</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int logging.Logging.FUNC_LOGGER_ARGS_LENGTH_MAX_DEFAULT = 20</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition"> <a class="el" href="logging_8py_source.html">logging.py</a> の <a class="el" href="logging_8py_source.html#l00014">14</a> 行目に定義があります。</p>
+
+</div>
+</div>
+<a id="a301f4e7a919c82badb425801d853c775" name="a301f4e7a919c82badb425801d853c775"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a301f4e7a919c82badb425801d853c775">&#9670;&#160;</a></span>LOGGER_NAME</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">str logging.Logging.LOGGER_NAME = &quot;uvicorn.app&quot;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition"> <a class="el" href="logging_8py_source.html">logging.py</a> の <a class="el" href="logging_8py_source.html#l00013">13</a> 行目に定義があります。</p>
+
+</div>
+</div>
+<hr/>このクラス詳解は次のファイルから抽出されました:<ul>
+<li>vcenter-lookup-bridge/app/vcenter_lookup_bridge/utils/<a class="el" href="logging_8py_source.html">logging.py</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespacelogging.html">logging</a></li><li class="navelem"><a href="classlogging_1_1_logging.html">Logging</a></li>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

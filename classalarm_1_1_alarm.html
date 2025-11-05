@@ -1,0 +1,678 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>vCenter Lookup Bridge: alarm.Alarm クラス</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">vCenter Lookup Bridge
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','検索',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('classalarm_1_1_alarm.html','','classalarm_1_1_alarm-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">alarm.Alarm クラス</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="dynheader">
+alarm.Alarm の継承関係図</div>
+<div class="dyncontent">
+<div class="center"><img src="classalarm_1_1_alarm__inherit__graph.png" border="0" usemap="#aalarm_8_alarm_inherit__map" loading="lazy" alt="Inheritance graph"/></div>
+<map name="aalarm_8_alarm_inherit__map" id="aalarm_8_alarm_inherit__map">
+<area shape="rect" title=" " alt="" coords="5,120,237,342"/>
+<area shape="rect" title=" " alt="" coords="98,5,144,72"/>
+<area shape="poly" title=" " alt="" coords="124,87,124,120,119,120,119,87"/>
+</map>
+</div>
+<div class="dynheader">
+alarm.Alarm 連携図</div>
+<div class="dyncontent">
+<div class="center"><img src="classalarm_1_1_alarm__coll__graph.png" border="0" usemap="#aalarm_8_alarm_coll__map" loading="lazy" alt="Collaboration graph"/></div>
+<map name="aalarm_8_alarm_coll__map" id="aalarm_8_alarm_coll__map">
+<area shape="rect" title=" " alt="" coords="5,120,237,342"/>
+<area shape="rect" title=" " alt="" coords="98,5,144,72"/>
+<area shape="poly" title=" " alt="" coords="124,87,124,120,119,120,119,87"/>
+</map>
+</div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+公開メンバ関数</h2></td></tr>
+<tr class="memitem:a08005d37a88a45cf24ae90565ef7f387" id="r_a08005d37a88a45cf24ae90565ef7f387"><td class="memItemLeft" align="right" valign="top">tuple[list[AlarmResponseSchema], int]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a08005d37a88a45cf24ae90565ef7f387">get_alarms_from_all_vcenters</a> (cls, dict service_instances, configs, Optional[str] vcenter_name=None, str begin_time=None, str end_time=None, int days_ago_begin=None, int days_ago_end=None, int hours_ago_begin=None, int hours_ago_end=None, List[str] statuses=None, List[str] alarm_sources=None, bool acknowledged=None, offset=0, max_results=100, str request_id=None)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-attribs" class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+静的公開変数類</h2></td></tr>
+<tr class="memitem:a907fd05a6389953705db4190ac448704" id="r_a907fd05a6389953705db4190ac448704"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a907fd05a6389953705db4190ac448704">VLB_MAX_RETRIEVE_VCENTER_OBJECTS_DEFAULT</a> = 1000</td></tr>
+<tr class="memitem:a6397a3909181991f1ecba64768ef36fd" id="r_a6397a3909181991f1ecba64768ef36fd"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6397a3909181991f1ecba64768ef36fd">VLB_MAX_VCENTER_WEB_SERVICE_WORKER_THREADS_DEFAULT</a> = 10</td></tr>
+<tr class="memitem:a71a63d6644e5f08981283d3d5bce7818" id="r_a71a63d6644e5f08981283d3d5bce7818"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a71a63d6644e5f08981283d3d5bce7818">VLB_MAX_RETRIEVE_ALARMS_PER_VCENTER_DEFAULT</a> = 2000</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+限定公開メンバ関数</h2></td></tr>
+<tr class="memitem:a592b96fd7153d8d9da72ade260815f8c" id="r_a592b96fd7153d8d9da72ade260815f8c"><td class="memItemLeft" align="right" valign="top">list[AlarmResponseSchema]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a592b96fd7153d8d9da72ade260815f8c">_get_alarms_from_vcenter</a> (cls, str vcenter_name, dict service_instances, str begin_time=None, str end_time=None, int days_ago_begin=None, int days_ago_end=None, int hours_ago_begin=None, int hours_ago_end=None, List[str] statuses=None, List[str] alarm_sources=None, bool acknowledged=None, str request_id=None)</td></tr>
+<tr class="memitem:ac91e73871ebc669cec72dcc1e016ac4e" id="r_ac91e73871ebc669cec72dcc1e016ac4e"><td class="memItemLeft" align="right" valign="top">AlarmResponseSchema&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac91e73871ebc669cec72dcc1e016ac4e">_generate_alarm_info</a> (cls, datacenter, vim.AlarmState alarm_state, str vcenter_name)</td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">詳解</h2>
+<div class="textblock"><pre class="fragment">トリガー済みのアラーム情報を取得するクラス</pre> 
+<p class="definition"> <a class="el" href="alarm_8py_source.html">alarm.py</a> の <a class="el" href="alarm_8py_source.html#l00012">12</a> 行目に定義があります。</p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">関数詳解</h2>
+<a id="ac91e73871ebc669cec72dcc1e016ac4e" name="ac91e73871ebc669cec72dcc1e016ac4e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac91e73871ebc669cec72dcc1e016ac4e">&#9670;&#160;</a></span>_generate_alarm_info()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> AlarmResponseSchema alarm.Alarm._generate_alarm_info </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>cls</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>datacenter</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">vim.AlarmState</td>          <td class="paramname"><span class="paramname"><em>alarm_state</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str</td>          <td class="paramname"><span class="paramname"><em>vcenter_name</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<pre class="fragment">アラーム情報を生成</pre> 
+<p class="definition"> <a class="el" href="alarm_8py_source.html">alarm.py</a> の <a class="el" href="alarm_8py_source.html#l00223">223</a> 行目に定義があります。</p>
+<div class="fragment"><div class="line"><span class="lineno">  223</span>    <span class="keyword">def </span>_generate_alarm_info(cls, datacenter, alarm_state: vim.AlarmState, vcenter_name: str) -&gt; AlarmResponseSchema:</div>
+<div class="line"><span class="lineno">  224</span>        <span class="stringliteral">&quot;&quot;&quot;アラーム情報を生成&quot;&quot;&quot;</span></div>
+<div class="line"><span class="lineno">  225</span> </div>
+<div class="line"><span class="lineno">  226</span>        <span class="keywordflow">if</span> hasattr(alarm_state, <span class="stringliteral">&quot;entity&quot;</span>) <span class="keywordflow">and</span> alarm_state.entity:</div>
+<div class="line"><span class="lineno">  227</span>            alarm_source = alarm_state.entity.name</div>
+<div class="line"><span class="lineno">  228</span>        <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">  229</span>            alarm_source = <span class="keywordtype">None</span></div>
+<div class="line"><span class="lineno">  230</span> </div>
+<div class="line"><span class="lineno">  231</span>        ararm_info = {</div>
+<div class="line"><span class="lineno">  232</span>            <span class="stringliteral">&quot;vcenter&quot;</span>: vcenter_name,</div>
+<div class="line"><span class="lineno">  233</span>            <span class="stringliteral">&quot;datacenter&quot;</span>: datacenter.name,</div>
+<div class="line"><span class="lineno">  234</span>            <span class="stringliteral">&quot;name&quot;</span>: alarm_state.alarm.info.name,</div>
+<div class="line"><span class="lineno">  235</span>            <span class="stringliteral">&quot;description&quot;</span>: alarm_state.alarm.info.description,</div>
+<div class="line"><span class="lineno">  236</span>            <span class="stringliteral">&quot;status&quot;</span>: alarm_state.overallStatus,</div>
+<div class="line"><span class="lineno">  237</span>            <span class="stringliteral">&quot;createdTime&quot;</span>: alarm_state.time.isoformat(),</div>
+<div class="line"><span class="lineno">  238</span>            <span class="stringliteral">&quot;acknowledged&quot;</span>: alarm_state.acknowledged,</div>
+<div class="line"><span class="lineno">  239</span>            <span class="stringliteral">&quot;acknowledgedTime&quot;</span>: alarm_state.acknowledgedTime.isoformat() <span class="keywordflow">if</span> alarm_state.acknowledgedTime <span class="keywordflow">else</span> <span class="keywordtype">None</span>,</div>
+<div class="line"><span class="lineno">  240</span>            <span class="stringliteral">&quot;alarmSource&quot;</span>: alarm_source,</div>
+<div class="line"><span class="lineno">  241</span>        }</div>
+<div class="line"><span class="lineno">  242</span>        <span class="keywordflow">return</span> AlarmResponseSchema(**ararm_info)</div>
+</div><!-- fragment --><div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classalarm_1_1_alarm_ac91e73871ebc669cec72dcc1e016ac4e_icgraph.png" border="0" usemap="#aclassalarm_1_1_alarm_ac91e73871ebc669cec72dcc1e016ac4e_icgraph" loading="lazy" alt=""/></div>
+<map name="aclassalarm_1_1_alarm_ac91e73871ebc669cec72dcc1e016ac4e_icgraph" id="aclassalarm_1_1_alarm_ac91e73871ebc669cec72dcc1e016ac4e_icgraph">
+<area shape="rect" title=" " alt="" coords="427,5,579,46"/>
+<area shape="rect" href="classalarm_1_1_alarm.html#a592b96fd7153d8d9da72ade260815f8c" title=" " alt="" coords="213,5,379,46"/>
+<area shape="poly" title=" " alt="" coords="412,28,379,28,379,23,412,23"/>
+<area shape="rect" href="classalarm_1_1_alarm.html#a08005d37a88a45cf24ae90565ef7f387" title=" " alt="" coords="5,5,165,46"/>
+<area shape="poly" title=" " alt="" coords="197,28,165,28,165,23,197,23"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a592b96fd7153d8d9da72ade260815f8c" name="a592b96fd7153d8d9da72ade260815f8c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a592b96fd7153d8d9da72ade260815f8c">&#9670;&#160;</a></span>_get_alarms_from_vcenter()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> list[AlarmResponseSchema] alarm.Alarm._get_alarms_from_vcenter </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>cls</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str</td>          <td class="paramname"><span class="paramname"><em>vcenter_name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">dict</td>          <td class="paramname"><span class="paramname"><em>service_instances</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str </td>          <td class="paramname"><span class="paramname"><em>begin_time</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str </td>          <td class="paramname"><span class="paramname"><em>end_time</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int </td>          <td class="paramname"><span class="paramname"><em>days_ago_begin</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int </td>          <td class="paramname"><span class="paramname"><em>days_ago_end</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int </td>          <td class="paramname"><span class="paramname"><em>hours_ago_begin</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int </td>          <td class="paramname"><span class="paramname"><em>hours_ago_end</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">List[str] </td>          <td class="paramname"><span class="paramname"><em>statuses</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">List[str] </td>          <td class="paramname"><span class="paramname"><em>alarm_sources</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool </td>          <td class="paramname"><span class="paramname"><em>acknowledged</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str </td>          <td class="paramname"><span class="paramname"><em>request_id</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<pre class="fragment">特定のvCenterからトリガー済みのアラーム一覧を取得</pre> 
+<p class="definition"> <a class="el" href="alarm_8py_source.html">alarm.py</a> の <a class="el" href="alarm_8py_source.html#l00121">121</a> 行目に定義があります。</p>
+<div class="fragment"><div class="line"><span class="lineno">  135</span>    ) -&gt; list[AlarmResponseSchema]:</div>
+<div class="line"><span class="lineno">  136</span>        <span class="stringliteral">&quot;&quot;&quot;特定のvCenterからトリガー済みのアラーム一覧を取得&quot;&quot;&quot;</span></div>
+<div class="line"><span class="lineno">  137</span> </div>
+<div class="line"><span class="lineno">  138</span>        results = []</div>
+<div class="line"><span class="lineno">  139</span>        max_retrieve_alarms = int(</div>
+<div class="line"><span class="lineno">  140</span>            os.getenv(</div>
+<div class="line"><span class="lineno">  141</span>                <span class="stringliteral">&quot;VLB_MAX_RETRIEVE_ALARMS_PER_VCENTER&quot;</span>,</div>
+<div class="line"><span class="lineno">  142</span>                cls.VLB_MAX_RETRIEVE_ALARMS_PER_VCENTER_DEFAULT,</div>
+<div class="line"><span class="lineno">  143</span>            )</div>
+<div class="line"><span class="lineno">  144</span>        )</div>
+<div class="line"><span class="lineno">  145</span> </div>
+<div class="line"><span class="lineno">  146</span>        <span class="comment"># 指定されたvCenterのService Instanceを取得</span></div>
+<div class="line"><span class="lineno">  147</span>        <span class="keywordflow">if</span> vcenter_name <span class="keywordflow">not</span> <span class="keywordflow">in</span> service_instances:</div>
+<div class="line"><span class="lineno">  148</span>            <span class="keywordflow">raise</span> HTTPException(status_code=404, detail=f<span class="stringliteral">&quot;vCenter({vcenter_name}) not found&quot;</span>)</div>
+<div class="line"><span class="lineno">  149</span> </div>
+<div class="line"><span class="lineno">  150</span>        content = service_instances[vcenter_name].RetrieveContent()</div>
+<div class="line"><span class="lineno">  151</span>        datacenter = content.rootFolder.childEntity[0]</div>
+<div class="line"><span class="lineno">  152</span> </div>
+<div class="line"><span class="lineno">  153</span>        <span class="comment"># 全トリガー済みアラームをリストで取得</span></div>
+<div class="line"><span class="lineno">  154</span>        root_folder = content.rootFolder</div>
+<div class="line"><span class="lineno">  155</span>        triggered_alarms = root_folder.triggeredAlarmState</div>
+<div class="line"><span class="lineno">  156</span> </div>
+<div class="line"><span class="lineno">  157</span>        <span class="comment"># 時間帯の指定がない場合、7日前からのトリガー済みのアラームを取得</span></div>
+<div class="line"><span class="lineno">  158</span>        <span class="keywordflow">if</span> begin_time:</div>
+<div class="line"><span class="lineno">  159</span>            begin_time_obj = datetime.datetime.fromisoformat(begin_time).astimezone(datetime.timezone.utc)</div>
+<div class="line"><span class="lineno">  160</span>        <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">  161</span>            begin_time_obj = (datetime.datetime.now() - datetime.timedelta(days=7)).astimezone(datetime.timezone.utc)</div>
+<div class="line"><span class="lineno">  162</span> </div>
+<div class="line"><span class="lineno">  163</span>        <span class="comment"># 時間帯の指定がない場合、7日前からのイベントを取得</span></div>
+<div class="line"><span class="lineno">  164</span>        <span class="keywordflow">if</span> hours_ago_begin:</div>
+<div class="line"><span class="lineno">  165</span>            begin_time_obj = (datetime.datetime.now() - datetime.timedelta(hours=hours_ago_begin)).astimezone(</div>
+<div class="line"><span class="lineno">  166</span>                datetime.timezone.utc</div>
+<div class="line"><span class="lineno">  167</span>            )</div>
+<div class="line"><span class="lineno">  168</span>            Logging.info(f<span class="stringliteral">&quot;{request_id} 時間帯の開始時間: {begin_time_obj}&quot;</span>)</div>
+<div class="line"><span class="lineno">  169</span>        <span class="keywordflow">elif</span> days_ago_begin:</div>
+<div class="line"><span class="lineno">  170</span>            begin_time_obj = (datetime.datetime.now() - datetime.timedelta(days=days_ago_begin)).astimezone(</div>
+<div class="line"><span class="lineno">  171</span>                datetime.timezone.utc</div>
+<div class="line"><span class="lineno">  172</span>            )</div>
+<div class="line"><span class="lineno">  173</span>            Logging.info(f<span class="stringliteral">&quot;{request_id} 時間帯の開始日: {begin_time_obj}&quot;</span>)</div>
+<div class="line"><span class="lineno">  174</span>        <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">  175</span>            <span class="keywordflow">if</span> begin_time:</div>
+<div class="line"><span class="lineno">  176</span>                begin_time_obj = datetime.datetime.fromisoformat(begin_time).astimezone(datetime.timezone.utc)</div>
+<div class="line"><span class="lineno">  177</span>            <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">  178</span>                begin_time_obj = (datetime.datetime.now() - datetime.timedelta(days=7)).astimezone(</div>
+<div class="line"><span class="lineno">  179</span>                    datetime.timezone.utc</div>
+<div class="line"><span class="lineno">  180</span>                )</div>
+<div class="line"><span class="lineno">  181</span> </div>
+<div class="line"><span class="lineno">  182</span>        <span class="comment"># 時間帯の指定がない場合、現在までのイベントを取得</span></div>
+<div class="line"><span class="lineno">  183</span>        <span class="keywordflow">if</span> hours_ago_end:</div>
+<div class="line"><span class="lineno">  184</span>            end_time_obj = (datetime.datetime.now() - datetime.timedelta(hours=hours_ago_end)).astimezone(</div>
+<div class="line"><span class="lineno">  185</span>                datetime.timezone.utc</div>
+<div class="line"><span class="lineno">  186</span>            )</div>
+<div class="line"><span class="lineno">  187</span>            Logging.info(f<span class="stringliteral">&quot;{request_id} 時間帯の終了時間: {end_time_obj}&quot;</span>)</div>
+<div class="line"><span class="lineno">  188</span>        <span class="keywordflow">elif</span> days_ago_end:</div>
+<div class="line"><span class="lineno">  189</span>            end_time_obj = (datetime.datetime.now() - datetime.timedelta(days=days_ago_end)).astimezone(</div>
+<div class="line"><span class="lineno">  190</span>                datetime.timezone.utc</div>
+<div class="line"><span class="lineno">  191</span>            )</div>
+<div class="line"><span class="lineno">  192</span>            Logging.info(f<span class="stringliteral">&quot;{request_id} 時間帯の終了日: {end_time_obj}&quot;</span>)</div>
+<div class="line"><span class="lineno">  193</span>        <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">  194</span>            <span class="keywordflow">if</span> end_time:</div>
+<div class="line"><span class="lineno">  195</span>                end_time_obj = datetime.datetime.fromisoformat(end_time).astimezone(datetime.timezone.utc)</div>
+<div class="line"><span class="lineno">  196</span>            <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">  197</span>                end_time_obj = datetime.datetime.now().astimezone(datetime.timezone.utc)</div>
+<div class="line"><span class="lineno">  198</span> </div>
+<div class="line"><span class="lineno">  199</span>        <span class="keywordflow">for</span> alarm_state <span class="keywordflow">in</span> triggered_alarms:</div>
+<div class="line"><span class="lineno">  200</span>            <span class="keywordflow">if</span> isinstance(alarm_state, vim.AlarmState):</div>
+<div class="line"><span class="lineno">  201</span>                <span class="comment"># ステータスの条件を指定した場合、マッチしないアラームをスキップ</span></div>
+<div class="line"><span class="lineno">  202</span>                <span class="keywordflow">if</span> statuses:</div>
+<div class="line"><span class="lineno">  203</span>                    <span class="keywordflow">if</span> <span class="keywordflow">not</span> alarm_state.overallStatus <span class="keywordflow">in</span> statuses:</div>
+<div class="line"><span class="lineno">  204</span>                        <span class="keywordflow">continue</span></div>
+<div class="line"><span class="lineno">  205</span>                <span class="comment"># 確認済みかどうかの条件を指定した場合、マッチしないアラームをスキップ</span></div>
+<div class="line"><span class="lineno">  206</span>                <span class="keywordflow">if</span> acknowledged:</div>
+<div class="line"><span class="lineno">  207</span>                    <span class="keywordflow">if</span> <span class="keywordflow">not</span> alarm_state.acknowledged == acknowledged:</div>
+<div class="line"><span class="lineno">  208</span>                        <span class="keywordflow">continue</span></div>
+<div class="line"><span class="lineno">  209</span>                <span class="comment"># アラームソースの条件を指定した場合、マッチしないアラームをスキップ</span></div>
+<div class="line"><span class="lineno">  210</span>                <span class="keywordflow">if</span> alarm_sources:</div>
+<div class="line"><span class="lineno">  211</span>                    <span class="keywordflow">if</span> hasattr(alarm_state, <span class="stringliteral">&quot;entity&quot;</span>) <span class="keywordflow">and</span> alarm_state.entity:</div>
+<div class="line"><span class="lineno">  212</span>                        <span class="keywordflow">if</span> <span class="keywordflow">not</span> alarm_state.entity.name <span class="keywordflow">in</span> alarm_sources:</div>
+<div class="line"><span class="lineno">  213</span>                            <span class="keywordflow">continue</span></div>
+<div class="line"><span class="lineno">  214</span>                alarm_time = alarm_state.time.astimezone(datetime.timezone.utc)</div>
+<div class="line"><span class="lineno">  215</span>                <span class="keywordflow">if</span> alarm_time &gt;= begin_time_obj <span class="keywordflow">and</span> alarm_time &lt; end_time_obj:</div>
+<div class="line"><span class="lineno">  216</span>                    alarm_info = cls._generate_alarm_info(datacenter, alarm_state, vcenter_name)</div>
+<div class="line"><span class="lineno">  217</span>                    results.append(alarm_info)</div>
+<div class="line"><span class="lineno">  218</span> </div>
+<div class="line"><span class="lineno">  219</span>        <span class="keywordflow">return</span> results</div>
+<div class="line"><span class="lineno">  220</span> </div>
+</div><!-- fragment --><div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classalarm_1_1_alarm_a592b96fd7153d8d9da72ade260815f8c_cgraph.png" border="0" usemap="#aclassalarm_1_1_alarm_a592b96fd7153d8d9da72ade260815f8c_cgraph" loading="lazy" alt=""/></div>
+<map name="aclassalarm_1_1_alarm_a592b96fd7153d8d9da72ade260815f8c_cgraph" id="aclassalarm_1_1_alarm_a592b96fd7153d8d9da72ade260815f8c_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,172,46"/>
+<area shape="rect" href="classalarm_1_1_alarm.html#ac91e73871ebc669cec72dcc1e016ac4e" title=" " alt="" coords="220,5,372,46"/>
+<area shape="poly" title=" " alt="" coords="172,23,204,23,204,28,172,28"/>
+</map>
+</div>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classalarm_1_1_alarm_a592b96fd7153d8d9da72ade260815f8c_icgraph.png" border="0" usemap="#aclassalarm_1_1_alarm_a592b96fd7153d8d9da72ade260815f8c_icgraph" loading="lazy" alt=""/></div>
+<map name="aclassalarm_1_1_alarm_a592b96fd7153d8d9da72ade260815f8c_icgraph" id="aclassalarm_1_1_alarm_a592b96fd7153d8d9da72ade260815f8c_icgraph">
+<area shape="rect" title=" " alt="" coords="213,5,379,46"/>
+<area shape="rect" href="classalarm_1_1_alarm.html#a08005d37a88a45cf24ae90565ef7f387" title=" " alt="" coords="5,5,165,46"/>
+<area shape="poly" title=" " alt="" coords="197,28,165,28,165,23,197,23"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a08005d37a88a45cf24ae90565ef7f387" name="a08005d37a88a45cf24ae90565ef7f387"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a08005d37a88a45cf24ae90565ef7f387">&#9670;&#160;</a></span>get_alarms_from_all_vcenters()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> tuple[list[AlarmResponseSchema], int] alarm.Alarm.get_alarms_from_all_vcenters </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>cls</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">dict</td>          <td class="paramname"><span class="paramname"><em>service_instances</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>configs</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Optional[str] </td>          <td class="paramname"><span class="paramname"><em>vcenter_name</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str </td>          <td class="paramname"><span class="paramname"><em>begin_time</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str </td>          <td class="paramname"><span class="paramname"><em>end_time</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int </td>          <td class="paramname"><span class="paramname"><em>days_ago_begin</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int </td>          <td class="paramname"><span class="paramname"><em>days_ago_end</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int </td>          <td class="paramname"><span class="paramname"><em>hours_ago_begin</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int </td>          <td class="paramname"><span class="paramname"><em>hours_ago_end</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">List[str] </td>          <td class="paramname"><span class="paramname"><em>statuses</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">List[str] </td>          <td class="paramname"><span class="paramname"><em>alarm_sources</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool </td>          <td class="paramname"><span class="paramname"><em>acknowledged</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>offset</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>max_results</em></span><span class="paramdefsep"> = </span><span class="paramdefval">100</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str </td>          <td class="paramname"><span class="paramname"><em>request_id</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">全vCenterからトリガー済みのアラーム一覧を取得</pre> 
+<p class="definition"> <a class="el" href="alarm_8py_source.html">alarm.py</a> の <a class="el" href="alarm_8py_source.html#l00022">22</a> 行目に定義があります。</p>
+<div class="fragment"><div class="line"><span class="lineno">   39</span>    ) -&gt; tuple[list[AlarmResponseSchema], int]:</div>
+<div class="line"><span class="lineno">   40</span>        <span class="stringliteral">&quot;&quot;&quot;全vCenterからトリガー済みのアラーム一覧を取得&quot;&quot;&quot;</span></div>
+<div class="line"><span class="lineno">   41</span> </div>
+<div class="line"><span class="lineno">   42</span>        all_alarms = []</div>
+<div class="line"><span class="lineno">   43</span>        total_alarm_count = 0</div>
+<div class="line"><span class="lineno">   44</span>        max_vcenter_web_service_worker_threads = int(</div>
+<div class="line"><span class="lineno">   45</span>            os.getenv(</div>
+<div class="line"><span class="lineno">   46</span>                <span class="stringliteral">&quot;VLB_MAX_VCENTER_WEB_SERVICE_WORKER_THREADS&quot;</span>,</div>
+<div class="line"><span class="lineno">   47</span>                cls.VLB_MAX_VCENTER_WEB_SERVICE_WORKER_THREADS_DEFAULT,</div>
+<div class="line"><span class="lineno">   48</span>            )</div>
+<div class="line"><span class="lineno">   49</span>        )</div>
+<div class="line"><span class="lineno">   50</span> </div>
+<div class="line"><span class="lineno">   51</span>        <span class="keywordflow">if</span> vcenter_name:</div>
+<div class="line"><span class="lineno">   52</span>            <span class="comment"># vCenterを指定した場合、指定したvCenterからトリガー済みのアラーム一覧を取得</span></div>
+<div class="line"><span class="lineno">   53</span>            <span class="keywordflow">try</span>:</div>
+<div class="line"><span class="lineno">   54</span>                alarms = cls._get_alarms_from_vcenter(</div>
+<div class="line"><span class="lineno">   55</span>                    vcenter_name=vcenter_name,</div>
+<div class="line"><span class="lineno">   56</span>                    service_instances=service_instances,</div>
+<div class="line"><span class="lineno">   57</span>                    begin_time=begin_time,</div>
+<div class="line"><span class="lineno">   58</span>                    end_time=end_time,</div>
+<div class="line"><span class="lineno">   59</span>                    days_ago_begin=days_ago_begin,</div>
+<div class="line"><span class="lineno">   60</span>                    days_ago_end=days_ago_end,</div>
+<div class="line"><span class="lineno">   61</span>                    hours_ago_begin=hours_ago_begin,</div>
+<div class="line"><span class="lineno">   62</span>                    hours_ago_end=hours_ago_end,</div>
+<div class="line"><span class="lineno">   63</span>                    statuses=statuses,</div>
+<div class="line"><span class="lineno">   64</span>                    alarm_sources=alarm_sources,</div>
+<div class="line"><span class="lineno">   65</span>                    acknowledged=acknowledged,</div>
+<div class="line"><span class="lineno">   66</span>                    request_id=request_id,</div>
+<div class="line"><span class="lineno">   67</span>                )</div>
+<div class="line"><span class="lineno">   68</span>                Logging.info(f<span class="stringliteral">&quot;{request_id} vCenter({vcenter_name})からのトリガー済みアラーム情報取得に成功&quot;</span>)</div>
+<div class="line"><span class="lineno">   69</span>                all_alarms.extend(alarms)</div>
+<div class="line"><span class="lineno">   70</span>                total_alarm_count = len(all_alarms)</div>
+<div class="line"><span class="lineno">   71</span>            <span class="keywordflow">except</span> ValueError <span class="keyword">as</span> e:</div>
+<div class="line"><span class="lineno">   72</span>                <span class="keywordflow">raise</span> HTTPException(status_code=422, detail=str(e))</div>
+<div class="line"><span class="lineno">   73</span>            <span class="keywordflow">except</span> Exception <span class="keyword">as</span> e:</div>
+<div class="line"><span class="lineno">   74</span>                Logging.error(f<span class="stringliteral">&quot;{request_id} vCenter({vcenter_name})からのトリガー済みアラーム情報取得に失敗: {e}&quot;</span>)</div>
+<div class="line"><span class="lineno">   75</span>        <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">   76</span>            <span class="comment"># vCenterを指定しない場合、すべてのvCenterからトリガー済みのアラーム一覧を取得</span></div>
+<div class="line"><span class="lineno">   77</span>            futures = {}</div>
+<div class="line"><span class="lineno">   78</span>            <span class="keyword">with</span> ThreadPoolExecutor(max_workers=max_vcenter_web_service_worker_threads) <span class="keyword">as</span> executor:</div>
+<div class="line"><span class="lineno">   79</span>                <span class="keywordflow">try</span>:</div>
+<div class="line"><span class="lineno">   80</span>                    <span class="comment"># 各vCenterからトリガー済みのアラーム一覧を取得するスレッドを作成</span></div>
+<div class="line"><span class="lineno">   81</span>                    <span class="keywordflow">for</span> vcenter_name <span class="keywordflow">in</span> configs.keys():</div>
+<div class="line"><span class="lineno">   82</span>                        futures[vcenter_name] = executor.submit(</div>
+<div class="line"><span class="lineno">   83</span>                            cls._get_alarms_from_vcenter,</div>
+<div class="line"><span class="lineno">   84</span>                            vcenter_name,</div>
+<div class="line"><span class="lineno">   85</span>                            service_instances,</div>
+<div class="line"><span class="lineno">   86</span>                            begin_time,</div>
+<div class="line"><span class="lineno">   87</span>                            end_time,</div>
+<div class="line"><span class="lineno">   88</span>                            days_ago_begin,</div>
+<div class="line"><span class="lineno">   89</span>                            days_ago_end,</div>
+<div class="line"><span class="lineno">   90</span>                            hours_ago_begin,</div>
+<div class="line"><span class="lineno">   91</span>                            hours_ago_end,</div>
+<div class="line"><span class="lineno">   92</span>                            statuses,</div>
+<div class="line"><span class="lineno">   93</span>                            alarm_sources,</div>
+<div class="line"><span class="lineno">   94</span>                            acknowledged,</div>
+<div class="line"><span class="lineno">   95</span>                            request_id,</div>
+<div class="line"><span class="lineno">   96</span>                        )</div>
+<div class="line"><span class="lineno">   97</span> </div>
+<div class="line"><span class="lineno">   98</span>                    <span class="comment"># 各スレッドの実行結果を回収</span></div>
+<div class="line"><span class="lineno">   99</span>                    <span class="keywordflow">for</span> vcenter_name <span class="keywordflow">in</span> configs.keys():</div>
+<div class="line"><span class="lineno">  100</span>                        alarms = futures[vcenter_name].result()</div>
+<div class="line"><span class="lineno">  101</span>                        Logging.info(f<span class="stringliteral">&quot;{request_id} vCenter({vcenter_name})からのトリガー済みアラーム情報取得に成功&quot;</span>)</div>
+<div class="line"><span class="lineno">  102</span>                        all_alarms.extend(alarms)</div>
+<div class="line"><span class="lineno">  103</span> </div>
+<div class="line"><span class="lineno">  104</span>                    <span class="comment"># 全アラーム数を取得</span></div>
+<div class="line"><span class="lineno">  105</span>                    total_alarm_count = len(all_alarms)</div>
+<div class="line"><span class="lineno">  106</span> </div>
+<div class="line"><span class="lineno">  107</span>                    <span class="comment"># オフセットと最大件数の調整</span></div>
+<div class="line"><span class="lineno">  108</span>                    all_alarms = all_alarms[offset:]</div>
+<div class="line"><span class="lineno">  109</span>                    <span class="keywordflow">if</span> len(all_alarms) &gt; max_results:</div>
+<div class="line"><span class="lineno">  110</span>                        all_alarms = all_alarms[:max_results]</div>
+<div class="line"><span class="lineno">  111</span> </div>
+<div class="line"><span class="lineno">  112</span>                <span class="keywordflow">except</span> ValueError <span class="keyword">as</span> e:</div>
+<div class="line"><span class="lineno">  113</span>                    <span class="keywordflow">raise</span> HTTPException(status_code=422, detail=str(e))</div>
+<div class="line"><span class="lineno">  114</span>                <span class="keywordflow">except</span> Exception <span class="keyword">as</span> e:</div>
+<div class="line"><span class="lineno">  115</span>                    Logging.error(f<span class="stringliteral">&quot;{request_id} vCenter({vcenter_name})からのトリガー済みアラーム情報取得に失敗: {e}&quot;</span>)</div>
+<div class="line"><span class="lineno">  116</span> </div>
+<div class="line"><span class="lineno">  117</span>        <span class="keywordflow">return</span> all_alarms, total_alarm_count</div>
+<div class="line"><span class="lineno">  118</span> </div>
+</div><!-- fragment --><div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classalarm_1_1_alarm_a08005d37a88a45cf24ae90565ef7f387_cgraph.png" border="0" usemap="#aclassalarm_1_1_alarm_a08005d37a88a45cf24ae90565ef7f387_cgraph" loading="lazy" alt=""/></div>
+<map name="aclassalarm_1_1_alarm_a08005d37a88a45cf24ae90565ef7f387_cgraph" id="aclassalarm_1_1_alarm_a08005d37a88a45cf24ae90565ef7f387_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,165,46"/>
+<area shape="rect" href="classalarm_1_1_alarm.html#a592b96fd7153d8d9da72ade260815f8c" title=" " alt="" coords="213,5,379,46"/>
+<area shape="poly" title=" " alt="" coords="165,23,197,23,197,28,165,28"/>
+<area shape="rect" href="classalarm_1_1_alarm.html#ac91e73871ebc669cec72dcc1e016ac4e" title=" " alt="" coords="427,5,579,46"/>
+<area shape="poly" title=" " alt="" coords="379,23,411,23,411,28,379,28"/>
+</map>
+</div>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">メンバ詳解</h2>
+<a id="a71a63d6644e5f08981283d3d5bce7818" name="a71a63d6644e5f08981283d3d5bce7818"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a71a63d6644e5f08981283d3d5bce7818">&#9670;&#160;</a></span>VLB_MAX_RETRIEVE_ALARMS_PER_VCENTER_DEFAULT</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int alarm.Alarm.VLB_MAX_RETRIEVE_ALARMS_PER_VCENTER_DEFAULT = 2000</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition"> <a class="el" href="alarm_8py_source.html">alarm.py</a> の <a class="el" href="alarm_8py_source.html#l00018">18</a> 行目に定義があります。</p>
+
+</div>
+</div>
+<a id="a907fd05a6389953705db4190ac448704" name="a907fd05a6389953705db4190ac448704"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a907fd05a6389953705db4190ac448704">&#9670;&#160;</a></span>VLB_MAX_RETRIEVE_VCENTER_OBJECTS_DEFAULT</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int alarm.Alarm.VLB_MAX_RETRIEVE_VCENTER_OBJECTS_DEFAULT = 1000</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition"> <a class="el" href="alarm_8py_source.html">alarm.py</a> の <a class="el" href="alarm_8py_source.html#l00016">16</a> 行目に定義があります。</p>
+
+</div>
+</div>
+<a id="a6397a3909181991f1ecba64768ef36fd" name="a6397a3909181991f1ecba64768ef36fd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6397a3909181991f1ecba64768ef36fd">&#9670;&#160;</a></span>VLB_MAX_VCENTER_WEB_SERVICE_WORKER_THREADS_DEFAULT</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int alarm.Alarm.VLB_MAX_VCENTER_WEB_SERVICE_WORKER_THREADS_DEFAULT = 10</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition"> <a class="el" href="alarm_8py_source.html">alarm.py</a> の <a class="el" href="alarm_8py_source.html#l00017">17</a> 行目に定義があります。</p>
+
+</div>
+</div>
+<hr/>このクラス詳解は次のファイルから抽出されました:<ul>
+<li>vcenter-lookup-bridge/app/vcenter_lookup_bridge/vmware/<a class="el" href="alarm_8py_source.html">alarm.py</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespacealarm.html">alarm</a></li><li class="navelem"><a href="classalarm_1_1_alarm.html">Alarm</a></li>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

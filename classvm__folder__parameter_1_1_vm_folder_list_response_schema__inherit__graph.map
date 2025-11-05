@@ -1,0 +1,11 @@
+<map id="vm_folder_parameter.VmFolderListResponseSchema" name="vm_folder_parameter.VmFolderListResponseSchema">
+<area shape="rect" id="Node000001" title=" " alt="" coords="38,269,230,351"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,137,94,204"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="79,215,112,268,108,271,75,218"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="118,137,150,204"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="136,219,136,270,131,270,131,219"/>
+<area shape="rect" id="Node000004" href="$classvm__folder__parameter_1_1_vm_folder_response_schema.html" title=" " alt="" coords="174,120,366,221"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="212,234,174,272,171,268,208,230"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="232,5,308,72"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="272,86,272,120,267,120,267,86"/>
+</map>

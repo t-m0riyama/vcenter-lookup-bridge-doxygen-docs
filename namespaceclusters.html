@@ -1,0 +1,230 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>vCenter Lookup Bridge: clusters 名前空間</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">vCenter Lookup Bridge
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','検索',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('namespaceclusters.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">clusters 名前空間</div></div>
+</div><!--header-->
+<div class="contents">
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+関数</h2></td></tr>
+<tr class="memitem:a6b789dcebe41a3ecbdc5a3ed1e50221f" id="r_a6b789dcebe41a3ecbdc5a3ed1e50221f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6b789dcebe41a3ecbdc5a3ed1e50221f">list_clusters</a> (Annotated[ClusterListSearchSchema, Query()] search_params, object service_instances=Depends(Connector.get_service_instances))</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+変数</h2></td></tr>
+<tr class="memitem:a44d598d358a7b407e304081cb2563ba1" id="r_a44d598d358a7b407e304081cb2563ba1"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a44d598d358a7b407e304081cb2563ba1">CACHE_EXPIRE_SECS_DEFAULT</a> = 60</td></tr>
+<tr class="memitem:ac676df58d0690fcde05ab3f387e060d8" id="r_ac676df58d0690fcde05ab3f387e060d8"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac676df58d0690fcde05ab3f387e060d8">router</a> = APIRouter(prefix=&quot;/clusters&quot;, tags=[&quot;clusters&quot;])</td></tr>
+<tr class="memitem:a3b793c0ff054d7699cc8665d925c2e64" id="r_a3b793c0ff054d7699cc8665d925c2e64"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3b793c0ff054d7699cc8665d925c2e64">cache_expire_secs</a> = int(os.getenv(&quot;VLB_CACHE_EXPIRE_SECS&quot;, <a class="el" href="#a44d598d358a7b407e304081cb2563ba1">CACHE_EXPIRE_SECS_DEFAULT</a>))</td></tr>
+</table>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">関数詳解</h2>
+<a id="a6b789dcebe41a3ecbdc5a3ed1e50221f" name="a6b789dcebe41a3ecbdc5a3ed1e50221f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6b789dcebe41a3ecbdc5a3ed1e50221f">&#9670;&#160;</a></span>list_clusters()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">clusters.list_clusters </td>
+          <td>(</td>
+          <td class="paramtype">Annotated[ClusterListSearchSchema, Query()]</td>          <td class="paramname"><span class="paramname"><em>search_params</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">object </td>          <td class="paramname"><span class="paramname"><em>service_instances</em></span><span class="paramdefsep"> = </span><span class="paramdefval">Depends(Connector.get_service_instances)</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition"> <a class="el" href="clusters_8py_source.html">clusters.py</a> の <a class="el" href="clusters_8py_source.html#l00039">39</a> 行目に定義があります。</p>
+<div class="fragment"><div class="line"><span class="lineno">   42</span>):</div>
+<div class="line"><span class="lineno">   43</span>    request_id = RequestUtil.get_request_id()</div>
+<div class="line"><span class="lineno">   44</span>    <span class="keywordflow">try</span>:</div>
+<div class="line"><span class="lineno">   45</span>        Logging.info(f<span class="stringliteral">&quot;{request_id} クラスタ一覧を取得します。&quot;</span>)</div>
+<div class="line"><span class="lineno">   46</span>        vcenter_ws_sessions = VCenterWSSessionManager.get_all_vcenter_ws_session_informations(</div>
+<div class="line"><span class="lineno">   47</span>            configs=g.vcenter_configurations,</div>
+<div class="line"><span class="lineno">   48</span>        )</div>
+<div class="line"><span class="lineno">   49</span>        clusters, total_cluster_count = Cluster.get_clusters_from_all_vcenters(</div>
+<div class="line"><span class="lineno">   50</span>            service_instances=service_instances,</div>
+<div class="line"><span class="lineno">   51</span>            configs=g.vcenter_configurations,</div>
+<div class="line"><span class="lineno">   52</span>            cluster_names=search_params.clusters,</div>
+<div class="line"><span class="lineno">   53</span>            vcenter_name=search_params.vcenter,</div>
+<div class="line"><span class="lineno">   54</span>            offset=search_params.offset,</div>
+<div class="line"><span class="lineno">   55</span>            max_results=search_params.max_results,</div>
+<div class="line"><span class="lineno">   56</span>            request_id=request_id,</div>
+<div class="line"><span class="lineno">   57</span>        )</div>
+<div class="line"><span class="lineno">   58</span> </div>
+<div class="line"><span class="lineno">   59</span>        <span class="keywordflow">if</span> clusters:</div>
+<div class="line"><span class="lineno">   60</span>            <span class="keywordflow">return</span> ApiResponse.create(</div>
+<div class="line"><span class="lineno">   61</span>                results=clusters,</div>
+<div class="line"><span class="lineno">   62</span>                success=<span class="keyword">True</span>,</div>
+<div class="line"><span class="lineno">   63</span>                message=f<span class="stringliteral">&quot;{len(clusters)}件のクラスタを取得しました。&quot;</span>,</div>
+<div class="line"><span class="lineno">   64</span>                vcenterWsSessions=vcenter_ws_sessions,</div>
+<div class="line"><span class="lineno">   65</span>                requestId=request_id,</div>
+<div class="line"><span class="lineno">   66</span>            )</div>
+<div class="line"><span class="lineno">   67</span>        <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">   68</span>            <span class="comment"># クラスタが見つからない場合は404エラーを返す</span></div>
+<div class="line"><span class="lineno">   69</span>            <span class="keywordflow">raise</span> HTTPException(</div>
+<div class="line"><span class="lineno">   70</span>                status_code=404,</div>
+<div class="line"><span class="lineno">   71</span>                detail=f<span class="stringliteral">&quot;指定した条件のクラスタは見つかりませんでした。&quot;</span>,</div>
+<div class="line"><span class="lineno">   72</span>            )</div>
+<div class="line"><span class="lineno">   73</span>    <span class="keywordflow">except</span> Exception <span class="keyword">as</span> e:</div>
+<div class="line"><span class="lineno">   74</span>        Logging.error(f<span class="stringliteral">&quot;{request_id} クラスタ情報の一覧を取得中にエラーが発生しました: {e}&quot;</span>)</div>
+<div class="line"><span class="lineno">   75</span>        <span class="keywordflow">raise</span> e</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">変数詳解</h2>
+<a id="a3b793c0ff054d7699cc8665d925c2e64" name="a3b793c0ff054d7699cc8665d925c2e64"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3b793c0ff054d7699cc8665d925c2e64">&#9670;&#160;</a></span>cache_expire_secs</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">clusters.cache_expire_secs = int(os.getenv(&quot;VLB_CACHE_EXPIRE_SECS&quot;, <a class="el" href="#a44d598d358a7b407e304081cb2563ba1">CACHE_EXPIRE_SECS_DEFAULT</a>))</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition"> <a class="el" href="clusters_8py_source.html">clusters.py</a> の <a class="el" href="clusters_8py_source.html#l00022">22</a> 行目に定義があります。</p>
+
+</div>
+</div>
+<a id="a44d598d358a7b407e304081cb2563ba1" name="a44d598d358a7b407e304081cb2563ba1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a44d598d358a7b407e304081cb2563ba1">&#9670;&#160;</a></span>CACHE_EXPIRE_SECS_DEFAULT</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int clusters.CACHE_EXPIRE_SECS_DEFAULT = 60</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition"> <a class="el" href="clusters_8py_source.html">clusters.py</a> の <a class="el" href="clusters_8py_source.html#l00019">19</a> 行目に定義があります。</p>
+
+</div>
+</div>
+<a id="ac676df58d0690fcde05ab3f387e060d8" name="ac676df58d0690fcde05ab3f387e060d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac676df58d0690fcde05ab3f387e060d8">&#9670;&#160;</a></span>router</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">clusters.router = APIRouter(prefix=&quot;/clusters&quot;, tags=[&quot;clusters&quot;])</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition"> <a class="el" href="clusters_8py_source.html">clusters.py</a> の <a class="el" href="clusters_8py_source.html#l00021">21</a> 行目に定義があります。</p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespaceclusters.html">clusters</a></li>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

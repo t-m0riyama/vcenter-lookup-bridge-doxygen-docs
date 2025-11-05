@@ -1,0 +1,887 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>vCenter Lookup Bridge: host.Host クラス</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">vCenter Lookup Bridge
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','検索',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('classhost_1_1_host.html','','classhost_1_1_host-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">host.Host クラス</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="dynheader">
+host.Host の継承関係図</div>
+<div class="dyncontent">
+<div class="center"><img src="classhost_1_1_host__inherit__graph.png" border="0" usemap="#ahost_8_host_inherit__map" loading="lazy" alt="Inheritance graph"/></div>
+<map name="ahost_8_host_inherit__map" id="ahost_8_host_inherit__map">
+<area shape="rect" title=" " alt="" coords="5,120,237,383"/>
+<area shape="rect" title=" " alt="" coords="98,5,144,72"/>
+<area shape="poly" title=" " alt="" coords="124,86,124,120,119,120,119,86"/>
+</map>
+</div>
+<div class="dynheader">
+host.Host 連携図</div>
+<div class="dyncontent">
+<div class="center"><img src="classhost_1_1_host__coll__graph.png" border="0" usemap="#ahost_8_host_coll__map" loading="lazy" alt="Collaboration graph"/></div>
+<map name="ahost_8_host_coll__map" id="ahost_8_host_coll__map">
+<area shape="rect" title=" " alt="" coords="5,120,237,383"/>
+<area shape="rect" title=" " alt="" coords="98,5,144,72"/>
+<area shape="poly" title=" " alt="" coords="124,86,124,120,119,120,119,86"/>
+</map>
+</div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+公開メンバ関数</h2></td></tr>
+<tr class="memitem:aeb98cbf87011c611e4865543cc915979" id="r_aeb98cbf87011c611e4865543cc915979"><td class="memItemLeft" align="right" valign="top">tuple[list[HostResponseSchema], int]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeb98cbf87011c611e4865543cc915979">get_hosts_from_all_vcenters</a> (cls, dict service_instances, configs, Optional[str] vcenter_name=None, offset=0, max_results=100, str request_id=None)</td></tr>
+<tr class="memitem:a2d8c97ededda6bdaa0b91ae7924d5b71" id="r_a2d8c97ededda6bdaa0b91ae7924d5b71"><td class="memItemLeft" align="right" valign="top">HostResponseSchema&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2d8c97ededda6bdaa0b91ae7924d5b71">get_host_by_uuid_from_all_vcenters</a> (cls, str vcenter_name, dict service_instances, str host_uuid, str request_id=None)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-attribs" class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+静的公開変数類</h2></td></tr>
+<tr class="memitem:a0448e38ad01d67fcb5829ea87c7c573f" id="r_a0448e38ad01d67fcb5829ea87c7c573f"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0448e38ad01d67fcb5829ea87c7c573f">VLB_MAX_RETRIEVE_VCENTER_OBJECTS_DEFAULT</a> = 1000</td></tr>
+<tr class="memitem:aeb55af7a3fb01f08ba8794aac5a1cccf" id="r_aeb55af7a3fb01f08ba8794aac5a1cccf"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeb55af7a3fb01f08ba8794aac5a1cccf">VLB_MAX_VCENTER_WEB_SERVICE_WORKER_THREADS_DEFAULT</a> = 10</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+限定公開メンバ関数</h2></td></tr>
+<tr class="memitem:a7fa34e73e544347d5574888d2e7e603e" id="r_a7fa34e73e544347d5574888d2e7e603e"><td class="memItemLeft" align="right" valign="top">list[HostResponseSchema]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7fa34e73e544347d5574888d2e7e603e">_get_hosts_from_vcenter</a> (cls, str vcenter_name, dict service_instances, configs, offset=0, max_results=100, str request_id=None)</td></tr>
+<tr class="memitem:adbb96640fabfd623550b5cd40beaf0cb" id="r_adbb96640fabfd623550b5cd40beaf0cb"><td class="memItemLeft" align="right" valign="top">HostResponseSchema&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adbb96640fabfd623550b5cd40beaf0cb">_get_host_by_uuid</a> (cls, str vcenter_name, dict service_instances, str host_uuid, str request_id=None)</td></tr>
+<tr class="memitem:ab911d7fbbf56db911c8ac5f0338392a7" id="r_ab911d7fbbf56db911c8ac5f0338392a7"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab911d7fbbf56db911c8ac5f0338392a7">_count_all_hosts</a> (cls, content)</td></tr>
+<tr class="memitem:a4d04529beb4a0ef8829e5c7fd810a901" id="r_a4d04529beb4a0ef8829e5c7fd810a901"><td class="memItemLeft" align="right" valign="top">HostResponseSchema|HostDetailResponseSchema&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4d04529beb4a0ef8829e5c7fd810a901">_generate_host_info</a> (cls, content, datacenter, <a class="el" href="namespacehost.html">host</a>, str vcenter_name=None, bool is_detail=False)</td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">詳解</h2>
+<div class="textblock"><pre class="fragment">ESXiホスト情報を取得するクラス</pre> 
+<p class="definition"> <a class="el" href="host_8py_source.html">host.py</a> の <a class="el" href="host_8py_source.html#l00010">10</a> 行目に定義があります。</p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">関数詳解</h2>
+<a id="ab911d7fbbf56db911c8ac5f0338392a7" name="ab911d7fbbf56db911c8ac5f0338392a7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab911d7fbbf56db911c8ac5f0338392a7">&#9670;&#160;</a></span>_count_all_hosts()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> int host.Host._count_all_hosts </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>cls</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>content</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition"> <a class="el" href="host_8py_source.html">host.py</a> の <a class="el" href="host_8py_source.html#l00258">258</a> 行目に定義があります。</p>
+<div class="fragment"><div class="line"><span class="lineno">  258</span>    <span class="keyword">def </span>_count_all_hosts(cls, content) -&gt; int:</div>
+<div class="line"><span class="lineno">  259</span>        root_folder = content.rootFolder</div>
+<div class="line"><span class="lineno">  260</span>        view_hosts = content.viewManager.CreateContainerView(</div>
+<div class="line"><span class="lineno">  261</span>            container=root_folder, type=[vim.HostSystem], recursive=<span class="keyword">True</span></div>
+<div class="line"><span class="lineno">  262</span>        )</div>
+<div class="line"><span class="lineno">  263</span>        <span class="keywordflow">return</span> len(view_hosts.view)</div>
+<div class="line"><span class="lineno">  264</span> </div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a4d04529beb4a0ef8829e5c7fd810a901" name="a4d04529beb4a0ef8829e5c7fd810a901"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4d04529beb4a0ef8829e5c7fd810a901">&#9670;&#160;</a></span>_generate_host_info()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> HostResponseSchema | HostDetailResponseSchema host.Host._generate_host_info </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>cls</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>content</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>datacenter</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>host</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str </td>          <td class="paramname"><span class="paramname"><em>vcenter_name</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool </td>          <td class="paramname"><span class="paramname"><em>is_detail</em></span><span class="paramdefsep"> = </span><span class="paramdefval">False</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<pre class="fragment">ESXiホスト情報を生成</pre> 
+<p class="definition"> <a class="el" href="host_8py_source.html">host.py</a> の <a class="el" href="host_8py_source.html#l00267">267</a> 行目に定義があります。</p>
+<div class="fragment"><div class="line"><span class="lineno">  269</span>    ) -&gt; HostResponseSchema | HostDetailResponseSchema:</div>
+<div class="line"><span class="lineno">  270</span>        <span class="stringliteral">&quot;&quot;&quot;ESXiホスト情報を生成&quot;&quot;&quot;</span></div>
+<div class="line"><span class="lineno">  271</span> </div>
+<div class="line"><span class="lineno">  272</span>        <span class="keywordflow">if</span> is_detail:</div>
+<div class="line"><span class="lineno">  273</span>            <span class="keywordflow">if</span> hasattr(host, <span class="stringliteral">&quot;config&quot;</span>):</div>
+<div class="line"><span class="lineno">  274</span>                <span class="comment"># シミュレーター以外のESXiホストの場合、IPアドレスを追加</span></div>
+<div class="line"><span class="lineno">  275</span>                ip_address = host.config.network.vnic[0].spec.ip.ipAddress <span class="keywordflow">if</span> host.config.network.vnic <span class="keywordflow">else</span> <span class="keywordtype">None</span></div>
+<div class="line"><span class="lineno">  276</span>            <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">  277</span>                <span class="comment"># シミュレーターのESXiホストの場合、ダミーのIPアドレスを追加</span></div>
+<div class="line"><span class="lineno">  278</span>                ip_address = <span class="stringliteral">&quot;127.0.0.1&quot;</span></div>
+<div class="line"><span class="lineno">  279</span> </div>
+<div class="line"><span class="lineno">  280</span>        <span class="keywordflow">if</span> hasattr(host, <span class="stringliteral">&quot;runtime&quot;</span>):</div>
+<div class="line"><span class="lineno">  281</span>            <span class="comment"># シミュレーター以外のESXiホストの場合、電源状態を追加</span></div>
+<div class="line"><span class="lineno">  282</span>            power_state = host.runtime.powerState</div>
+<div class="line"><span class="lineno">  283</span>        <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">  284</span>            <span class="comment"># シミュレーターのESXiホストの場合、ダミーの電源状態を追加</span></div>
+<div class="line"><span class="lineno">  285</span>            power_state = <span class="stringliteral">&quot;poweredOn&quot;</span></div>
+<div class="line"><span class="lineno">  286</span> </div>
+<div class="line"><span class="lineno">  287</span>        <span class="keywordflow">if</span> hasattr(host, <span class="stringliteral">&quot;summary&quot;</span>):</div>
+<div class="line"><span class="lineno">  288</span>            <span class="comment"># シミュレーター以外のESXiホストの場合、各種ハードウェア情報などを追加</span></div>
+<div class="line"><span class="lineno">  289</span>            uuid = host.summary.hardware.uuid</div>
+<div class="line"><span class="lineno">  290</span>            esxi_version = host.summary.config.product.version</div>
+<div class="line"><span class="lineno">  291</span>            num_cpu_sockets = host.summary.hardware.numCpuPkgs</div>
+<div class="line"><span class="lineno">  292</span>            num_cpu_cores = host.summary.hardware.numCpuCores</div>
+<div class="line"><span class="lineno">  293</span>            num_cpu_threads = host.summary.hardware.numCpuThreads</div>
+<div class="line"><span class="lineno">  294</span>            memory_size_mb = int(host.summary.hardware.memorySize / 1024 / 1024)</div>
+<div class="line"><span class="lineno">  295</span>            <span class="keywordflow">if</span> is_detail:</div>
+<div class="line"><span class="lineno">  296</span>                esxi_version_full = host.summary.config.product.fullName</div>
+<div class="line"><span class="lineno">  297</span>                hardware_vendor = host.summary.hardware.vendor</div>
+<div class="line"><span class="lineno">  298</span>                hardware_model = host.summary.hardware.model</div>
+<div class="line"><span class="lineno">  299</span>                cpu_model = host.summary.hardware.cpuModel</div>
+<div class="line"><span class="lineno">  300</span>        <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">  301</span>            <span class="comment"># シミュレーターのESXiホストの場合、ダミーの各種ハードウェア情報などを追加</span></div>
+<div class="line"><span class="lineno">  302</span>            uuid = <span class="stringliteral">&quot;99999999-1234-1234-1234-999999999999&quot;</span></div>
+<div class="line"><span class="lineno">  303</span>            esxi_version = <span class="stringliteral">&quot;8.0.3&quot;</span></div>
+<div class="line"><span class="lineno">  304</span>            num_cpu_sockets = 1</div>
+<div class="line"><span class="lineno">  305</span>            num_cpu_cores = 32</div>
+<div class="line"><span class="lineno">  306</span>            num_cpu_threads = 64</div>
+<div class="line"><span class="lineno">  307</span>            memory_size_mb = 65536</div>
+<div class="line"><span class="lineno">  308</span>            <span class="keywordflow">if</span> is_detail:</div>
+<div class="line"><span class="lineno">  309</span>                esxi_version_full = <span class="stringliteral">&quot;VMware ESXi 8.0.3 build-12345&quot;</span></div>
+<div class="line"><span class="lineno">  310</span>                hardware_vendor = <span class="stringliteral">&quot;Dummy Vendor&quot;</span></div>
+<div class="line"><span class="lineno">  311</span>                hardware_model = <span class="stringliteral">&quot;Dummy Model 000&quot;</span></div>
+<div class="line"><span class="lineno">  312</span>                cpu_model = <span class="stringliteral">&quot;Dummy CPU Model 000&quot;</span></div>
+<div class="line"><span class="lineno">  313</span> </div>
+<div class="line"><span class="lineno">  314</span>        <span class="keywordflow">if</span> is_detail:</div>
+<div class="line"><span class="lineno">  315</span>            <span class="comment"># データストア一覧の取得</span></div>
+<div class="line"><span class="lineno">  316</span>            datastores = []</div>
+<div class="line"><span class="lineno">  317</span>            <span class="keywordflow">for</span> ds <span class="keywordflow">in</span> host.datastore:</div>
+<div class="line"><span class="lineno">  318</span>                datastores.append(</div>
+<div class="line"><span class="lineno">  319</span>                    {</div>
+<div class="line"><span class="lineno">  320</span>                        <span class="stringliteral">&quot;name&quot;</span>: ds.name,</div>
+<div class="line"><span class="lineno">  321</span>                        <span class="stringliteral">&quot;status&quot;</span>: ds.overallStatus,</div>
+<div class="line"><span class="lineno">  322</span>                        <span class="stringliteral">&quot;type&quot;</span>: ds.summary.type,</div>
+<div class="line"><span class="lineno">  323</span>                        <span class="stringliteral">&quot;capacityGB&quot;</span>: int(ds.summary.capacity / 1024 / 1024 / 1024),</div>
+<div class="line"><span class="lineno">  324</span>                        <span class="stringliteral">&quot;freeSpaceGB&quot;</span>: int(ds.summary.freeSpace / 1024 / 1024 / 1024),</div>
+<div class="line"><span class="lineno">  325</span>                    }</div>
+<div class="line"><span class="lineno">  326</span>                )</div>
+<div class="line"><span class="lineno">  327</span> </div>
+<div class="line"><span class="lineno">  328</span>            <span class="comment"># ポートグループ一覧の取得</span></div>
+<div class="line"><span class="lineno">  329</span>            portgroups = []</div>
+<div class="line"><span class="lineno">  330</span>            <span class="keywordflow">for</span> net <span class="keywordflow">in</span> host.network:</div>
+<div class="line"><span class="lineno">  331</span>                portgroups.append({<span class="stringliteral">&quot;name&quot;</span>: net.name})</div>
+<div class="line"><span class="lineno">  332</span> </div>
+<div class="line"><span class="lineno">  333</span>            <span class="comment"># vSwitch一覧の取得</span></div>
+<div class="line"><span class="lineno">  334</span>            vswitches = []</div>
+<div class="line"><span class="lineno">  335</span>            <span class="keywordflow">if</span> hasattr(host, <span class="stringliteral">&quot;config&quot;</span>):</div>
+<div class="line"><span class="lineno">  336</span>                <span class="keywordflow">if</span> hasattr(host.config, <span class="stringliteral">&quot;network&quot;</span>):</div>
+<div class="line"><span class="lineno">  337</span>                    <span class="comment"># 標準スイッチ一覧を取得</span></div>
+<div class="line"><span class="lineno">  338</span>                    <span class="keywordflow">for</span> vss <span class="keywordflow">in</span> host.config.network.vswitch:</div>
+<div class="line"><span class="lineno">  339</span>                        vswitches.append({<span class="stringliteral">&quot;name&quot;</span>: vss.name})</div>
+<div class="line"><span class="lineno">  340</span> </div>
+<div class="line"><span class="lineno">  341</span>                    <span class="comment"># 分散スイッチ一覧を取得</span></div>
+<div class="line"><span class="lineno">  342</span>                    dvs_view = content.viewManager.CreateContainerView(</div>
+<div class="line"><span class="lineno">  343</span>                        content.rootFolder, [vim.DistributedVirtualSwitch], <span class="keyword">True</span></div>
+<div class="line"><span class="lineno">  344</span>                    )</div>
+<div class="line"><span class="lineno">  345</span>                    <span class="keywordflow">for</span> dvs <span class="keywordflow">in</span> dvs_view.view:</div>
+<div class="line"><span class="lineno">  346</span>                        vswitches.append({<span class="stringliteral">&quot;name&quot;</span>: dvs.name})</div>
+<div class="line"><span class="lineno">  347</span> </div>
+<div class="line"><span class="lineno">  348</span>        <span class="keywordflow">if</span> is_detail:</div>
+<div class="line"><span class="lineno">  349</span>            host_info = {</div>
+<div class="line"><span class="lineno">  350</span>                <span class="stringliteral">&quot;vcenter&quot;</span>: vcenter_name,</div>
+<div class="line"><span class="lineno">  351</span>                <span class="stringliteral">&quot;datacenter&quot;</span>: datacenter.name,</div>
+<div class="line"><span class="lineno">  352</span>                <span class="stringliteral">&quot;cluster&quot;</span>: host.parent.name,</div>
+<div class="line"><span class="lineno">  353</span>                <span class="stringliteral">&quot;name&quot;</span>: host.name,</div>
+<div class="line"><span class="lineno">  354</span>                <span class="stringliteral">&quot;uuid&quot;</span>: uuid,</div>
+<div class="line"><span class="lineno">  355</span>                <span class="stringliteral">&quot;status&quot;</span>: host.overallStatus,</div>
+<div class="line"><span class="lineno">  356</span>                <span class="stringliteral">&quot;powerState&quot;</span>: power_state,</div>
+<div class="line"><span class="lineno">  357</span>                <span class="stringliteral">&quot;ipAddress&quot;</span>: ip_address,</div>
+<div class="line"><span class="lineno">  358</span>                <span class="stringliteral">&quot;esxiVersion&quot;</span>: esxi_version,</div>
+<div class="line"><span class="lineno">  359</span>                <span class="stringliteral">&quot;esxiVersionFull&quot;</span>: esxi_version_full,</div>
+<div class="line"><span class="lineno">  360</span>                <span class="stringliteral">&quot;hardwareVendor&quot;</span>: hardware_vendor,</div>
+<div class="line"><span class="lineno">  361</span>                <span class="stringliteral">&quot;hardwareModel&quot;</span>: hardware_model,</div>
+<div class="line"><span class="lineno">  362</span>                <span class="stringliteral">&quot;numCpuSockets&quot;</span>: num_cpu_sockets,</div>
+<div class="line"><span class="lineno">  363</span>                <span class="stringliteral">&quot;numCpuCores&quot;</span>: num_cpu_cores,</div>
+<div class="line"><span class="lineno">  364</span>                <span class="stringliteral">&quot;numCpuThreads&quot;</span>: num_cpu_threads,</div>
+<div class="line"><span class="lineno">  365</span>                <span class="stringliteral">&quot;cpuModel&quot;</span>: cpu_model,</div>
+<div class="line"><span class="lineno">  366</span>                <span class="stringliteral">&quot;memorySizeMB&quot;</span>: memory_size_mb,</div>
+<div class="line"><span class="lineno">  367</span>                <span class="stringliteral">&quot;datastores&quot;</span>: datastores,</div>
+<div class="line"><span class="lineno">  368</span>                <span class="stringliteral">&quot;portgroups&quot;</span>: portgroups,</div>
+<div class="line"><span class="lineno">  369</span>                <span class="stringliteral">&quot;vswitches&quot;</span>: vswitches,</div>
+<div class="line"><span class="lineno">  370</span>            }</div>
+<div class="line"><span class="lineno">  371</span>            <span class="keywordflow">return</span> HostDetailResponseSchema(**host_info)</div>
+<div class="line"><span class="lineno">  372</span>        <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">  373</span>            host_info = {</div>
+<div class="line"><span class="lineno">  374</span>                <span class="stringliteral">&quot;vcenter&quot;</span>: vcenter_name,</div>
+<div class="line"><span class="lineno">  375</span>                <span class="stringliteral">&quot;datacenter&quot;</span>: datacenter.name,</div>
+<div class="line"><span class="lineno">  376</span>                <span class="stringliteral">&quot;name&quot;</span>: host.name,</div>
+<div class="line"><span class="lineno">  377</span>                <span class="stringliteral">&quot;uuid&quot;</span>: uuid,</div>
+<div class="line"><span class="lineno">  378</span>                <span class="stringliteral">&quot;status&quot;</span>: host.overallStatus,</div>
+<div class="line"><span class="lineno">  379</span>                <span class="stringliteral">&quot;esxiVersion&quot;</span>: esxi_version,</div>
+<div class="line"><span class="lineno">  380</span>                <span class="stringliteral">&quot;numCpuSockets&quot;</span>: num_cpu_sockets,</div>
+<div class="line"><span class="lineno">  381</span>                <span class="stringliteral">&quot;numCpuCores&quot;</span>: num_cpu_cores,</div>
+<div class="line"><span class="lineno">  382</span>                <span class="stringliteral">&quot;numCpuThreads&quot;</span>: num_cpu_threads,</div>
+<div class="line"><span class="lineno">  383</span>                <span class="stringliteral">&quot;memorySizeMB&quot;</span>: memory_size_mb,</div>
+<div class="line"><span class="lineno">  384</span>            }</div>
+<div class="line"><span class="lineno">  385</span>            <span class="keywordflow">return</span> HostResponseSchema(**host_info)</div>
+</div><!-- fragment --><div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classhost_1_1_host_a4d04529beb4a0ef8829e5c7fd810a901_icgraph.png" border="0" usemap="#aclasshost_1_1_host_a4d04529beb4a0ef8829e5c7fd810a901_icgraph" loading="lazy" alt=""/></div>
+<map name="aclasshost_1_1_host_a4d04529beb4a0ef8829e5c7fd810a901_icgraph" id="aclasshost_1_1_host_a4d04529beb4a0ef8829e5c7fd810a901_icgraph">
+<area shape="rect" title=" " alt="" coords="463,104,602,145"/>
+<area shape="rect" href="classhost_1_1_host.html#adbb96640fabfd623550b5cd40beaf0cb" title=" " alt="" coords="256,5,396,46"/>
+<area shape="poly" title=" " alt="" coords="483,98,414,61,385,49,387,44,416,57,486,94"/>
+<area shape="rect" href="classhost_1_1_host.html#a7fa34e73e544347d5574888d2e7e603e" title=" " alt="" coords="253,71,399,111"/>
+<area shape="poly" title=" " alt="" coords="447,113,399,105,400,100,448,108"/>
+<area shape="rect" href="classhost__helper_1_1_host_helper.html#ac6eb31f34c7c9759a826bac9cf9c6208" title=" " alt="" coords="237,136,415,177"/>
+<area shape="poly" title=" " alt="" coords="448,140,416,145,415,140,447,135"/>
+<area shape="rect" href="classhost__helper_1_1_host_helper.html#a6e15b14580499c0c3cb54f42c8de668a" title=" " alt="" coords="237,201,415,242"/>
+<area shape="poly" title=" " alt="" coords="485,155,416,191,387,203,385,198,414,186,482,150"/>
+<area shape="rect" href="classhost_1_1_host.html#a2d8c97ededda6bdaa0b91ae7924d5b71" title=" " alt="" coords="5,5,189,46"/>
+<area shape="poly" title=" " alt="" coords="241,28,189,28,189,23,241,23"/>
+<area shape="rect" href="classhost_1_1_host.html#aeb98cbf87011c611e4865543cc915979" title=" " alt="" coords="27,71,167,111"/>
+<area shape="poly" title=" " alt="" coords="237,94,167,94,167,88,237,88"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="adbb96640fabfd623550b5cd40beaf0cb" name="adbb96640fabfd623550b5cd40beaf0cb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adbb96640fabfd623550b5cd40beaf0cb">&#9670;&#160;</a></span>_get_host_by_uuid()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> HostResponseSchema host.Host._get_host_by_uuid </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>cls</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str</td>          <td class="paramname"><span class="paramname"><em>vcenter_name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">dict</td>          <td class="paramname"><span class="paramname"><em>service_instances</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str</td>          <td class="paramname"><span class="paramname"><em>host_uuid</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str </td>          <td class="paramname"><span class="paramname"><em>request_id</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<pre class="fragment">UUIDとvCenterを指定して、ESXiホスト情報を取得</pre> 
+<p class="definition"> <a class="el" href="host_8py_source.html">host.py</a> の <a class="el" href="host_8py_source.html#l00216">216</a> 行目に定義があります。</p>
+<div class="fragment"><div class="line"><span class="lineno">  222</span>    ) -&gt; HostResponseSchema:</div>
+<div class="line"><span class="lineno">  223</span>        <span class="stringliteral">&quot;&quot;&quot;UUIDとvCenterを指定して、ESXiホスト情報を取得&quot;&quot;&quot;</span></div>
+<div class="line"><span class="lineno">  224</span> </div>
+<div class="line"><span class="lineno">  225</span>        <span class="comment"># 指定されたvCenterのService Instanceを取得</span></div>
+<div class="line"><span class="lineno">  226</span>        <span class="keywordflow">if</span> vcenter_name <span class="keywordflow">not</span> <span class="keywordflow">in</span> service_instances:</div>
+<div class="line"><span class="lineno">  227</span>            <span class="keywordflow">raise</span> HTTPException(</div>
+<div class="line"><span class="lineno">  228</span>                status_code=404, detail=f<span class="stringliteral">&quot;指定したvCenter({vcenter_name})が接続先に登録されていません。&quot;</span></div>
+<div class="line"><span class="lineno">  229</span>            )</div>
+<div class="line"><span class="lineno">  230</span> </div>
+<div class="line"><span class="lineno">  231</span>        content = service_instances[vcenter_name].RetrieveContent()</div>
+<div class="line"><span class="lineno">  232</span>        datacenter = content.rootFolder.childEntity[0]</div>
+<div class="line"><span class="lineno">  233</span>        search_index = content.searchIndex</div>
+<div class="line"><span class="lineno">  234</span> </div>
+<div class="line"><span class="lineno">  235</span>        <span class="comment"># ESXiホストをUUIDを指定して検索</span></div>
+<div class="line"><span class="lineno">  236</span>        host = search_index.FindByUuid(</div>
+<div class="line"><span class="lineno">  237</span>            uuid=host_uuid,</div>
+<div class="line"><span class="lineno">  238</span>            vmSearch=<span class="keyword">False</span>,</div>
+<div class="line"><span class="lineno">  239</span>            instanceUuid=<span class="keyword">False</span>,</div>
+<div class="line"><span class="lineno">  240</span>        )</div>
+<div class="line"><span class="lineno">  241</span> </div>
+<div class="line"><span class="lineno">  242</span>        <span class="keywordflow">if</span> isinstance(host, vim.HostSystem):</div>
+<div class="line"><span class="lineno">  243</span>            <span class="keywordflow">return</span> cls._generate_host_info(</div>
+<div class="line"><span class="lineno">  244</span>                content=content,</div>
+<div class="line"><span class="lineno">  245</span>                datacenter=datacenter,</div>
+<div class="line"><span class="lineno">  246</span>                host=host,</div>
+<div class="line"><span class="lineno">  247</span>                vcenter_name=vcenter_name,</div>
+<div class="line"><span class="lineno">  248</span>                is_detail=<span class="keyword">True</span>,</div>
+<div class="line"><span class="lineno">  249</span>            )</div>
+<div class="line"><span class="lineno">  250</span>        <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">  251</span>            Logging.info(</div>
+<div class="line"><span class="lineno">  252</span>                f<span class="stringliteral">&quot;{request_id} vCenter({vcenter_name})にUUID({host_uuid})を持つESXiホストは見つかりませんでした。&quot;</span></div>
+<div class="line"><span class="lineno">  253</span>            )</div>
+<div class="line"><span class="lineno">  254</span>            <span class="keywordflow">return</span> <span class="keywordtype">None</span></div>
+<div class="line"><span class="lineno">  255</span> </div>
+</div><!-- fragment --><div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classhost_1_1_host_adbb96640fabfd623550b5cd40beaf0cb_cgraph.png" border="0" usemap="#aclasshost_1_1_host_adbb96640fabfd623550b5cd40beaf0cb_cgraph" loading="lazy" alt=""/></div>
+<map name="aclasshost_1_1_host_adbb96640fabfd623550b5cd40beaf0cb_cgraph" id="aclasshost_1_1_host_adbb96640fabfd623550b5cd40beaf0cb_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,145,46"/>
+<area shape="rect" href="classhost_1_1_host.html#a4d04529beb4a0ef8829e5c7fd810a901" title=" " alt="" coords="193,5,332,46"/>
+<area shape="poly" title=" " alt="" coords="145,23,177,23,177,28,145,28"/>
+</map>
+</div>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classhost_1_1_host_adbb96640fabfd623550b5cd40beaf0cb_icgraph.png" border="0" usemap="#aclasshost_1_1_host_adbb96640fabfd623550b5cd40beaf0cb_icgraph" loading="lazy" alt=""/></div>
+<map name="aclasshost_1_1_host_adbb96640fabfd623550b5cd40beaf0cb_icgraph" id="aclasshost_1_1_host_adbb96640fabfd623550b5cd40beaf0cb_icgraph">
+<area shape="rect" title=" " alt="" coords="237,5,376,46"/>
+<area shape="rect" href="classhost_1_1_host.html#a2d8c97ededda6bdaa0b91ae7924d5b71" title=" " alt="" coords="5,5,189,46"/>
+<area shape="poly" title=" " alt="" coords="221,28,189,28,189,23,221,23"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a7fa34e73e544347d5574888d2e7e603e" name="a7fa34e73e544347d5574888d2e7e603e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7fa34e73e544347d5574888d2e7e603e">&#9670;&#160;</a></span>_get_hosts_from_vcenter()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> list[HostResponseSchema] host.Host._get_hosts_from_vcenter </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>cls</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str</td>          <td class="paramname"><span class="paramname"><em>vcenter_name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">dict</td>          <td class="paramname"><span class="paramname"><em>service_instances</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>configs</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>offset</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>max_results</em></span><span class="paramdefsep"> = </span><span class="paramdefval">100</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str </td>          <td class="paramname"><span class="paramname"><em>request_id</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<pre class="fragment">特定のvCenterからESXiホスト一覧を取得</pre> 
+<p class="definition"> <a class="el" href="host_8py_source.html">host.py</a> の <a class="el" href="host_8py_source.html#l00100">100</a> 行目に定義があります。</p>
+<div class="fragment"><div class="line"><span class="lineno">  108</span>    ) -&gt; list[HostResponseSchema]:</div>
+<div class="line"><span class="lineno">  109</span>        <span class="stringliteral">&quot;&quot;&quot;特定のvCenterからESXiホスト一覧を取得&quot;&quot;&quot;</span></div>
+<div class="line"><span class="lineno">  110</span> </div>
+<div class="line"><span class="lineno">  111</span>        results = []</div>
+<div class="line"><span class="lineno">  112</span> </div>
+<div class="line"><span class="lineno">  113</span>        <span class="comment"># 指定されたvCenterのService Instanceを取得</span></div>
+<div class="line"><span class="lineno">  114</span>        <span class="keywordflow">if</span> vcenter_name <span class="keywordflow">not</span> <span class="keywordflow">in</span> service_instances:</div>
+<div class="line"><span class="lineno">  115</span>            <span class="keywordflow">raise</span> HTTPException(</div>
+<div class="line"><span class="lineno">  116</span>                status_code=404, detail=f<span class="stringliteral">&quot;指定したvCenter({vcenter_name})が接続先に登録されていません。&quot;</span></div>
+<div class="line"><span class="lineno">  117</span>            )</div>
+<div class="line"><span class="lineno">  118</span> </div>
+<div class="line"><span class="lineno">  119</span>        content = service_instances[vcenter_name].RetrieveContent()</div>
+<div class="line"><span class="lineno">  120</span>        config = configs[vcenter_name]</div>
+<div class="line"><span class="lineno">  121</span> </div>
+<div class="line"><span class="lineno">  122</span>        datacenter = content.rootFolder.childEntity[0]</div>
+<div class="line"><span class="lineno">  123</span>        container = content.viewManager.CreateContainerView(content.rootFolder, [vim.HostSystem], <span class="keyword">True</span>)</div>
+<div class="line"><span class="lineno">  124</span>        hosts = container.view</div>
+<div class="line"><span class="lineno">  125</span>        host_count = 0</div>
+<div class="line"><span class="lineno">  126</span> </div>
+<div class="line"><span class="lineno">  127</span>        <span class="keywordflow">for</span> host <span class="keywordflow">in</span> hosts:</div>
+<div class="line"><span class="lineno">  128</span>            <span class="keywordflow">if</span> host_count &lt; offset:</div>
+<div class="line"><span class="lineno">  129</span>                host_count += 1</div>
+<div class="line"><span class="lineno">  130</span>                <span class="keywordflow">continue</span></div>
+<div class="line"><span class="lineno">  131</span>            <span class="keywordflow">if</span> host_count &gt;= offset + max_results:</div>
+<div class="line"><span class="lineno">  132</span>                <span class="keywordflow">break</span></div>
+<div class="line"><span class="lineno">  133</span> </div>
+<div class="line"><span class="lineno">  134</span>            <span class="keywordflow">if</span> isinstance(host, vim.HostSystem):</div>
+<div class="line"><span class="lineno">  135</span>                host_info = cls._generate_host_info(</div>
+<div class="line"><span class="lineno">  136</span>                    content=content,</div>
+<div class="line"><span class="lineno">  137</span>                    datacenter=datacenter,</div>
+<div class="line"><span class="lineno">  138</span>                    host=host,</div>
+<div class="line"><span class="lineno">  139</span>                    vcenter_name=vcenter_name,</div>
+<div class="line"><span class="lineno">  140</span>                    is_detail=<span class="keyword">False</span>,</div>
+<div class="line"><span class="lineno">  141</span>                )</div>
+<div class="line"><span class="lineno">  142</span>                results.append(host_info)</div>
+<div class="line"><span class="lineno">  143</span>                host_count += 1</div>
+<div class="line"><span class="lineno">  144</span>        <span class="keywordflow">return</span> results</div>
+<div class="line"><span class="lineno">  145</span> </div>
+</div><!-- fragment --><div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classhost_1_1_host_a7fa34e73e544347d5574888d2e7e603e_cgraph.png" border="0" usemap="#aclasshost_1_1_host_a7fa34e73e544347d5574888d2e7e603e_cgraph" loading="lazy" alt=""/></div>
+<map name="aclasshost_1_1_host_a7fa34e73e544347d5574888d2e7e603e_cgraph" id="aclasshost_1_1_host_a7fa34e73e544347d5574888d2e7e603e_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,152,46"/>
+<area shape="rect" href="classhost_1_1_host.html#a4d04529beb4a0ef8829e5c7fd810a901" title=" " alt="" coords="200,5,339,46"/>
+<area shape="poly" title=" " alt="" coords="152,23,184,23,184,28,152,28"/>
+</map>
+</div>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classhost_1_1_host_a7fa34e73e544347d5574888d2e7e603e_icgraph.png" border="0" usemap="#aclasshost_1_1_host_a7fa34e73e544347d5574888d2e7e603e_icgraph" loading="lazy" alt=""/></div>
+<map name="aclasshost_1_1_host_a7fa34e73e544347d5574888d2e7e603e_icgraph" id="aclasshost_1_1_host_a7fa34e73e544347d5574888d2e7e603e_icgraph">
+<area shape="rect" title=" " alt="" coords="193,5,339,46"/>
+<area shape="rect" href="classhost_1_1_host.html#aeb98cbf87011c611e4865543cc915979" title=" " alt="" coords="5,5,145,46"/>
+<area shape="poly" title=" " alt="" coords="177,28,145,28,145,23,177,23"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a2d8c97ededda6bdaa0b91ae7924d5b71" name="a2d8c97ededda6bdaa0b91ae7924d5b71"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2d8c97ededda6bdaa0b91ae7924d5b71">&#9670;&#160;</a></span>get_host_by_uuid_from_all_vcenters()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> HostResponseSchema host.Host.get_host_by_uuid_from_all_vcenters </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>cls</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str</td>          <td class="paramname"><span class="paramname"><em>vcenter_name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">dict</td>          <td class="paramname"><span class="paramname"><em>service_instances</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str</td>          <td class="paramname"><span class="paramname"><em>host_uuid</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str </td>          <td class="paramname"><span class="paramname"><em>request_id</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">指定したUUIDのESXiホストを取得</pre> 
+<p class="definition"> <a class="el" href="host_8py_source.html">host.py</a> の <a class="el" href="host_8py_source.html#l00148">148</a> 行目に定義があります。</p>
+<div class="fragment"><div class="line"><span class="lineno">  154</span>    ) -&gt; HostResponseSchema:</div>
+<div class="line"><span class="lineno">  155</span>        <span class="stringliteral">&quot;&quot;&quot;指定したUUIDのESXiホストを取得&quot;&quot;&quot;</span></div>
+<div class="line"><span class="lineno">  156</span> </div>
+<div class="line"><span class="lineno">  157</span>        result = <span class="keywordtype">None</span></div>
+<div class="line"><span class="lineno">  158</span>        max_vcenter_web_service_worker_threads = int(</div>
+<div class="line"><span class="lineno">  159</span>            os.getenv(</div>
+<div class="line"><span class="lineno">  160</span>                <span class="stringliteral">&quot;VLB_MAX_VCENTER_WEB_SERVICE_WORKER_THREADS&quot;</span>,</div>
+<div class="line"><span class="lineno">  161</span>                cls.VLB_MAX_VCENTER_WEB_SERVICE_WORKER_THREADS_DEFAULT,</div>
+<div class="line"><span class="lineno">  162</span>            )</div>
+<div class="line"><span class="lineno">  163</span>        )</div>
+<div class="line"><span class="lineno">  164</span> </div>
+<div class="line"><span class="lineno">  165</span>        <span class="keywordflow">if</span> vcenter_name:</div>
+<div class="line"><span class="lineno">  166</span>            <span class="comment"># vCenterを指定した場合、指定したvCenterからESXiホストを取得</span></div>
+<div class="line"><span class="lineno">  167</span>            <span class="keywordflow">try</span>:</div>
+<div class="line"><span class="lineno">  168</span>                host = cls._get_host_by_uuid(</div>
+<div class="line"><span class="lineno">  169</span>                    vcenter_name=vcenter_name,</div>
+<div class="line"><span class="lineno">  170</span>                    service_instances=service_instances,</div>
+<div class="line"><span class="lineno">  171</span>                    host_uuid=host_uuid,</div>
+<div class="line"><span class="lineno">  172</span>                    request_id=request_id,</div>
+<div class="line"><span class="lineno">  173</span>                )</div>
+<div class="line"><span class="lineno">  174</span>                <span class="keywordflow">if</span> host <span class="keywordflow">is</span> <span class="keywordflow">not</span> <span class="keywordtype">None</span>:</div>
+<div class="line"><span class="lineno">  175</span>                    Logging.info(f<span class="stringliteral">&quot;{request_id} vCenter({vcenter_name})からのESXiホスト情報取得に成功&quot;</span>)</div>
+<div class="line"><span class="lineno">  176</span>                    result = host</div>
+<div class="line"><span class="lineno">  177</span>            <span class="keywordflow">except</span> HTTPException <span class="keyword">as</span> e:</div>
+<div class="line"><span class="lineno">  178</span>                Logging.info(f<span class="stringliteral">&quot;{request_id} vCenter({vcenter_name})からのESXiホスト情報取得に失敗: {e}&quot;</span>)</div>
+<div class="line"><span class="lineno">  179</span>                <span class="keywordflow">pass</span></div>
+<div class="line"><span class="lineno">  180</span>            <span class="keywordflow">except</span> Exception <span class="keyword">as</span> e:</div>
+<div class="line"><span class="lineno">  181</span>                <span class="keywordflow">raise</span> e</div>
+<div class="line"><span class="lineno">  182</span>        <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">  183</span>            <span class="comment"># vCenterを指定しない場合、すべてのvCenterからESXiホストを取得</span></div>
+<div class="line"><span class="lineno">  184</span>            futures = {}</div>
+<div class="line"><span class="lineno">  185</span>            <span class="keyword">with</span> ThreadPoolExecutor(max_workers=max_vcenter_web_service_worker_threads) <span class="keyword">as</span> executor:</div>
+<div class="line"><span class="lineno">  186</span>                <span class="keywordflow">try</span>:</div>
+<div class="line"><span class="lineno">  187</span>                    <span class="comment"># 各vCenterからESXiホストを取得するスレッドを作成</span></div>
+<div class="line"><span class="lineno">  188</span>                    <span class="keywordflow">for</span> vcenter_name <span class="keywordflow">in</span> service_instances.keys():</div>
+<div class="line"><span class="lineno">  189</span>                        futures[vcenter_name] = executor.submit(</div>
+<div class="line"><span class="lineno">  190</span>                            cls._get_host_by_uuid,</div>
+<div class="line"><span class="lineno">  191</span>                            vcenter_name,</div>
+<div class="line"><span class="lineno">  192</span>                            service_instances,</div>
+<div class="line"><span class="lineno">  193</span>                            host_uuid,</div>
+<div class="line"><span class="lineno">  194</span>                            request_id,</div>
+<div class="line"><span class="lineno">  195</span>                        )</div>
+<div class="line"><span class="lineno">  196</span> </div>
+<div class="line"><span class="lineno">  197</span>                    <span class="comment"># 各スレッドの実行結果を回収</span></div>
+<div class="line"><span class="lineno">  198</span>                    <span class="keywordflow">for</span> vcenter_name <span class="keywordflow">in</span> service_instances.keys():</div>
+<div class="line"><span class="lineno">  199</span>                        host = futures[vcenter_name].result()</div>
+<div class="line"><span class="lineno">  200</span>                        <span class="keywordflow">if</span> host <span class="keywordflow">is</span> <span class="keywordflow">not</span> <span class="keywordtype">None</span>:</div>
+<div class="line"><span class="lineno">  201</span>                            Logging.info(f<span class="stringliteral">&quot;{request_id} vCenter({vcenter_name})からのESXiホスト情報取得に成功&quot;</span>)</div>
+<div class="line"><span class="lineno">  202</span>                            result = host</div>
+<div class="line"><span class="lineno">  203</span>                        <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">  204</span>                            Logging.info(</div>
+<div class="line"><span class="lineno">  205</span>                                f<span class="stringliteral">&quot;{request_id} vCenter({vcenter_name})にUUID({host_uuid})を持つESXiホストは見つかりませんでした。&quot;</span></div>
+<div class="line"><span class="lineno">  206</span>                            )</div>
+<div class="line"><span class="lineno">  207</span>                <span class="keywordflow">except</span> HTTPException <span class="keyword">as</span> e:</div>
+<div class="line"><span class="lineno">  208</span>                    Logging.info(f<span class="stringliteral">&quot;{request_id} vCenter({vcenter_name})からのESXiホスト情報取得に失敗: {e}&quot;</span>)</div>
+<div class="line"><span class="lineno">  209</span>                    <span class="keywordflow">pass</span></div>
+<div class="line"><span class="lineno">  210</span>                <span class="keywordflow">except</span> Exception <span class="keyword">as</span> e:</div>
+<div class="line"><span class="lineno">  211</span>                    <span class="keywordflow">raise</span> e</div>
+<div class="line"><span class="lineno">  212</span>        <span class="keywordflow">return</span> result</div>
+<div class="line"><span class="lineno">  213</span> </div>
+</div><!-- fragment --><div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classhost_1_1_host_a2d8c97ededda6bdaa0b91ae7924d5b71_cgraph.png" border="0" usemap="#aclasshost_1_1_host_a2d8c97ededda6bdaa0b91ae7924d5b71_cgraph" loading="lazy" alt=""/></div>
+<map name="aclasshost_1_1_host_a2d8c97ededda6bdaa0b91ae7924d5b71_cgraph" id="aclasshost_1_1_host_a2d8c97ededda6bdaa0b91ae7924d5b71_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,189,46"/>
+<area shape="rect" href="classhost_1_1_host.html#adbb96640fabfd623550b5cd40beaf0cb" title=" " alt="" coords="237,5,376,46"/>
+<area shape="poly" title=" " alt="" coords="189,23,221,23,221,28,189,28"/>
+<area shape="rect" href="classhost_1_1_host.html#a4d04529beb4a0ef8829e5c7fd810a901" title=" " alt="" coords="424,5,563,46"/>
+<area shape="poly" title=" " alt="" coords="376,23,409,23,409,28,376,28"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="aeb98cbf87011c611e4865543cc915979" name="aeb98cbf87011c611e4865543cc915979"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeb98cbf87011c611e4865543cc915979">&#9670;&#160;</a></span>get_hosts_from_all_vcenters()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> tuple[list[HostResponseSchema], int] host.Host.get_hosts_from_all_vcenters </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>cls</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">dict</td>          <td class="paramname"><span class="paramname"><em>service_instances</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>configs</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Optional[str] </td>          <td class="paramname"><span class="paramname"><em>vcenter_name</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>offset</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>max_results</em></span><span class="paramdefsep"> = </span><span class="paramdefval">100</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str </td>          <td class="paramname"><span class="paramname"><em>request_id</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">全vCenterからESXiホスト一覧を取得</pre> 
+<p class="definition"> <a class="el" href="host_8py_source.html">host.py</a> の <a class="el" href="host_8py_source.html#l00019">19</a> 行目に定義があります。</p>
+<div class="fragment"><div class="line"><span class="lineno">   27</span>    ) -&gt; tuple[list[HostResponseSchema], int]:</div>
+<div class="line"><span class="lineno">   28</span>        <span class="stringliteral">&quot;&quot;&quot;全vCenterからESXiホスト一覧を取得&quot;&quot;&quot;</span></div>
+<div class="line"><span class="lineno">   29</span> </div>
+<div class="line"><span class="lineno">   30</span>        all_hosts = []</div>
+<div class="line"><span class="lineno">   31</span>        total_host_count = 0</div>
+<div class="line"><span class="lineno">   32</span>        offset_vcenter = 0</div>
+<div class="line"><span class="lineno">   33</span>        max_retrieve_vcenter_objects = int(</div>
+<div class="line"><span class="lineno">   34</span>            os.getenv(</div>
+<div class="line"><span class="lineno">   35</span>                <span class="stringliteral">&quot;VLB_MAX_RETRIEVE_VCENTER_OBJECTS&quot;</span>,</div>
+<div class="line"><span class="lineno">   36</span>                cls.VLB_MAX_RETRIEVE_VCENTER_OBJECTS_DEFAULT,</div>
+<div class="line"><span class="lineno">   37</span>            )</div>
+<div class="line"><span class="lineno">   38</span>        )</div>
+<div class="line"><span class="lineno">   39</span>        max_vcenter_web_service_worker_threads = int(</div>
+<div class="line"><span class="lineno">   40</span>            os.getenv(</div>
+<div class="line"><span class="lineno">   41</span>                <span class="stringliteral">&quot;VLB_MAX_VCENTER_WEB_SERVICE_WORKER_THREADS&quot;</span>,</div>
+<div class="line"><span class="lineno">   42</span>                cls.VLB_MAX_VCENTER_WEB_SERVICE_WORKER_THREADS_DEFAULT,</div>
+<div class="line"><span class="lineno">   43</span>            )</div>
+<div class="line"><span class="lineno">   44</span>        )</div>
+<div class="line"><span class="lineno">   45</span> </div>
+<div class="line"><span class="lineno">   46</span>        <span class="keywordflow">if</span> vcenter_name:</div>
+<div class="line"><span class="lineno">   47</span>            <span class="comment"># vCenterを指定した場合、指定したvCenterからESXiホスト一覧を取得</span></div>
+<div class="line"><span class="lineno">   48</span>            <span class="keywordflow">try</span>:</div>
+<div class="line"><span class="lineno">   49</span>                hosts = cls._get_hosts_from_vcenter(</div>
+<div class="line"><span class="lineno">   50</span>                    vcenter_name=vcenter_name,</div>
+<div class="line"><span class="lineno">   51</span>                    service_instances=service_instances,</div>
+<div class="line"><span class="lineno">   52</span>                    configs=configs,</div>
+<div class="line"><span class="lineno">   53</span>                    offset=offset,</div>
+<div class="line"><span class="lineno">   54</span>                    max_results=max_results,</div>
+<div class="line"><span class="lineno">   55</span>                    request_id=request_id,</div>
+<div class="line"><span class="lineno">   56</span>                )</div>
+<div class="line"><span class="lineno">   57</span>                all_hosts.extend(hosts)</div>
+<div class="line"><span class="lineno">   58</span>                total_host_count = len(all_hosts)</div>
+<div class="line"><span class="lineno">   59</span>            <span class="keywordflow">except</span> Exception <span class="keyword">as</span> e:</div>
+<div class="line"><span class="lineno">   60</span>                Logging.error(f<span class="stringliteral">&quot;{request_id} vCenter({vcenter_name})からのESXiホスト情報取得に失敗: {e}&quot;</span>)</div>
+<div class="line"><span class="lineno">   61</span>                <span class="keywordflow">raise</span> e</div>
+<div class="line"><span class="lineno">   62</span>        <span class="keywordflow">else</span>:</div>
+<div class="line"><span class="lineno">   63</span>            <span class="comment"># vCenterを指定しない場合、すべてのvCenterからESXiホスト一覧を取得</span></div>
+<div class="line"><span class="lineno">   64</span>            futures = {}</div>
+<div class="line"><span class="lineno">   65</span>            <span class="keyword">with</span> ThreadPoolExecutor(max_workers=max_vcenter_web_service_worker_threads) <span class="keyword">as</span> executor:</div>
+<div class="line"><span class="lineno">   66</span>                <span class="keywordflow">try</span>:</div>
+<div class="line"><span class="lineno">   67</span>                    <span class="comment"># 各vCenterからESXiホスト一覧を取得するスレッドを作成</span></div>
+<div class="line"><span class="lineno">   68</span>                    <span class="keywordflow">for</span> vcenter_name <span class="keywordflow">in</span> configs.keys():</div>
+<div class="line"><span class="lineno">   69</span>                        futures[vcenter_name] = executor.submit(</div>
+<div class="line"><span class="lineno">   70</span>                            cls._get_hosts_from_vcenter,</div>
+<div class="line"><span class="lineno">   71</span>                            vcenter_name,</div>
+<div class="line"><span class="lineno">   72</span>                            service_instances,</div>
+<div class="line"><span class="lineno">   73</span>                            configs,</div>
+<div class="line"><span class="lineno">   74</span>                            offset_vcenter,</div>
+<div class="line"><span class="lineno">   75</span>                            max_retrieve_vcenter_objects,</div>
+<div class="line"><span class="lineno">   76</span>                            request_id,</div>
+<div class="line"><span class="lineno">   77</span>                        )</div>
+<div class="line"><span class="lineno">   78</span> </div>
+<div class="line"><span class="lineno">   79</span>                    <span class="comment"># 各スレッドの実行結果を回収</span></div>
+<div class="line"><span class="lineno">   80</span>                    <span class="keywordflow">for</span> vcenter_name <span class="keywordflow">in</span> configs.keys():</div>
+<div class="line"><span class="lineno">   81</span>                        hosts = futures[vcenter_name].result()</div>
+<div class="line"><span class="lineno">   82</span>                        Logging.info(f<span class="stringliteral">&quot;{request_id} vCenter({vcenter_name})からのESXiホスト情報取得に成功&quot;</span>)</div>
+<div class="line"><span class="lineno">   83</span>                        all_hosts.extend(hosts)</div>
+<div class="line"><span class="lineno">   84</span> </div>
+<div class="line"><span class="lineno">   85</span>                    <span class="comment"># 全ESXiホスト数を取得</span></div>
+<div class="line"><span class="lineno">   86</span>                    total_host_count = len(all_hosts)</div>
+<div class="line"><span class="lineno">   87</span> </div>
+<div class="line"><span class="lineno">   88</span>                    <span class="comment"># オフセットと最大件数の調整</span></div>
+<div class="line"><span class="lineno">   89</span>                    all_hosts = all_hosts[offset:]</div>
+<div class="line"><span class="lineno">   90</span>                    <span class="keywordflow">if</span> len(all_hosts) &gt; max_results:</div>
+<div class="line"><span class="lineno">   91</span>                        all_hosts = all_hosts[:max_results]</div>
+<div class="line"><span class="lineno">   92</span> </div>
+<div class="line"><span class="lineno">   93</span>                <span class="keywordflow">except</span> Exception <span class="keyword">as</span> e:</div>
+<div class="line"><span class="lineno">   94</span>                    Logging.error(f<span class="stringliteral">&quot;{request_id} vCenter({vcenter_name})からのESXiホスト情報取得に失敗: {e}&quot;</span>)</div>
+<div class="line"><span class="lineno">   95</span> </div>
+<div class="line"><span class="lineno">   96</span>        <span class="keywordflow">return</span> all_hosts, total_host_count</div>
+<div class="line"><span class="lineno">   97</span> </div>
+</div><!-- fragment --><div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classhost_1_1_host_aeb98cbf87011c611e4865543cc915979_cgraph.png" border="0" usemap="#aclasshost_1_1_host_aeb98cbf87011c611e4865543cc915979_cgraph" loading="lazy" alt=""/></div>
+<map name="aclasshost_1_1_host_aeb98cbf87011c611e4865543cc915979_cgraph" id="aclasshost_1_1_host_aeb98cbf87011c611e4865543cc915979_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,145,46"/>
+<area shape="rect" href="classhost_1_1_host.html#a7fa34e73e544347d5574888d2e7e603e" title=" " alt="" coords="193,5,339,46"/>
+<area shape="poly" title=" " alt="" coords="145,23,177,23,177,28,145,28"/>
+<area shape="rect" href="classhost_1_1_host.html#a4d04529beb4a0ef8829e5c7fd810a901" title=" " alt="" coords="387,5,526,46"/>
+<area shape="poly" title=" " alt="" coords="339,23,372,23,372,28,339,28"/>
+</map>
+</div>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">メンバ詳解</h2>
+<a id="a0448e38ad01d67fcb5829ea87c7c573f" name="a0448e38ad01d67fcb5829ea87c7c573f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0448e38ad01d67fcb5829ea87c7c573f">&#9670;&#160;</a></span>VLB_MAX_RETRIEVE_VCENTER_OBJECTS_DEFAULT</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int host.Host.VLB_MAX_RETRIEVE_VCENTER_OBJECTS_DEFAULT = 1000</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition"> <a class="el" href="host_8py_source.html">host.py</a> の <a class="el" href="host_8py_source.html#l00014">14</a> 行目に定義があります。</p>
+
+</div>
+</div>
+<a id="aeb55af7a3fb01f08ba8794aac5a1cccf" name="aeb55af7a3fb01f08ba8794aac5a1cccf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeb55af7a3fb01f08ba8794aac5a1cccf">&#9670;&#160;</a></span>VLB_MAX_VCENTER_WEB_SERVICE_WORKER_THREADS_DEFAULT</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int host.Host.VLB_MAX_VCENTER_WEB_SERVICE_WORKER_THREADS_DEFAULT = 10</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition"> <a class="el" href="host_8py_source.html">host.py</a> の <a class="el" href="host_8py_source.html#l00015">15</a> 行目に定義があります。</p>
+
+</div>
+</div>
+<hr/>このクラス詳解は次のファイルから抽出されました:<ul>
+<li>vcenter-lookup-bridge/app/vcenter_lookup_bridge/vmware/<a class="el" href="host_8py_source.html">host.py</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespacehost.html">host</a></li><li class="navelem"><a href="classhost_1_1_host.html">Host</a></li>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

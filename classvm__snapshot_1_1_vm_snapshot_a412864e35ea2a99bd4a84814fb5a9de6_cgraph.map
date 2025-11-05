@@ -1,0 +1,9 @@
+<map id="vm_snapshot.VmSnapshot.get_vm_snapshot_by_instance_uuid_from_all_vcenters" name="vm_snapshot.VmSnapshot.get_vm_snapshot_by_instance_uuid_from_all_vcenters">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,206,61"/>
+<area shape="rect" id="Node000002" href="$classvm__snapshot_1_1_vm_snapshot.html#a8289eb766fa5d33e685e2bc5679a22c5" title=" " alt="" coords="254,13,493,54"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="206,30,238,30,238,36,206,36"/>
+<area shape="rect" id="Node000003" href="$classvm__snapshot_1_1_vm_snapshot.html#a0a70c115f376f3af020bb43b37f6abad" title=" " alt="" coords="541,13,732,54"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="494,30,525,30,525,36,494,36"/>
+<area shape="rect" id="Node000004" href="$classvm__snapshot_1_1_vm_snapshot.html#aa6e0e6d3eb9a612ca97db737337ecd5a" title=" " alt="" coords="780,13,964,54"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="733,30,764,30,764,36,733,36"/>
+</map>

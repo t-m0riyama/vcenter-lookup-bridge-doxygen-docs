@@ -1,0 +1,196 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>vCenter Lookup Bridge: vCenter lookup Bridge API TODO</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">vCenter Lookup Bridge
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','検索',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('md_vcenter-lookup-bridge_2docs_2todo.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">vCenter lookup Bridge API TODO </div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><ul>
+<li>[x] 複数vCenter対応<ul class="check">
+<li class="checked">Web Service API</li>
+</ul>
+<ul class="check">
+<li class="checked">REST API</li>
+</ul>
+<ul class="check">
+<li class="checked">複数のvCenterへの並列リクエスト</li>
+</ul>
+<ul class="check">
+<li class="checked">一部vCenterダウン時に、該当のvCenterにダウンマークを付け、一定時間リクエスト対象から除外</li>
+</ul>
+<ul class="check">
+<li class="checked">vCenterにダウンマークを削除（明示的な削除）</li>
+</ul>
+</li>
+<li>[x] 仮想マシン<ul class="check">
+<li class="checked">一覧の参照（仮想マシンフォルダ指定）</li>
+</ul>
+<ul class="check">
+<li class="checked">単一仮想マシンの参照（インスタンスUUID指定）</li>
+</ul>
+</li>
+<li>[x] データストア<ul class="check">
+<li class="checked">一覧の参照（タグ指定）</li>
+</ul>
+</li>
+<li>[x] ポートグループ<ul class="check">
+<li class="checked">一覧の参照（タグ指定）</li>
+</ul>
+</li>
+<li>[x] スナップショット<ul class="check">
+<li class="checked">一覧の参照（仮想マシンフォルダ指定）</li>
+</ul>
+<ul class="check">
+<li class="checked">単一仮想マシンのスナップショットの参照（仮想マシンのインスタンスUUID指定）</li>
+</ul>
+</li>
+<li>[x] vCenter（参照先一覧）<ul class="check">
+<li class="checked">一覧の参照</li>
+</ul>
+</li>
+<li>[x] クラスタ<ul class="check">
+<li class="checked">一覧の参照</li>
+</ul>
+</li>
+<li>[x] 仮想マシンフォルダ<ul class="check">
+<li class="checked">一覧の参照</li>
+</ul>
+</li>
+<li>[x] ロギング<ul class="check">
+<li class="checked">ログファイル出力</li>
+</ul>
+<ul class="check">
+<li class="checked">ローテーション (logrotate用の設定ファイル同梱)</li>
+</ul>
+</li>
+<li>[x] 設定ファイル<ul class="check">
+<li class="checked">カスタマイズ可能なパラメータ（vCenter接続設定、ログファイルのパスなど）</li>
+</ul>
+</li>
+<li>[x] レスポンスのキャッシュ<ul class="check">
+<li class="checked">redisを利用したTTL付きキャッシュサポート</li>
+</ul>
+<ul class="check">
+<li class="checked">キャッシュをクリアするエンドポイント</li>
+</ul>
+</li>
+<li>[x] HTTPプロキシ経由のvCenterへのアクセス<ul class="check">
+<li class="checked">Web Service API</li>
+</ul>
+<ul class="check">
+<li class="checked">REST API</li>
+</ul>
+</li>
+<li>[x] パッケージング<ul class="check">
+<li class="checked">docker compose support</li>
+</ul>
+<ul class="check">
+<li class="checked">リバースプロキシ<ul class="check">
+<li class="checked">TLS https support</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>[x] その他<ul class="check">
+<li class="checked">Redisダウン時のエラーハンドリング </li>
+</ul>
+</li>
+</ul>
+</div></div><!-- contents -->
+</div><!-- PageDoc -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

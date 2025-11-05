@@ -1,0 +1,265 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>vCenter Lookup Bridge: vcenter-lookup-bridge/app/vcenter_lookup_bridge/vmware/tag.py ソースファイル</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">vCenter Lookup Bridge
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','検索',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('tag_8py_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">tag.py</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="tag_8py.html">[詳解]</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno"><a class="line" href="namespacetag.html">    1</a></span><span class="keyword">import</span> requests</div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="keyword">import</span> urllib3</div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="keyword">from</span> vcenter_lookup_bridge.utils.logging <span class="keyword">import</span> Logging</div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="keyword">from</span> vmware.vapi.vsphere.client <span class="keyword">import</span> create_vsphere_client, VsphereClient</div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="comment"># SSL関連の警告出力を抑制</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span>urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="foldopen" id="foldopen00010" data-start="" data-end="">
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="classtag_1_1_tag.html">   10</a></span><span class="keyword">class </span><a class="code hl_class" href="classtag_1_1_tag.html">Tag</a>(object):</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>    <span class="stringliteral">&quot;&quot;&quot;タグ情報を取得するクラス&quot;&quot;&quot;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>    <span class="comment"># @classmethod</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>    <span class="comment"># def get_vm_tags(cls, configs, vm_name: str) -&gt; dict:</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    <span class="comment">#     vm_tags = cls.get_all_vm_tags(configs=configs)</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    <span class="comment">#     if vm_name not in vm_tags:</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    <span class="comment">#         return {}</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    <span class="comment">#     return vm_tags[vm_name]</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span> </div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    <span class="comment"># @classmethod</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    <span class="comment"># def get_all_vm_tags(cls, configs) -&gt; dict:</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    <span class="comment">#     clients = cls._create_clients(configs=configs)</span></div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    <span class="comment">#     cat_dict, tag_dict = cls._generate_all_tag_dict(clients=clients)</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    <span class="comment">#     return cls._generate_object_tag_dict(</span></div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <span class="comment">#         clients=clients, cat_dict=cat_dict, tag_dict=tag_dict, object_type=&quot;VirtualMachine&quot;</span></div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    <span class="comment">#     )</span></div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <span class="preprocessor">@classmethod</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    <span class="preprocessor">@Logging.func_logger</span></div>
+<div class="foldopen" id="foldopen00030" data-start="" data-end="">
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="classtag_1_1_tag.html#af4a868f7a1d35405233a348821cf7c7f">   30</a></span>    <span class="keyword">def </span><a class="code hl_function" href="classtag_1_1_tag.html#af4a868f7a1d35405233a348821cf7c7f">get_all_datastore_tags</a>(cls, config) -&gt; dict:</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>        client = cls.<a class="code hl_function" href="classtag_1_1_tag.html#a5f402712f08bb02e3617e7efd9a7df24">_create_client</a>(config=config)</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>        <span class="keywordflow">if</span> client <span class="keywordflow">is</span> <span class="keywordtype">None</span>:</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>            <span class="keywordflow">return</span> <span class="keywordtype">None</span></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>        cat_dict, tag_dict = cls.<a class="code hl_function" href="classtag_1_1_tag.html#ad40a84372bdbe8437afe193163ab3c32">_generate_all_tag_dict</a>(client=client)</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>        <span class="keywordflow">return</span> cls.<a class="code hl_function" href="classtag_1_1_tag.html#a57d98ad150774af3ef22bc2d7d4a07aa">_generate_object_tag_dict</a>(</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>            client=client, cat_dict=cat_dict, tag_dict=tag_dict, object_type=<span class="stringliteral">&quot;Datastore&quot;</span></div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>        )</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
+</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    <span class="preprocessor">@classmethod</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    <span class="preprocessor">@Logging.func_logger</span></div>
+<div class="foldopen" id="foldopen00041" data-start="" data-end="">
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="classtag_1_1_tag.html#a7729c719c055ea8a3cdfde2ef5b3f8b3">   41</a></span>    <span class="keyword">def </span><a class="code hl_function" href="classtag_1_1_tag.html#a7729c719c055ea8a3cdfde2ef5b3f8b3">get_all_portgroup_tags</a>(cls, config) -&gt; dict:</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>        client = cls.<a class="code hl_function" href="classtag_1_1_tag.html#a5f402712f08bb02e3617e7efd9a7df24">_create_client</a>(config=config)</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>        <span class="keywordflow">if</span> client <span class="keywordflow">is</span> <span class="keywordtype">None</span>:</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>            <span class="keywordflow">return</span> <span class="keywordtype">None</span></div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>        cat_dict, tag_dict = cls.<a class="code hl_function" href="classtag_1_1_tag.html#ad40a84372bdbe8437afe193163ab3c32">_generate_all_tag_dict</a>(client=client)</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>        <span class="keywordflow">return</span> cls.<a class="code hl_function" href="classtag_1_1_tag.html#a57d98ad150774af3ef22bc2d7d4a07aa">_generate_object_tag_dict</a>(client=client, cat_dict=cat_dict, tag_dict=tag_dict, object_type=<span class="stringliteral">&quot;Network&quot;</span>)</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
+</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    <span class="preprocessor">@classmethod</span></div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    <span class="preprocessor">@Logging.func_logger</span></div>
+<div class="foldopen" id="foldopen00050" data-start="" data-end="">
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="classtag_1_1_tag.html#a5f402712f08bb02e3617e7efd9a7df24">   50</a></span>    <span class="keyword">def </span><a class="code hl_function" href="classtag_1_1_tag.html#a5f402712f08bb02e3617e7efd9a7df24">_create_client</a>(cls, config) -&gt; VsphereClient:</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>        <span class="keywordflow">try</span>:</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>            session = requests.session()</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>            session.verify = <span class="keywordflow">not</span> config[<span class="stringliteral">&quot;ignore_ssl_cert_verify&quot;</span>]</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>            <span class="comment"># vSphere REST APIの接続先のポート番号は指定することはできない。</span></div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>            <span class="comment"># HTTPS/443固定であることに留意</span></div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>            client = create_vsphere_client(</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>                server=config[<span class="stringliteral">&quot;hostname&quot;</span>],</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>                username=config[<span class="stringliteral">&quot;username&quot;</span>],</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>                password=config[<span class="stringliteral">&quot;password&quot;</span>],</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>                session=session,</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>            )</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>            <span class="keywordflow">return</span> client</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>        <span class="keywordflow">except</span> Exception <span class="keyword">as</span> e:</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>            Logging.error(f<span class="stringliteral">&quot;vSphere REST API({config[&#39;hostname&#39;]})への接続に失敗: {e}&quot;</span>)</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>            <span class="keywordflow">return</span> <span class="keywordtype">None</span></div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span> </div>
+</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    <span class="preprocessor">@classmethod</span></div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    <span class="preprocessor">@Logging.func_logger</span></div>
+<div class="foldopen" id="foldopen00069" data-start="" data-end="">
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno"><a class="line" href="classtag_1_1_tag.html#a57d98ad150774af3ef22bc2d7d4a07aa">   69</a></span>    <span class="keyword">def </span><a class="code hl_function" href="classtag_1_1_tag.html#a57d98ad150774af3ef22bc2d7d4a07aa">_generate_object_tag_dict</a>(cls, client, cat_dict, tag_dict, object_type) -&gt; dict:</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>        object_tags = {}</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span> </div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>        tag_search_objs = cls.<a class="code hl_function" href="classtag_1_1_tag.html#a89ac32e5e6ec11bfec05e5c99c3c40dd">_generate_tag_search_object</a>(object_type, client)</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>        <span class="keywordflow">for</span> tagged_object <span class="keywordflow">in</span> client.tagging.TagAssociation.list_attached_tags_on_objects(tag_search_objs):</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>            cat_tag_dict = {}</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>            <span class="keywordflow">for</span> tag_id <span class="keywordflow">in</span> tagged_object.tag_ids:</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>                cat_name = cat_dict[tag_dict[tag_id].category_id]</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>                <span class="keywordflow">if</span> cat_name <span class="keywordflow">not</span> <span class="keywordflow">in</span> cat_tag_dict:</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>                    cat_tag_dict[cat_name] = []</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>                cat_tag_dict[cat_name].append(tag_dict[tag_id].name)</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>            object_name = cls.<a class="code hl_function" href="classtag_1_1_tag.html#a18714e0e23f2780ca10052e3c6480fd7">_get_object_name_by_object_id</a>(object_type, client, tagged_object)</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>            object_tags[object_name] = cat_tag_dict</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>        <span class="keywordflow">return</span> object_tags</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span> </div>
+</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>    <span class="preprocessor">@classmethod</span></div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>    <span class="preprocessor">@Logging.func_logger</span></div>
+<div class="foldopen" id="foldopen00086" data-start="" data-end="">
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno"><a class="line" href="classtag_1_1_tag.html#a18714e0e23f2780ca10052e3c6480fd7">   86</a></span>    <span class="keyword">def </span><a class="code hl_function" href="classtag_1_1_tag.html#a18714e0e23f2780ca10052e3c6480fd7">_get_object_name_by_object_id</a>(cls, object_type, client, tagged_object) -&gt; str:</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>        match object_type:</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>            case <span class="stringliteral">&quot;VirtualMachine&quot;</span>:</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>                object_name = client.vcenter.VM.get(tagged_object.object_id.id).name</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>            case <span class="stringliteral">&quot;Datastore&quot;</span>:</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>                object_name = client.vcenter.Datastore.get(tagged_object.object_id.id).name</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>            case <span class="stringliteral">&quot;Network&quot;</span>:</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>                objects = client.vcenter.Network.list()</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>                <span class="keywordflow">for</span> object <span class="keywordflow">in</span> objects:</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>                    <span class="keywordflow">if</span> object.network == tagged_object.object_id.id:</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>                        object_name = object.name</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>                        <span class="keywordflow">break</span></div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>        <span class="keywordflow">return</span> object_name</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span> </div>
+</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>    <span class="preprocessor">@classmethod</span></div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>    <span class="preprocessor">@Logging.func_logger</span></div>
+<div class="foldopen" id="foldopen00102" data-start="" data-end="">
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno"><a class="line" href="classtag_1_1_tag.html#a89ac32e5e6ec11bfec05e5c99c3c40dd">  102</a></span>    <span class="keyword">def </span><a class="code hl_function" href="classtag_1_1_tag.html#a89ac32e5e6ec11bfec05e5c99c3c40dd">_generate_tag_search_object</a>(cls, object_type, client) -&gt; list[dict]:</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>        match object_type:</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>            case <span class="stringliteral">&quot;VirtualMachine&quot;</span>:</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>                objects = client.vcenter.VM.list()</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>                tag_search_objs = [{<span class="stringliteral">&quot;id&quot;</span>: v.vm, <span class="stringliteral">&quot;type&quot;</span>: object_type} <span class="keywordflow">for</span> v <span class="keywordflow">in</span> objects]</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>            case <span class="stringliteral">&quot;Datastore&quot;</span>:</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>                objects = client.vcenter.Datastore.list()</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>                tag_search_objs = [{<span class="stringliteral">&quot;id&quot;</span>: v.datastore, <span class="stringliteral">&quot;type&quot;</span>: object_type} <span class="keywordflow">for</span> v <span class="keywordflow">in</span> objects]</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>            case <span class="stringliteral">&quot;Network&quot;</span>:</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>                objects = client.vcenter.Network.list()</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>                tag_search_objs = [{<span class="stringliteral">&quot;id&quot;</span>: v.network, <span class="stringliteral">&quot;type&quot;</span>: object_type} <span class="keywordflow">for</span> v <span class="keywordflow">in</span> objects]</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>        <span class="keywordflow">return</span> tag_search_objs</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span> </div>
+</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>    <span class="preprocessor">@classmethod</span></div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>    <span class="preprocessor">@Logging.func_logger</span></div>
+<div class="foldopen" id="foldopen00117" data-start="" data-end="">
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno"><a class="line" href="classtag_1_1_tag.html#ad40a84372bdbe8437afe193163ab3c32">  117</a></span>    <span class="keyword">def </span><a class="code hl_function" href="classtag_1_1_tag.html#ad40a84372bdbe8437afe193163ab3c32">_generate_all_tag_dict</a>(cls, client) -&gt; tuple[dict, dict]:</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>        cat_dict = {}</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>        tag_dict = {}</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span> </div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>        cls.<a class="code hl_function" href="classtag_1_1_tag.html#a0baacaec8f1cf96605e6dba98559043f">_generate_tag_dict</a>(cat_dict, tag_dict, client)</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>        <span class="keywordflow">return</span> cat_dict, tag_dict</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span> </div>
+</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>    <span class="preprocessor">@classmethod</span></div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>    <span class="preprocessor">@Logging.func_logger</span></div>
+<div class="foldopen" id="foldopen00126" data-start="" data-end="">
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno"><a class="line" href="classtag_1_1_tag.html#a0baacaec8f1cf96605e6dba98559043f">  126</a></span>    <span class="keyword">def </span><a class="code hl_function" href="classtag_1_1_tag.html#a0baacaec8f1cf96605e6dba98559043f">_generate_tag_dict</a>(cls, cat_dict, tag_dict, client) -&gt; None:</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>        <span class="keywordflow">for</span> id <span class="keywordflow">in</span> client.tagging.Category.list():</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>            cat = client.tagging.Category.get(id)</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>            cat_dict[cat.id] = cat.name</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span> </div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>        <span class="keywordflow">for</span> id <span class="keywordflow">in</span> client.tagging.Tag.list():</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>            tag = client.tagging.Tag.get(id)</div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>            tag_dict[id] = tag</div>
+</div>
+</div>
+<div class="ttc" id="aclasstag_1_1_tag_html"><div class="ttname"><a href="classtag_1_1_tag.html">tag.Tag</a></div><div class="ttdef"><b>Definition</b> <a href="#l00010">tag.py:10</a></div></div>
+<div class="ttc" id="aclasstag_1_1_tag_html_a0baacaec8f1cf96605e6dba98559043f"><div class="ttname"><a href="classtag_1_1_tag.html#a0baacaec8f1cf96605e6dba98559043f">tag.Tag._generate_tag_dict</a></div><div class="ttdeci">None _generate_tag_dict(cls, cat_dict, tag_dict, client)</div><div class="ttdef"><b>Definition</b> <a href="#l00126">tag.py:126</a></div></div>
+<div class="ttc" id="aclasstag_1_1_tag_html_a18714e0e23f2780ca10052e3c6480fd7"><div class="ttname"><a href="classtag_1_1_tag.html#a18714e0e23f2780ca10052e3c6480fd7">tag.Tag._get_object_name_by_object_id</a></div><div class="ttdeci">str _get_object_name_by_object_id(cls, object_type, client, tagged_object)</div><div class="ttdef"><b>Definition</b> <a href="#l00086">tag.py:86</a></div></div>
+<div class="ttc" id="aclasstag_1_1_tag_html_a57d98ad150774af3ef22bc2d7d4a07aa"><div class="ttname"><a href="classtag_1_1_tag.html#a57d98ad150774af3ef22bc2d7d4a07aa">tag.Tag._generate_object_tag_dict</a></div><div class="ttdeci">dict _generate_object_tag_dict(cls, client, cat_dict, tag_dict, object_type)</div><div class="ttdef"><b>Definition</b> <a href="#l00069">tag.py:69</a></div></div>
+<div class="ttc" id="aclasstag_1_1_tag_html_a5f402712f08bb02e3617e7efd9a7df24"><div class="ttname"><a href="classtag_1_1_tag.html#a5f402712f08bb02e3617e7efd9a7df24">tag.Tag._create_client</a></div><div class="ttdeci">VsphereClient _create_client(cls, config)</div><div class="ttdef"><b>Definition</b> <a href="#l00050">tag.py:50</a></div></div>
+<div class="ttc" id="aclasstag_1_1_tag_html_a7729c719c055ea8a3cdfde2ef5b3f8b3"><div class="ttname"><a href="classtag_1_1_tag.html#a7729c719c055ea8a3cdfde2ef5b3f8b3">tag.Tag.get_all_portgroup_tags</a></div><div class="ttdeci">dict get_all_portgroup_tags(cls, config)</div><div class="ttdef"><b>Definition</b> <a href="#l00041">tag.py:41</a></div></div>
+<div class="ttc" id="aclasstag_1_1_tag_html_a89ac32e5e6ec11bfec05e5c99c3c40dd"><div class="ttname"><a href="classtag_1_1_tag.html#a89ac32e5e6ec11bfec05e5c99c3c40dd">tag.Tag._generate_tag_search_object</a></div><div class="ttdeci">list[dict] _generate_tag_search_object(cls, object_type, client)</div><div class="ttdef"><b>Definition</b> <a href="#l00102">tag.py:102</a></div></div>
+<div class="ttc" id="aclasstag_1_1_tag_html_ad40a84372bdbe8437afe193163ab3c32"><div class="ttname"><a href="classtag_1_1_tag.html#ad40a84372bdbe8437afe193163ab3c32">tag.Tag._generate_all_tag_dict</a></div><div class="ttdeci">tuple[dict, dict] _generate_all_tag_dict(cls, client)</div><div class="ttdef"><b>Definition</b> <a href="#l00117">tag.py:117</a></div></div>
+<div class="ttc" id="aclasstag_1_1_tag_html_af4a868f7a1d35405233a348821cf7c7f"><div class="ttname"><a href="classtag_1_1_tag.html#af4a868f7a1d35405233a348821cf7c7f">tag.Tag.get_all_datastore_tags</a></div><div class="ttdeci">dict get_all_datastore_tags(cls, config)</div><div class="ttdef"><b>Definition</b> <a href="#l00030">tag.py:30</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_0fa6634bb194fa430b3cc19b898a8df5.html">vcenter-lookup-bridge</a></li><li class="navelem"><a href="dir_7b63c93bcccfade45adc587c855ddd44.html">app</a></li><li class="navelem"><a href="dir_9943e78df81c28ae89a5eaa356c95503.html">vcenter_lookup_bridge</a></li><li class="navelem"><a href="dir_582efde83ba72478f1d6bdbce242b109.html">vmware</a></li><li class="navelem"><a href="tag_8py.html">tag.py</a></li>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

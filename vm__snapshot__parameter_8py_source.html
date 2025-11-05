@@ -1,0 +1,227 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>vCenter Lookup Bridge: vcenter-lookup-bridge/app/vcenter_lookup_bridge/schemas/vm_snapshot_parameter.py ソースファイル</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">vCenter Lookup Bridge
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','検索',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('vm__snapshot__parameter_8py_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">vm_snapshot_parameter.py</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="vm__snapshot__parameter_8py.html">[詳解]</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno"><a class="line" href="namespacevm__snapshot__parameter.html">    1</a></span><span class="keyword">from</span> pydantic <span class="keyword">import</span> BaseModel, Field</div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="keyword">from</span> vcenter_lookup_bridge.schemas.common <span class="keyword">import</span> ApiResponse</div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="keyword">from</span> typing <span class="keyword">import</span> List</div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="foldopen" id="foldopen00006" data-start="" data-end="">
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno"><a class="line" href="classvm__snapshot__parameter_1_1_vm_snapshot_search_schema.html">    6</a></span><span class="keyword">class </span><a class="code hl_class" href="classvm__snapshot__parameter_1_1_vm_snapshot_search_schema.html">VmSnapshotSearchSchema</a>(BaseModel):</div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span>    <span class="stringliteral">&quot;&quot;&quot;仮想マシンスナップショットのクエリパラメータのスキーマ&quot;&quot;&quot;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno"><a class="line" href="classvm__snapshot__parameter_1_1_vm_snapshot_search_schema.html#a3894ba0f91e03046e4ee142ed6790c7f">    9</a></span>    offset: int = Field(</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span>        description=<span class="stringliteral">&quot;仮想マシンのスナップショットを取得する際の開始位置を指定します。&quot;</span>,</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>        default=0,</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>        example=0,</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>        ge=0,</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>    )</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="classvm__snapshot__parameter_1_1_vm_snapshot_search_schema.html#a379da7802b8852780da2e437bf52eb0a">   15</a></span>    max_results: int = Field(</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>        description=<span class="stringliteral">&quot;仮想マシンのスナップショットを取得する際の最大件数を指定します。&quot;</span>,</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>        default=100,</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>        example=100,</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>        ge=1,</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>        le=1000,</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    )</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="classvm__snapshot__parameter_1_1_vm_snapshot_search_schema.html#a88656bdcf413de664774103e93303749">   22</a></span>    vcenter: str = Field(</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>        description=<span class="stringliteral">&quot;vCenterの名前を指定します。vCenter管理下の仮想マシン一覧を取得します。&quot;</span>,</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>        example=<span class="stringliteral">&quot;vcenter01&quot;</span>,</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    )</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="classvm__snapshot__parameter_1_1_vm_snapshot_search_schema.html#a2d4058ab2ca9b1a18ece9cbdeccdcfa9">   26</a></span>    model_config = {<span class="stringliteral">&quot;extra&quot;</span>: <span class="stringliteral">&quot;forbid&quot;</span>}</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span> </div>
+</div>
+<div class="foldopen" id="foldopen00029" data-start="" data-end="">
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="classvm__snapshot__parameter_1_1_vm_snapshot_list_search_schema.html">   29</a></span><span class="keyword">class </span><a class="code hl_class" href="classvm__snapshot__parameter_1_1_vm_snapshot_list_search_schema.html">VmSnapshotListSearchSchema</a>(BaseModel):</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    <span class="stringliteral">&quot;&quot;&quot;仮想マシンスナップショット一覧のクエリパラメータのスキーマ&quot;&quot;&quot;</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span> </div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="classvm__snapshot__parameter_1_1_vm_snapshot_list_search_schema.html#ab960f540749b0a307f9fac55746c21fb">   32</a></span>    vm_folders: list[str] = Field(</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>        description=<span class="stringliteral">&quot;仮想マシンフォルダの名前を指定します。&quot;</span>,</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>        example=[<span class="stringliteral">&quot;folder1&quot;</span>],</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>        min_length=1,</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    )</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="classvm__snapshot__parameter_1_1_vm_snapshot_list_search_schema.html#af85e06ae97b8aefd511cd32a80a30a90">   37</a></span>    offset: int = Field(</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>        description=<span class="stringliteral">&quot;仮想マシンのスナップショットを取得する際の開始位置を指定します。&quot;</span>,</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>        default=0,</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>        example=0,</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>        ge=0,</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    )</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno"><a class="line" href="classvm__snapshot__parameter_1_1_vm_snapshot_list_search_schema.html#a7a86ce4e9b820035b4040cc9eee71029">   43</a></span>    max_results: int = Field(</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>        description=<span class="stringliteral">&quot;仮想マシンのスナップショットを取得する際の最大件数を指定します。&quot;</span>,</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>        default=100,</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>        example=100,</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>        ge=1,</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>        le=1000,</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    )</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="classvm__snapshot__parameter_1_1_vm_snapshot_list_search_schema.html#ac83b9a75d8e9bde64d8af0034e5a1b28">   50</a></span>    vcenter: str = Field(</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>        description=<span class="stringliteral">&quot;vCenterの名前を指定します。vCenter管理下の仮想マシン一覧を取得します。&quot;</span>,</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>        default=<span class="keywordtype">None</span>,</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>        example=<span class="stringliteral">&quot;vcenter01&quot;</span>,</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    )</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno"><a class="line" href="classvm__snapshot__parameter_1_1_vm_snapshot_list_search_schema.html#a137f6ba72ffab8677085ceac15393d6d">   55</a></span>    model_config = {<span class="stringliteral">&quot;extra&quot;</span>: <span class="stringliteral">&quot;forbid&quot;</span>}</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span> </div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span> </div>
+</div>
+<div class="foldopen" id="foldopen00058" data-start="" data-end="">
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno"><a class="line" href="classvm__snapshot__parameter_1_1_vm_snapshot_response_schema.html">   58</a></span><span class="keyword">class </span><a class="code hl_class" href="classvm__snapshot__parameter_1_1_vm_snapshot_response_schema.html">VmSnapshotResponseSchema</a>(BaseModel):</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    <span class="stringliteral">&quot;&quot;&quot;仮想マシンスナップショットのレスポンススキーマ&quot;&quot;&quot;</span></div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span> </div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno"><a class="line" href="classvm__snapshot__parameter_1_1_vm_snapshot_response_schema.html#a9b08ebab1c0ceffe65fa96253b3e260c">   61</a></span>    name: str = Field(</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>        description=<span class="stringliteral">&quot;スナップショットの名前を示します。&quot;</span>,</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>        example=<span class="stringliteral">&quot;Snapshot 01&quot;</span>,</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    )</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno"><a class="line" href="classvm__snapshot__parameter_1_1_vm_snapshot_response_schema.html#af3f71e5ca5f4de1fd7975f26edc1a76d">   65</a></span>    id: int | <span class="keywordtype">None</span> = Field(</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>        description=<span class="stringliteral">&quot;スナップショットのIDを示します。&quot;</span>,</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>        example=123,</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    )</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno"><a class="line" href="classvm__snapshot__parameter_1_1_vm_snapshot_response_schema.html#a45f3984883803bf832bcf2dcbf4e0f4b">   69</a></span>    parentId: int | <span class="keywordtype">None</span> = Field(</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>        description=<span class="stringliteral">&quot;スナップショットの親スナップショットのIDを示します。&quot;</span>,</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>        example=12,</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    )</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno"><a class="line" href="classvm__snapshot__parameter_1_1_vm_snapshot_response_schema.html#acc52b08c1545c82aa0fa25f434a24e9f">   73</a></span>    description: str | <span class="keywordtype">None</span> = Field(</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>        description=<span class="stringliteral">&quot;スナップショットの説明を示します。&quot;</span>,</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>        example=<span class="stringliteral">&quot;設定変更前に取得 2025/07/07&quot;</span>,</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>    )</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno"><a class="line" href="classvm__snapshot__parameter_1_1_vm_snapshot_response_schema.html#a9ea20c4a19ed8b2cc15170f99e722942">   77</a></span>    createTime: str = Field(</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>        description=<span class="stringliteral">&quot;スナップショットの作成日時を示します。&quot;</span>,</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>        example=<span class="stringliteral">&quot;2025/01/01 12:00:00&quot;</span>,</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    )</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno"><a class="line" href="classvm__snapshot__parameter_1_1_vm_snapshot_response_schema.html#ab5ac3ebdefc6077c5a0793ba47d781c5">   81</a></span>    hasChild: bool = Field(</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>        description=<span class="stringliteral">&quot;このスナップショットを元とした子スナップショットが存在する場合はTrue、存在しない場合はFalseがセットされます。&quot;</span>,</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>        example=<span class="keyword">False</span>,</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>    )</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno"><a class="line" href="classvm__snapshot__parameter_1_1_vm_snapshot_response_schema.html#a8cb54e5bcdd0106967d49cc40d5f2581">   85</a></span>    vmName: str = Field(</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>        description=<span class="stringliteral">&quot;仮想マシンの名前を示します。&quot;</span>,</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>        example=<span class="stringliteral">&quot;example-vm01&quot;</span>,</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>    )</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno"><a class="line" href="classvm__snapshot__parameter_1_1_vm_snapshot_response_schema.html#af3798a724f6e4dbe1b759a65f34f61d9">   89</a></span>    vmInstanceUuid: str = Field(</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>        description=<span class="stringliteral">&quot;仮想マシンのインスタンスUUIDを示します。&quot;</span>,</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>        example=<span class="stringliteral">&quot;50131f3e-4ec1-2bce-10eb-23456789abcd&quot;</span>,</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>    )</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno"><a class="line" href="classvm__snapshot__parameter_1_1_vm_snapshot_response_schema.html#ac64d759705cda8c56d80776ad3ed991f">   93</a></span>    vmFolder: str | <span class="keywordtype">None</span> = Field(</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>        description=<span class="stringliteral">&quot;仮想マシンのフォルダを示します。&quot;</span>,</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>        example=<span class="stringliteral">&quot;folder1&quot;</span>,</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>    )</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno"><a class="line" href="classvm__snapshot__parameter_1_1_vm_snapshot_response_schema.html#ad131816db4671d3b90b0782bcff91ed3">   97</a></span>    vcenter: str | <span class="keywordtype">None</span> = Field(</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>        description=<span class="stringliteral">&quot;vCenter名を示します。&quot;</span>,</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>        example=<span class="stringliteral">&quot;vcenter01&quot;</span>,</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>    )</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno"><a class="line" href="classvm__snapshot__parameter_1_1_vm_snapshot_response_schema.html#a925f06c180a555c91c1aae00b0a99424">  101</a></span>    datacenter: str = Field(</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>        description=<span class="stringliteral">&quot;仮想マシンのデータセンターを示します。&quot;</span>,</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>        example=<span class="stringliteral">&quot;DC01&quot;</span>,</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>    )</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span> </div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span> </div>
+</div>
+<div class="foldopen" id="foldopen00107" data-start="" data-end="">
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno"><a class="line" href="classvm__snapshot__parameter_1_1_vm_snapshot_list_response_schema.html">  107</a></span><span class="keyword">class </span><a class="code hl_class" href="classvm__snapshot__parameter_1_1_vm_snapshot_list_response_schema.html">VmSnapshotListResponseSchema</a>(ApiResponse[List[VmSnapshotResponseSchema]]):</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>    <span class="stringliteral">&quot;&quot;&quot;仮想マシンスナップショット一覧のレスポンススキーマ&quot;&quot;&quot;</span></div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span> </div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>    <span class="keywordflow">pass</span></div>
+</div>
+<div class="ttc" id="aclassvm__snapshot__parameter_1_1_vm_snapshot_list_response_schema_html"><div class="ttname"><a href="classvm__snapshot__parameter_1_1_vm_snapshot_list_response_schema.html">vm_snapshot_parameter.VmSnapshotListResponseSchema</a></div><div class="ttdef"><b>Definition</b> <a href="#l00107">vm_snapshot_parameter.py:107</a></div></div>
+<div class="ttc" id="aclassvm__snapshot__parameter_1_1_vm_snapshot_list_search_schema_html"><div class="ttname"><a href="classvm__snapshot__parameter_1_1_vm_snapshot_list_search_schema.html">vm_snapshot_parameter.VmSnapshotListSearchSchema</a></div><div class="ttdef"><b>Definition</b> <a href="#l00029">vm_snapshot_parameter.py:29</a></div></div>
+<div class="ttc" id="aclassvm__snapshot__parameter_1_1_vm_snapshot_response_schema_html"><div class="ttname"><a href="classvm__snapshot__parameter_1_1_vm_snapshot_response_schema.html">vm_snapshot_parameter.VmSnapshotResponseSchema</a></div><div class="ttdef"><b>Definition</b> <a href="#l00058">vm_snapshot_parameter.py:58</a></div></div>
+<div class="ttc" id="aclassvm__snapshot__parameter_1_1_vm_snapshot_search_schema_html"><div class="ttname"><a href="classvm__snapshot__parameter_1_1_vm_snapshot_search_schema.html">vm_snapshot_parameter.VmSnapshotSearchSchema</a></div><div class="ttdef"><b>Definition</b> <a href="#l00006">vm_snapshot_parameter.py:6</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_0fa6634bb194fa430b3cc19b898a8df5.html">vcenter-lookup-bridge</a></li><li class="navelem"><a href="dir_7b63c93bcccfade45adc587c855ddd44.html">app</a></li><li class="navelem"><a href="dir_9943e78df81c28ae89a5eaa356c95503.html">vcenter_lookup_bridge</a></li><li class="navelem"><a href="dir_e7c37ff8760b6e52bfacc50300acce44.html">schemas</a></li><li class="navelem"><a href="vm__snapshot__parameter_8py.html">vm_snapshot_parameter.py</a></li>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

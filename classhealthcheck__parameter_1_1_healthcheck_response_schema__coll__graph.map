@@ -1,0 +1,9 @@
+<map id="healthcheck_parameter.HealthcheckResponseSchema" name="healthcheck_parameter.HealthcheckResponseSchema">
+<area shape="rect" id="Node000001" title=" " alt="" coords="28,290,250,371"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,148,94,214"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="79,225,118,289,113,292,74,228"/>
+<area shape="rect" id="Node000003" href="$classhealthcheck__parameter_1_1_healthcheck_schema.html" title=" " alt="" coords="118,120,339,242"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="187,256,165,291,160,289,182,253"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="190,5,266,72"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="231,87,231,120,226,120,226,87"/>
+</map>
